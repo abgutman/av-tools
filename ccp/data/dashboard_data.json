@@ -1,19 +1,19 @@
 {
   "meta": {
-    "scraped_at": "2026-11-29T12:02:11 EDT",
+    "scraped_at": "2026-11-30T15:59:52 EDT",
     "source_url": "https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_04.zp_legalhearlist_menu_idx",
     "programs": {
       "CM": "Civil Motions (motion hearings, all judges)",
       "MJ": "Trial Dates Certain"
     },
     "date_range": {
-      "start": "2026-11-29",
-      "end": "2027-03-29"
+      "start": "2026-11-30",
+      "end": "2027-03-30"
     },
     "counts": {
-      "CM": 414,
-      "MJ": 124,
-      "total": 538
+      "CM": 431,
+      "MJ": 123,
+      "total": 554
     },
     "note": "Calendar listing only. Verify every detail against the official FJD docket before publishing."
   },
@@ -33,6 +33,23 @@
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
       "attorneys": "MICHAEL S. BLOOM (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "210602546",
+      "caption": "DALIN FUNDING, LP VS GARDINER",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "SUSAN M. VERBONITZ (Attorney For Defendant); PATRICK T. KRENICKY (Attorney For Defendant); DANIEL D. HAGGERTY (Attorney For Plaintiff); ROSS M. WOLFE (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -72,6 +89,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "230100163",
+      "caption": "BANK OF AMERICA, N.A. VS SWANS",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "CHRISTOPHER B. CASERIO (Attorney For Defendant); RODERICK L. FOXWORTH (Attorney For Defendant); MARGARET GAIRO (Attorney For Plaintiff); JEROME BLANK (Attorney For Plaintiff); MARISA COHEN (Attorney For Plaintiff); KENYA BATES (Attorney For Plaintiff); CHRISTINE L. GRAHAM (Attorney For Plaintiff); JOSEPH I. FOLEY (Attorney For Plaintiff); NATHALIE PAUL (Attorney For Plaintiff); CHELSEA A. NIXON (Attorney For Plaintiff); ERIC B. ROCHKIND (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "240602484",
       "caption": "UKRAINIAN SELFRELIANCE FEDERAL CREDIT UNION VS DIP",
       "raw_date": "30-NOV-2026",
@@ -89,6 +123,57 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "240700055",
+      "caption": "U.S. BANK TRUST NATIONAL ASSOCIATION, VS COUNCIL",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "GERALDINE M. LINN (Attorney For Plaintiff); DANIELLE M. DILEVA (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "240802245",
+      "caption": "CROSSCOUNTRY MORTGAGE, LLC VS ADIGHIBE",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "KATHERINE M. WOLF (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "250203824",
+      "caption": "WELLS FARGO BANK, N.A. VS RENZI ETAL",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "MEREDITH WOOTERS (Attorney For Plaintiff); KATHERINE M. WOLF (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "250301720",
       "caption": "PACIFIC ASSET HOLDINGS VS DARNELL RUSSELL INVESTME",
       "raw_date": "30-NOV-2026",
@@ -101,6 +186,40 @@
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
       "attorneys": "JOSEPH VACCARO (Attorney For Defendant); ANDREW T. KRAVITZ (Attorney For Plaintiff); JACQUELINE F. MCNALLY (Attorney For Plaintiff); SARAH K. MCCAFFERY (Attorney For Plaintiff); ROBERT F. FLACCO (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "250303453",
+      "caption": "BLUE FROG INVESTMENTS LLC VS HARRIS INVESTMENT GRO",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "JERMAINE HARRIS (Attorney For Defendant); MICHAEL KULDINER (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "250502924",
+      "caption": "WILMINGTON SAVINGS FUND ET AL. VS RYAN INVESTMENT",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "ZACHARY PERLICK (Attorney For Defendant); JERMAINE HARRIS (Attorney For Defendant); CHARLES N. SHURR (Attorney For Plaintiff); ALICIA E. MUIR (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -134,7 +253,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
-      "attorneys": "MARK D. COPOULOS (Attorney For Defendant); KIMBERLY J. HONG (Attorney For Plaintiff); MEREDITH WOOTERS (Attorney For Plaintiff); KATHERINE M. WOLF (Attorney For Plaintiff)",
+      "attorneys": "MARK D. COPOULOS (Attorney For Defendant); ANDREW MARLEY (Attorney For Petitioner); KIMBERLY J. HONG (Attorney For Plaintiff); MEREDITH WOOTERS (Attorney For Plaintiff); KATHERINE M. WOLF (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -191,6 +310,40 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "251002761",
+      "caption": "BP-JR 1 LOAN TRUST VS CAREY",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "DAVID H. DENENBERG (Attorney For Defendant); STEVEN P. KELLY (Attorney For Plaintiff); JESSICA N. MANIS (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "251003091",
+      "caption": "SERVIS ONE, INC. DBA BSI FINANCIAL SERVICES VS CAM",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "CAITLIN M. DONNELLY (Attorney For Plaintiff); DYLAN R. CHESS (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "251200246",
       "caption": "U.S. BANK, NATIONAL ASSOCIATION, AS TRUSTEE FOR TH",
       "raw_date": "30-NOV-2026",
@@ -220,6 +373,23 @@
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
       "attorneys": "BRADLY E. ALLEN (Attorney For Defendant); STEPHEN M. HLADIK (Attorney For Plaintiff); ROBERT W. WILLIAMS (Attorney For Plaintiff); THOMAS C. DYER (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260101378",
+      "caption": "METROPOLITAN LIFE INSURANCE COMPANY VS SHABAZZ-PER",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "CHRISTOPHER B. CASERIO (Attorney For Defendant); ANDREW T. KRAVITZ (Attorney For Plaintiff); JACQUELINE F. MCNALLY (Attorney For Plaintiff); ROBERT F. FLACCO (Attorney For Plaintiff); QUENTEN GILLIAM (Attorney For Plaintiff); CATHERINE APONTE  (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -271,6 +441,23 @@
       "court_type": "JUDGMENTS",
       "case_type": "CONFESSION OF JUDGMENT",
       "attorneys": "DAVID H. DENENBERG (Attorney For Defendant); JOSEPH VACCARO (Attorney For Defendant); JAY E. KIVITZ (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260501926",
+      "caption": "LHOME MORTGAGE TRUST 2024-RTL4 VS SPICE ISLE PROPE",
+      "raw_date": "30-NOV-2026",
+      "iso_date": "2026-11-30",
+      "time": "01:30 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "WILLIAM J. TAYLOR (Attorney For Defendant); KRISTINE M. ANTHOU (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -476,23 +663,6 @@
       "case_type": "QUIET TITLE",
       "attorneys": "JAY E. KIVITZ (Attorney For Defendant)",
       "trial_days": "1"
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "250300982",
-      "caption": "EF MORTGAGE LLC C/O BSI FINANCIAL SERVICES, INC. V",
-      "raw_date": "30-NOV-2026",
-      "iso_date": "2026-11-30",
-      "time": "10:00 AM",
-      "room": "Courtroom 475",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "DAMARIS GARCIA",
-      "court_type": "MORTGAGE FORECLOSURE",
-      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
-      "attorneys": "STEPHEN M. HLADIK (Attorney For Plaintiff); ROBERT W. WILLIAMS (Attorney For Plaintiff); THOMAS C. DYER (Attorney For Plaintiff)",
-      "trial_days": ""
     },
     {
       "program": "CM",
@@ -831,7 +1001,24 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "ARBITRATION",
       "case_type": "CREDIT CARD COLLECTION",
-      "attorneys": "BENJAMIN DAVI. SCHWARTZ (Attorney For Garnishee); ARTHUR LASHIN (Attorney For Plaintiff); ROBERT L. BAROSKA (Attorney For Plaintiff); JONATHAN P. CAWLEY (Attorney For Plaintiff); FODAY TURAY (Attorney For Plaintiff)",
+      "attorneys": "ARTHUR LASHIN (Attorney For Plaintiff); ROBERT L. BAROSKA (Attorney For Plaintiff); JONATHAN P. CAWLEY (Attorney For Plaintiff); FODAY TURAY (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "250901212",
+      "caption": "SANTANDER BANK, N.A. VS SYLLA",
+      "raw_date": "01-DEC-2026",
+      "iso_date": "2026-12-01",
+      "time": "09:30 AM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "ROSEMARIE DIAMOND (Attorney For Plaintiff); JEFFREY V. CALCAGNO (Attorney For Plaintiff); CAROLYN TREGLIA (Attorney For Plaintiff); KARIN SCHWEIGER (Attorney For Plaintiff); PAIGE ZIRRITH (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -866,6 +1053,23 @@
       "court_type": "AGENCY APPEAL",
       "case_type": "BOARD OF REVISION OF TAXES-NPT",
       "attorneys": "AMANDA J. DOUGHERTY (Attorney For Appellee); FRANCESCO J. GRIECO (Attorney For Appellee)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260803339",
+      "caption": "WOODS VS ANSARI",
+      "raw_date": "01-DEC-2026",
+      "iso_date": "2026-12-01",
+      "time": "09:30 AM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "EMERGENCY MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MAJOR NON JURY EXPEDITED",
+      "case_type": "CONTRACTS OTHER",
+      "attorneys": "JOHN J. MCCREESH (Attorney For Defendant)",
       "trial_days": ""
     },
     {
@@ -910,7 +1114,7 @@
       "raw_date": "01-DEC-2026",
       "iso_date": "2026-12-01",
       "time": "09:30 AM",
-      "room": "Complex Litigation Ctr Rm 622",
+      "room": "Courtroom 254",
       "location": "City Hall",
       "event_type": "",
       "judge": "",
@@ -1001,7 +1205,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MUNICIPAL COURT APPEAL",
       "case_type": "MC - SUPPLEMENTAL ORDER",
-      "attorneys": "",
+      "attorneys": "DAVID H. DENENBERG (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -1291,23 +1495,6 @@
       "court_type": "Major Non-Jury",
       "case_type": "QUIET TITLE",
       "attorneys": "JAY E. KIVITZ (Attorney For Plaintiff)",
-      "trial_days": "1"
-    },
-    {
-      "program": "MJ",
-      "program_label": "Trial Dates Certain",
-      "case_id": "250401593",
-      "caption": "HERRERA ETAL VS ROSA ETAL",
-      "raw_date": "02-DEC-2026",
-      "iso_date": "2026-12-02",
-      "time": "09:30 AM",
-      "room": "Complex Litigation Ctr Rm 622",
-      "location": "City Hall",
-      "event_type": "",
-      "judge": "",
-      "court_type": "Major Non-Jury",
-      "case_type": "MOTOR VEHICLE ACCIDENT",
-      "attorneys": "FRANK MILILLO (Attorney For Plaintiff)",
       "trial_days": "1"
     },
     {
@@ -1750,6 +1937,23 @@
       "court_type": "RENT, LEASE & EJECTMENT",
       "case_type": "EJECTMENT",
       "attorneys": "SEAN L. PHELAN (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261004373",
+      "caption": "KUPA VS CARROLL",
+      "raw_date": "03-DEC-2026",
+      "iso_date": "2026-12-03",
+      "time": "09:30 AM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MUNICIPAL COURT APPEAL",
+      "case_type": "MC - SUPPLEMENTAL ORDER",
+      "attorneys": "MICHAEL JP. WILLIAMS (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -2350,23 +2554,6 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
-      "case_id": "2604T0179",
-      "caption": "CITY OF PHILADELPHIA VS FRIENDS HOUSING COOPERATIV",
-      "raw_date": "08-DEC-2026",
-      "iso_date": "2026-12-08",
-      "time": "01:30 PM",
-      "room": "Courtroom 633",
-      "location": "City Hall",
-      "event_type": "RULE RETURNABLE DATE",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "REAL ESTATE TAX LIEN PETITION",
-      "case_type": "REAL ESTATE TAX LIEN PETITION",
-      "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff); STEWART M. WEINTRAUB (Attorney For Respondent)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
       "case_id": "2605T0017",
       "caption": "US BANK NA VS MULLEN",
       "raw_date": "08-DEC-2026",
@@ -2753,6 +2940,40 @@
       "court_type": "PETITIONS",
       "case_type": "MISCELLANEOUS PETITION",
       "attorneys": "JEFFREY J. GOLDIN (Attorney For Petitioner); WILLIAM J. LEVANT (Attorney For Respondent); DANIEL R. UTAIN (Attorney For Respondent)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260600850",
+      "caption": "PNC BANK, NATIONAL ASSOCIATION VS DEJESUS ETAL",
+      "raw_date": "09-DEC-2026",
+      "iso_date": "2026-12-09",
+      "time": "01:30 PM",
+      "room": "Courtroom 633",
+      "location": "City Hall",
+      "event_type": "EMERGENCY MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "RENT, LEASE & EJECTMENT",
+      "case_type": "EJECTMENT",
+      "attorneys": "CRISTINA LYNN. CONNOR (Attorney For Plaintiff); EDWARD E. QAQISH (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261102278",
+      "caption": "CHV INVESTMENT LP VS JENNINGS",
+      "raw_date": "09-DEC-2026",
+      "iso_date": "2026-12-09",
+      "time": "01:30 PM",
+      "room": "Courtroom 633",
+      "location": "City Hall",
+      "event_type": "EMERGENCY MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MUNICIPAL COURT APPEAL",
+      "case_type": "MC - SUPPLEMENTAL ORDER",
+      "attorneys": "",
       "trial_days": ""
     },
     {
@@ -3925,7 +4146,7 @@
       "judge": "",
       "court_type": "Rent, Lease & Ejectment",
       "case_type": "EJECTMENT",
-      "attorneys": "",
+      "attorneys": "JEFFREY R. SOLAR (Attorney For Defendant)",
       "trial_days": "1"
     },
     {
@@ -6005,6 +6226,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "250901465",
+      "caption": "TRUMARK FINANCIAL CREDIT UNION VS GREEN ETAL",
+      "raw_date": "30-DEC-2026",
+      "iso_date": "2026-12-30",
+      "time": "12:00 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "JILL M. FEIN (Attorney For Plaintiff); KAITLIN D. SHIRE (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "260400604",
       "caption": "WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS I",
       "raw_date": "30-DEC-2026",
@@ -6085,6 +6323,23 @@
       "court_type": "REAL ESTATE TAX LIEN PETITION",
       "case_type": "REAL ESTATE TAX LIEN PETITION",
       "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff); RICHARD L. VANDERSLICE (Attorney For Respondent)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "2605T0193",
+      "caption": "CITY OF PHILADELPHIA VS SANIBEL CHRISTIAN LP",
+      "raw_date": "05-JAN-2027",
+      "iso_date": "2027-01-05",
+      "time": "01:30 PM",
+      "room": "Courtroom 633",
+      "location": "City Hall",
+      "event_type": "RULE RETURNABLE DATE",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "REAL ESTATE TAX LIEN PETITION",
+      "case_type": "REAL ESTATE TAX LIEN PETITION",
+      "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -7603,6 +7858,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "2505T0097",
+      "caption": "CITY OF PHILADELPHIA VS POWELL ETAL",
+      "raw_date": "19-JAN-2027",
+      "iso_date": "2027-01-19",
+      "time": "01:30 PM",
+      "room": "Courtroom 633",
+      "location": "City Hall",
+      "event_type": "RULE RETURNABLE DATE",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "REAL ESTATE TAX LIEN PETITION",
+      "case_type": "REAL ESTATE TAX LIEN PETITION",
+      "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "2511T0075",
       "caption": "CITY OF PHILADELPHIA VS THE ITALIAN AMERICAN SOCIA",
       "raw_date": "19-JAN-2027",
@@ -8311,7 +8583,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "PETITIONS",
       "case_type": "MISCELLANEOUS PETITION",
-      "attorneys": "",
+      "attorneys": "LOUIS A. BAYLES (Attorney For Respondent)",
       "trial_days": ""
     },
     {
