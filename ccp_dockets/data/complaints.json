@@ -1,5 +1,1258 @@
 [
   {
+    "case_id": "261200095",
+    "caption": "BERRY VS THE SPORTING CLUB",
+    "filing_date": "2026-12-01",
+    "filing_date_raw": "Tuesday , December 01st, 2026",
+    "court": "ARBITRATION",
+    "case_type": "BAD FAITH",
+    "jury": "NON JURY",
+    "status": "ARBITRATION HEARING SCHEDULED",
+    "plaintiffs": [
+      "BERRY, AISHA"
+    ],
+    "defendants": [
+      "THE SPORTING CLUB"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "PLAINTIFF",
+        "name": "BERRY, AISHA",
+        "address": "218 EAST ROOSEVELET BOULEVARD PHILADELPHIA PA 19120 (215)664-8342"
+      },
+      {
+        "seq": "2",
+        "type": "DEFENDANT",
+        "name": "THE SPORTING CLUB",
+        "address": "200 SOUTH BROAD STREET PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [
+      {
+        "event": "ARBITRATION HEARING",
+        "datetime": "31-AUG-2027 09:15 AM",
+        "room": "ARBITRATION CENTER",
+        "location": "1880 JFK BLVD 5TH FLOOR",
+        "judge": "unassigned"
+      }
+    ],
+    "entries": [
+      {
+        "date": "01-DEC-2026",
+        "time": "09:48 AM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:52 AM",
+        "type": "COMMENCEMENT OF CIVIL ACTION",
+        "party": ""
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:52 AM",
+        "type": "SHERIFF'S SURCHARGE 1 DEFT",
+        "party": ""
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:52 AM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "BERRY, AISHA"
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:54 AM",
+        "type": "ARBITRATION HEARING SCHEDULED",
+        "party": ""
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:54 AM",
+        "type": "APPLICATION WAIVE FEES & COST",
+        "party": "BERRY, AISHA"
+      }
+    ],
+    "last_entry": {
+      "date": "01-DEC-2026",
+      "time": "09:54 AM",
+      "type": "APPLICATION WAIVE FEES & COST",
+      "party": "BERRY, AISHA"
+    },
+    "entry_count": 6
+  },
+  {
+    "case_id": "261200096",
+    "caption": "VELOCITY INVESTMENTS, LLC VS MILLAN",
+    "filing_date": "2026-11-27",
+    "filing_date_raw": "Friday , November 27th, 2026",
+    "court": "ARBITRATION",
+    "case_type": "CONTRACTS OTHER",
+    "jury": "NON JURY",
+    "status": "ARBITRATION HEARING SCHEDULED",
+    "plaintiffs": [
+      "VELOCITY INVESTMENTS, LLC"
+    ],
+    "defendants": [
+      "MILLAN, RODRIGO"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "TSAROUHIS, DEMETRIOS H",
+        "address": "1619 HAMILTON ST ALLENTOWN PA 18102 (610)628-2440 dht@pacollections.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "VELOCITY INVESTMENTS, LLC",
+        "address": "1800 ROUTE 34 BLDG. 3, SUITE 305 WALL TOWNSHIP NJ 07719"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "MILLAN, RODRIGO",
+        "address": "1008 LORRAINE ST PHILADELPHIA PA 19116"
+      }
+    ],
+    "events": [
+      {
+        "event": "ARBITRATION HEARING",
+        "datetime": "30-AUG-2027 09:15 AM",
+        "room": "ARBITRATION CENTER",
+        "location": "1880 JFK BLVD 5TH FLOOR",
+        "judge": "unassigned"
+      }
+    ],
+    "entries": [
+      {
+        "date": "27-NOV-2026",
+        "time": "10:14 AM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:14 AM",
+        "type": "COMMENCEMENT OF CIVIL ACTION",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:14 AM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:14 AM",
+        "type": "CASE MANAGEMENT ORDER ISSUED",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:59 AM",
+        "type": "ARBITRATION HEARING SCHEDULED",
+        "party": ""
+      }
+    ],
+    "last_entry": {
+      "date": "01-DEC-2026",
+      "time": "09:59 AM",
+      "type": "ARBITRATION HEARING SCHEDULED",
+      "party": ""
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200094",
+    "caption": "VELOCITY INVESTMENTS, LLC VS REIZE",
+    "filing_date": "2026-11-27",
+    "filing_date_raw": "Friday , November 27th, 2026",
+    "court": "ARBITRATION",
+    "case_type": "CONTRACTS OTHER",
+    "jury": "NON JURY",
+    "status": "ARBITRATION HEARING SCHEDULED",
+    "plaintiffs": [
+      "VELOCITY INVESTMENTS, LLC"
+    ],
+    "defendants": [
+      "REIZE, MICHELLE"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "TSAROUHIS, DEMETRIOS H",
+        "address": "1619 HAMILTON ST ALLENTOWN PA 18102 (610)628-2440 dht@pacollections.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "VELOCITY INVESTMENTS, LLC",
+        "address": "1800 ROUTE 34 BLDG. 3, SUITE 305 WALL TOWNSHIP NJ 07719"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "REIZE, MICHELLE",
+        "address": "6351 OVERBROOK AVE APT 206A PHILADELPHIA PA 19151-2658"
+      }
+    ],
+    "events": [
+      {
+        "event": "ARBITRATION HEARING",
+        "datetime": "30-AUG-2027 09:15 AM",
+        "room": "ARBITRATION CENTER",
+        "location": "1880 JFK BLVD 5TH FLOOR",
+        "judge": "unassigned"
+      }
+    ],
+    "entries": [
+      {
+        "date": "27-NOV-2026",
+        "time": "10:07 AM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:07 AM",
+        "type": "COMMENCEMENT OF CIVIL ACTION",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:07 AM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:07 AM",
+        "type": "CASE MANAGEMENT ORDER ISSUED",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:32 AM",
+        "type": "ARBITRATION HEARING SCHEDULED",
+        "party": ""
+      }
+    ],
+    "last_entry": {
+      "date": "01-DEC-2026",
+      "time": "09:32 AM",
+      "type": "ARBITRATION HEARING SCHEDULED",
+      "party": ""
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200093",
+    "caption": "VELOCITY INVESTMENTS, LLC VS TURPIN",
+    "filing_date": "2026-11-27",
+    "filing_date_raw": "Friday , November 27th, 2026",
+    "court": "ARBITRATION",
+    "case_type": "CONTRACTS OTHER",
+    "jury": "NON JURY",
+    "status": "ARBITRATION HEARING SCHEDULED",
+    "plaintiffs": [
+      "VELOCITY INVESTMENTS, LLC"
+    ],
+    "defendants": [
+      "TURPIN, MICHAEL"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "TSAROUHIS, DEMETRIOS H",
+        "address": "1619 HAMILTON ST ALLENTOWN PA 18102 (610)628-2440 dht@pacollections.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "VELOCITY INVESTMENTS, LLC",
+        "address": "1800 ROUTE 34 BLDG. 3, SUITE 305 WALL TOWNSHIP NJ 07719"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "TURPIN, MICHAEL",
+        "address": "4178 POPLAR ST PHILADELPHIA PA 19104"
+      }
+    ],
+    "events": [
+      {
+        "event": "ARBITRATION HEARING",
+        "datetime": "30-AUG-2027 09:15 AM",
+        "room": "ARBITRATION CENTER",
+        "location": "1880 JFK BLVD 5TH FLOOR",
+        "judge": "unassigned"
+      }
+    ],
+    "entries": [
+      {
+        "date": "27-NOV-2026",
+        "time": "10:00 AM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:00 AM",
+        "type": "COMMENCEMENT OF CIVIL ACTION",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:00 AM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "10:00 AM",
+        "type": "CASE MANAGEMENT ORDER ISSUED",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:26 AM",
+        "type": "ARBITRATION HEARING SCHEDULED",
+        "party": ""
+      }
+    ],
+    "last_entry": {
+      "date": "01-DEC-2026",
+      "time": "09:26 AM",
+      "type": "ARBITRATION HEARING SCHEDULED",
+      "party": ""
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200092",
+    "caption": "VELOCITY INVESTMENTS, LLC VS OTERO",
+    "filing_date": "2026-11-27",
+    "filing_date_raw": "Friday , November 27th, 2026",
+    "court": "ARBITRATION",
+    "case_type": "CONTRACTS OTHER",
+    "jury": "NON JURY",
+    "status": "ARBITRATION HEARING SCHEDULED",
+    "plaintiffs": [
+      "VELOCITY INVESTMENTS, LLC"
+    ],
+    "defendants": [
+      "OTERO, BRADLEY"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "TSAROUHIS, DEMETRIOS H",
+        "address": "1619 HAMILTON ST ALLENTOWN PA 18102 (610)628-2440 dht@pacollections.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "VELOCITY INVESTMENTS, LLC",
+        "address": "1800 ROUTE 34 BLDG. 3, SUITE 305 WALL TOWNSHIP NJ 07719"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "OTERO, BRADLEY",
+        "address": "2525 N 12TH ST PHILADELPHIA PA 19133-1124"
+      }
+    ],
+    "events": [
+      {
+        "event": "ARBITRATION HEARING",
+        "datetime": "30-AUG-2027 09:15 AM",
+        "room": "ARBITRATION CENTER",
+        "location": "1880 JFK BLVD 5TH FLOOR",
+        "judge": "unassigned"
+      }
+    ],
+    "entries": [
+      {
+        "date": "27-NOV-2026",
+        "time": "09:56 AM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "09:56 AM",
+        "type": "COMMENCEMENT OF CIVIL ACTION",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "09:56 AM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "09:56 AM",
+        "type": "CASE MANAGEMENT ORDER ISSUED",
+        "party": "TSAROUHIS, DEMETRIOS H"
+      },
+      {
+        "date": "01-DEC-2026",
+        "time": "09:23 AM",
+        "type": "ARBITRATION HEARING SCHEDULED",
+        "party": ""
+      }
+    ],
+    "last_entry": {
+      "date": "01-DEC-2026",
+      "time": "09:23 AM",
+      "type": "ARBITRATION HEARING SCHEDULED",
+      "party": ""
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200091",
+    "caption": "MACK VS THAI ETAL",
+    "filing_date": "2026-11-27",
+    "filing_date_raw": "Friday , November 27th, 2026",
+    "court": "MAJOR JURY-STANDARD",
+    "case_type": "PERSONAL INJURY - OTHER",
+    "jury": "JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "MACK, LINDA"
+    ],
+    "defendants": [
+      "THAI, CINDY",
+      "OLNEY NAILS, INC",
+      "JOHN DOES #1-10"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "LEMIEUX-FILLERY, MARY E",
+        "address": "1500 JFK BLVD SUITE 1240 PHILADELPHIA PA 19102 (856)433-6179 maryf@ericshore.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "MACK, LINDA",
+        "address": "5727 NORTH 7TH STREET PHILADELPHIA PA 19120"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "THAI, CINDY",
+        "address": "2345 SOUTH BUCKNELL STREET PHILADELPHIA PA 19145"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "OLNEY NAILS, INC",
+        "address": "101 EAST OLNEY AVENUE, SUITE B PHILADELPHIA PA 19120"
+      },
+      {
+        "seq": "5",
+        "type": "DEFENDANT",
+        "name": "JOHN DOES #1-10",
+        "address": "UNKNOWN UNKNOWN PA 19120"
+      },
+      {
+        "seq": "6",
+        "type": "TEAM LEADER",
+        "name": "LEVIN, CRAIG R",
+        "address": "CITY HALL PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "27-NOV-2026",
+        "time": "08:38 AM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:38 AM",
+        "type": "COMMENCEMENT CIVIL ACTION JURY",
+        "party": "LEMIEUX-FILLERY, MARY E"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:38 AM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "LEMIEUX-FILLERY, MARY E"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:38 AM",
+        "type": "JURY TRIAL PERFECTED",
+        "party": "LEMIEUX-FILLERY, MARY E"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:38 AM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "LEMIEUX-FILLERY, MARY E"
+      }
+    ],
+    "last_entry": {
+      "date": "27-NOV-2026",
+      "time": "08:38 AM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "LEMIEUX-FILLERY, MARY E"
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200090",
+    "caption": "GREEN VS HESKES ETAL",
+    "filing_date": "2026-11-27",
+    "filing_date_raw": "Friday , November 27th, 2026",
+    "court": "MAJOR JURY-EXPEDITED",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "jury": "JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "GREEN, TENE"
+    ],
+    "defendants": [
+      "HESKES, NICK",
+      "TOLBERT, JESSICA J"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "GAYNIER, KELSEY",
+        "address": "1800 JOHN F. KENNEDY BOULEVARD SUITE 810 PHILADELPHIA PA 19103 (215)564-1800 gaynierk@jchaikenlaw.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "GREEN, TENE",
+        "address": "6622 LEBANON AVENUE PHILADELPHIA PA 19151"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "HESKES, NICK",
+        "address": "4614 CHESTER AVENUE PHILADELPHIA PA 19143"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "TOLBERT, JESSICA J",
+        "address": "4614 CHESTER AVENUE PHILADELPHIA PA 19143"
+      },
+      {
+        "seq": "5",
+        "type": "TEAM LEADER",
+        "name": "LEVIN, CRAIG R",
+        "address": "CITY HALL PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "27-NOV-2026",
+        "time": "08:07 AM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:07 AM",
+        "type": "COMMENCEMENT CIVIL ACTION JURY",
+        "party": "GAYNIER, KELSEY"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:07 AM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "GAYNIER, KELSEY"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:07 AM",
+        "type": "JURY TRIAL PERFECTED",
+        "party": "GAYNIER, KELSEY"
+      },
+      {
+        "date": "27-NOV-2026",
+        "time": "08:07 AM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "GAYNIER, KELSEY"
+      }
+    ],
+    "last_entry": {
+      "date": "27-NOV-2026",
+      "time": "08:07 AM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "GAYNIER, KELSEY"
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200089",
+    "caption": "GRIMNER VS MASSARO-GIORDANO ETAL",
+    "filing_date": "2026-11-26",
+    "filing_date_raw": "Thursday , November 26th, 2026",
+    "court": "MAJOR JURY-COMPLEX",
+    "case_type": "MALPRACTICE - MEDICAL",
+    "jury": "JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "GRIMNER, CHRISTINE"
+    ],
+    "defendants": [
+      "WILLS EYE OPTHALMOLOGY CLINIC, INC",
+      "DOE 1-10, JOHN",
+      "JOHN DOE CORPORATIONS 1-10",
+      "MASSARO-GIORDANO, GIACOMINA",
+      "SCHEIE EYE INSTITUTE",
+      "ARMENTI, STEPHEN",
+      "KAUR NAGRA, PARVEEN",
+      "PENN PRESBYTERIAN MEDICAL CENTER",
+      "HOSPITAL OF THE UNIVERSITY OF PENNSYLVANIA",
+      "THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA",
+      "CLINICAL PRACTICES OF THE UNIVERSITY OF PENNSYLVANIA"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "GRACE, RYAN R",
+        "address": "126 W. MINER ST. WEST CHESTER PA 19382 (610)357-1823 rgrace@bellwoarkelly.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "GRIMNER, CHRISTINE",
+        "address": "11 VENICE AVENUE WILDWOOD NJ 08260"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "WILLS EYE OPTHALMOLOGY CLINIC, INC",
+        "address": "840 WALNUT STREET PHILADELPHIA PA 19107"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "DOE 1-10, JOHN",
+        "address": "UNNOWN UNKOWN PA UNKOWN"
+      },
+      {
+        "seq": "5",
+        "type": "DEFENDANT",
+        "name": "JOHN DOE CORPORATIONS 1-10",
+        "address": "UNKNOWN UNKNOWN PA UNKNOWN"
+      },
+      {
+        "seq": "6",
+        "type": "DEFENDANT",
+        "name": "MASSARO-GIORDANO, GIACOMINA",
+        "address": "51 NORTH 39TH STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "7",
+        "type": "DEFENDANT",
+        "name": "SCHEIE EYE INSTITUTE",
+        "address": "51 NORTH 39TH STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "8",
+        "type": "DEFENDANT",
+        "name": "ARMENTI, STEPHEN",
+        "address": "51 NORTH 39TH STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "9",
+        "type": "DEFENDANT",
+        "name": "KAUR NAGRA, PARVEEN",
+        "address": "51 NORTH 39TH STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "10",
+        "type": "DEFENDANT",
+        "name": "PENN PRESBYTERIAN MEDICAL CENTER",
+        "address": "51 NORTH 39TH STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "11",
+        "type": "DEFENDANT",
+        "name": "HOSPITAL OF THE UNIVERSITY OF PENNSYLVANIA",
+        "address": "3400 SPRUCE STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "12",
+        "type": "DEFENDANT",
+        "name": "THE TRUSTEES OF THE UNIVERSITY OF PENNSYLVANIA",
+        "address": "3451 WALNUT STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "13",
+        "type": "DEFENDANT",
+        "name": "CLINICAL PRACTICES OF THE UNIVERSITY OF PENNSYLVANIA",
+        "address": "3400 SPRUCE STREET PHILADELPHIA PA 19104"
+      },
+      {
+        "seq": "14",
+        "type": "TEAM LEADER",
+        "name": "LEVIN, CRAIG R",
+        "address": "CITY HALL PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "26-NOV-2026",
+        "time": "11:45 PM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "26-NOV-2026",
+        "time": "11:45 PM",
+        "type": "COMMENCEMENT CIVIL ACTION JURY",
+        "party": "GRACE, RYAN R"
+      },
+      {
+        "date": "26-NOV-2026",
+        "time": "11:45 PM",
+        "type": "PRAE TO ISSUE WRIT OF SUMMONS",
+        "party": "GRACE, RYAN R"
+      },
+      {
+        "date": "26-NOV-2026",
+        "time": "11:45 PM",
+        "type": "JURY TRIAL PERFECTED",
+        "party": "GRACE, RYAN R"
+      },
+      {
+        "date": "26-NOV-2026",
+        "time": "11:45 PM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "GRACE, RYAN R"
+      }
+    ],
+    "last_entry": {
+      "date": "26-NOV-2026",
+      "time": "11:45 PM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "GRACE, RYAN R"
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200088",
+    "caption": "CICALESE VS ODULAJA ETAL",
+    "filing_date": "2026-11-25",
+    "filing_date_raw": "Wednesday, November 25th, 2026",
+    "court": "MAJOR JURY-STANDARD",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "jury": "JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "CICALESE, STEPHEN"
+    ],
+    "defendants": [
+      "ODULAJA, BISOLA ALAGBEDE",
+      "OLOJO, ABIOLA O",
+      "DOE 1, JOHN",
+      "DOE 2, JOHN"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "BARISH, MIRIAM B",
+        "address": "ONE LOGAN SQUARE 130 NORTH 18TH STREET SUITE 1600 PHILADELPHIA PA 19103 (215)790-4571 mbarish@anapolweiss.com"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "CICALESE, STEPHEN",
+        "address": "229 BOOTHBY COURT SEWELL NJ 08080"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "ODULAJA, BISOLA ALAGBEDE",
+        "address": "366 INDEPENDENCE BLVD LAWNSIDE NJ 08045"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "OLOJO, ABIOLA O",
+        "address": "438 PARKVIEW CT. APT. D SALISBURY MD 21804"
+      },
+      {
+        "seq": "5",
+        "type": "DEFENDANT",
+        "name": "DOE 1, JOHN",
+        "address": "123 MAIN STREET ANYTIME PA 19123"
+      },
+      {
+        "seq": "6",
+        "type": "DEFENDANT",
+        "name": "DOE 2, JOHN",
+        "address": "123 MAIN STREET ANYTIME PA 19123"
+      },
+      {
+        "seq": "7",
+        "type": "TEAM LEADER",
+        "name": "LEVIN, CRAIG R",
+        "address": "CITY HALL PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "25-NOV-2026",
+        "time": "07:57 PM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:57 PM",
+        "type": "COMMENCEMENT CIVIL ACTION JURY",
+        "party": "BARISH, MIRIAM B"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:57 PM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "BARISH, MIRIAM B"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:57 PM",
+        "type": "JURY TRIAL PERFECTED",
+        "party": "BARISH, MIRIAM B"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:57 PM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "BARISH, MIRIAM B"
+      }
+    ],
+    "last_entry": {
+      "date": "25-NOV-2026",
+      "time": "07:57 PM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "BARISH, MIRIAM B"
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200087",
+    "caption": "STIFFLER VS KANOUFF ETAL",
+    "filing_date": "2026-11-25",
+    "filing_date_raw": "Wednesday, November 25th, 2026",
+    "court": "MAJOR NON JURY",
+    "case_type": "REPLEVIN",
+    "jury": "NON JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "STIFFLER, MARK"
+    ],
+    "defendants": [
+      "KANOUFF, YVETTE",
+      "APEX REALTY LLC",
+      "MERIDIAN BANK",
+      "MARTINDELL, CLARENCE",
+      "CURRY, MICHAEL"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "PRO SE FILER",
+        "name": "STIFFLER, MARK",
+        "address": "4023 KENNETT PIKE SUITE 50294 WILMINGTON DE 19807 (610)909-5253"
+      },
+      {
+        "seq": "2",
+        "type": "PLAINTIFF",
+        "name": "STIFFLER, MARK",
+        "address": "4023 KENNETT PIKE #50294 WILMINGTON DE 19807"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "KANOUFF, YVETTE",
+        "address": "210 W WASHINGTON SQUARE UNIT PHSE PHILADELPHIA PA 19106"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "APEX REALTY LLC",
+        "address": "9 OLD LINCOLN HIGHWAY MALVERN PA 19355"
+      },
+      {
+        "seq": "5",
+        "type": "DEFENDANT",
+        "name": "MERIDIAN BANK",
+        "address": "9 OLD LINCOLN HIGHWAY MALVERN PA 19355"
+      },
+      {
+        "seq": "6",
+        "type": "DEFENDANT",
+        "name": "MARTINDELL, CLARENCE",
+        "address": "9 OLD LINCOLN HIGHWAY MALVERN PA 19355"
+      },
+      {
+        "seq": "7",
+        "type": "DEFENDANT",
+        "name": "CURRY, MICHAEL",
+        "address": "9 OLD LINCOLN HIGHWAY MALVERN PA 19355"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "25-NOV-2026",
+        "time": "07:20 PM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:20 PM",
+        "type": "COMMENCEMENT OF CIVIL ACTION",
+        "party": "STIFFLER, MARK"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:20 PM",
+        "type": "COMPLAINT FILED NOTICE GIVEN",
+        "party": "STIFFLER, MARK"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:20 PM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "STIFFLER, MARK"
+      }
+    ],
+    "last_entry": {
+      "date": "25-NOV-2026",
+      "time": "07:20 PM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "STIFFLER, MARK"
+    },
+    "entry_count": 4
+  },
+  {
+    "case_id": "261200086",
+    "caption": "MCALLISTER VS JOHNSON & JOHNSON ETAL",
+    "filing_date": "2026-11-25",
+    "filing_date_raw": "Wednesday, November 25th, 2026",
+    "court": "MAJOR JURY-COMPLEX",
+    "case_type": "PRODUCT LIABILITY",
+    "jury": "JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "MCALLISTER, STEPHANIE"
+    ],
+    "defendants": [
+      "JOHNSON & JOHNSON",
+      "JANSSEN PHARMACEUTICALS, INC.",
+      "JANSSEN RESEARCH & DEVELOPMENT, LLC",
+      "ELI LILLY AND COMPANY"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "WISNER, ROBERT BRENT",
+        "address": "11111 SANTA MONICA BLVD STE 1750 LOS ANGELES CA 90025 (310)207-3233 rbwisner@wisnerbaum.com"
+      },
+      {
+        "seq": "2",
+        "type": "DEFENDANT",
+        "name": "JOHNSON & JOHNSON",
+        "address": "1 JOHNSON & JOHNSON PLAZA NEW BRUNSWICK NJ 08933"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "JANSSEN PHARMACEUTICALS, INC.",
+        "address": "1125 TRENTON HARBOURTON RD TITUSVILLE NJ 08560"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "JANSSEN RESEARCH & DEVELOPMENT, LLC",
+        "address": "920 US ROUTE 202 RARITAN NJ 08869"
+      },
+      {
+        "seq": "5",
+        "type": "DEFENDANT",
+        "name": "ELI LILLY AND COMPANY",
+        "address": "LILLY CORPORATE CENTER INDIANAPOLIS IN 46285"
+      },
+      {
+        "seq": "6",
+        "type": "PLAINTIFF",
+        "name": "MCALLISTER, STEPHANIE",
+        "address": "77 S WASHINGTON STREET SEATTLE WA 98104"
+      },
+      {
+        "seq": "7",
+        "type": "TEAM LEADER",
+        "name": "LEVIN, CRAIG R",
+        "address": "CITY HALL PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "25-NOV-2026",
+        "time": "07:06 PM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:06 PM",
+        "type": "COMMENCEMENT CIVIL ACTION JURY",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:06 PM",
+        "type": "PRAE TO ISSUE WRIT OF SUMMONS",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:06 PM",
+        "type": "JURY TRIAL PERFECTED",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:06 PM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "WISNER, ROBERT BRENT"
+      }
+    ],
+    "last_entry": {
+      "date": "25-NOV-2026",
+      "time": "07:06 PM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "WISNER, ROBERT BRENT"
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200085",
+    "caption": "SCIANDRA VS JOHNSON & JOHNSON ETAL",
+    "filing_date": "2026-11-25",
+    "filing_date_raw": "Wednesday, November 25th, 2026",
+    "court": "MAJOR JURY-COMPLEX",
+    "case_type": "PRODUCT LIABILITY",
+    "jury": "JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "SCIANDRA, JENNIFER"
+    ],
+    "defendants": [
+      "JOHNSON & JOHNSON",
+      "JANSSEN PHARMACEUTICALS, INC.",
+      "JANSSEN RESEARCH & DEVELOPMENT, LLC"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "WISNER, ROBERT BRENT",
+        "address": "11111 SANTA MONICA BLVD STE 1750 LOS ANGELES CA 90025 (310)207-3233 rbwisner@wisnerbaum.com"
+      },
+      {
+        "seq": "2",
+        "type": "DEFENDANT",
+        "name": "JOHNSON & JOHNSON",
+        "address": "1 JOHNSON & JOHNSON PLAZA NEW BRUNSWICK NJ 08933"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "JANSSEN PHARMACEUTICALS, INC.",
+        "address": "JANSSEN PHARMACEUTICALS, INC. TITUSVILLE NJ 08560"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "JANSSEN RESEARCH & DEVELOPMENT, LLC",
+        "address": "920 US ROUTE 202 RARITAN NJ 08869"
+      },
+      {
+        "seq": "5",
+        "type": "PLAINTIFF",
+        "name": "SCIANDRA, JENNIFER",
+        "address": "10 E LEE STREET, #1707 BALTIMORE MD 21202"
+      },
+      {
+        "seq": "6",
+        "type": "TEAM LEADER",
+        "name": "LEVIN, CRAIG R",
+        "address": "CITY HALL PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "25-NOV-2026",
+        "time": "07:04 PM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:04 PM",
+        "type": "COMMENCEMENT CIVIL ACTION JURY",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:04 PM",
+        "type": "PRAE TO ISSUE WRIT OF SUMMONS",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:04 PM",
+        "type": "JURY TRIAL PERFECTED",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:04 PM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "WISNER, ROBERT BRENT"
+      }
+    ],
+    "last_entry": {
+      "date": "25-NOV-2026",
+      "time": "07:04 PM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "WISNER, ROBERT BRENT"
+    },
+    "entry_count": 5
+  },
+  {
+    "case_id": "261200084",
+    "caption": "POPE VS JOHNSON & JOHNSON ETAL",
+    "filing_date": "2026-11-25",
+    "filing_date_raw": "Wednesday, November 25th, 2026",
+    "court": "MAJOR JURY-COMPLEX",
+    "case_type": "PRODUCT LIABILITY",
+    "jury": "JURY",
+    "status": "WAITING TO LIST CASE MGMT CONF",
+    "plaintiffs": [
+      "POPE, BONNIE"
+    ],
+    "defendants": [
+      "JOHNSON & JOHNSON",
+      "JANSSEN PHARMACEUTICALS, INC.",
+      "JANSSEN RESEARCH & DEVELOPMENT, LLC"
+    ],
+    "parties": [
+      {
+        "seq": "1",
+        "type": "ATTORNEY FOR PLAINTIFF",
+        "name": "WISNER, ROBERT BRENT",
+        "address": "11111 SANTA MONICA BLVD STE 1750 LOS ANGELES CA 90025 (310)207-3233 rbwisner@wisnerbaum.com"
+      },
+      {
+        "seq": "2",
+        "type": "DEFENDANT",
+        "name": "JOHNSON & JOHNSON",
+        "address": "1 JOHNSON & JOHNSON PLAZA NEW BRUNSWICK NJ 08933"
+      },
+      {
+        "seq": "3",
+        "type": "DEFENDANT",
+        "name": "JANSSEN PHARMACEUTICALS, INC.",
+        "address": "1125 TRENTON HARBOURTON RD TITUSVILLE NJ 08560"
+      },
+      {
+        "seq": "4",
+        "type": "DEFENDANT",
+        "name": "JANSSEN RESEARCH & DEVELOPMENT, LLC",
+        "address": "920 US ROUTE 202 RARITAN NJ 08869"
+      },
+      {
+        "seq": "5",
+        "type": "PLAINTIFF",
+        "name": "POPE, BONNIE",
+        "address": "6370 OXFORD AVE, APT C PHILADELPHIA PA 19111"
+      },
+      {
+        "seq": "6",
+        "type": "TEAM LEADER",
+        "name": "LEVIN, CRAIG R",
+        "address": "CITY HALL PHILADELPHIA PA 19107"
+      }
+    ],
+    "events": [],
+    "entries": [
+      {
+        "date": "25-NOV-2026",
+        "time": "07:03 PM",
+        "type": "ACTIVE CASE",
+        "party": ""
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:03 PM",
+        "type": "COMMENCEMENT CIVIL ACTION JURY",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:03 PM",
+        "type": "PRAE TO ISSUE WRIT OF SUMMONS",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:03 PM",
+        "type": "JURY TRIAL PERFECTED",
+        "party": "WISNER, ROBERT BRENT"
+      },
+      {
+        "date": "25-NOV-2026",
+        "time": "07:03 PM",
+        "type": "WAITING TO LIST CASE MGMT CONF",
+        "party": "WISNER, ROBERT BRENT"
+      }
+    ],
+    "last_entry": {
+      "date": "25-NOV-2026",
+      "time": "07:03 PM",
+      "type": "WAITING TO LIST CASE MGMT CONF",
+      "party": "WISNER, ROBERT BRENT"
+    },
+    "entry_count": 5
+  },
+  {
     "case_id": "261103256",
     "caption": "MATHEWS VS ZIMMERMAN ETAL",
     "filing_date": "2026-11-25",
@@ -166153,481 +167406,5 @@
       "party": ""
     },
     "entry_count": 5
-  },
-  {
-    "case_id": "261100035",
-    "caption": "GRANT VS OUTSIDE-IN SCHOOL ETAL",
-    "filing_date": "2026-10-31",
-    "filing_date_raw": "Saturday , October 31st, 2026",
-    "court": "MAJOR NON JURY",
-    "case_type": "PERSONAL INJURY - OTHER",
-    "jury": "NON JURY",
-    "status": "WAITING TO LIST CASE MGMT CONF",
-    "plaintiffs": [
-      "GRANT, NAZIER"
-    ],
-    "defendants": [
-      "OUTSIDE-IN SCHOOL",
-      "OUTSIDE-IN SCHOOL OF EXPERIENTIAL EDUCATION"
-    ],
-    "parties": [
-      {
-        "seq": "1",
-        "type": "ATTORNEY FOR PLAINTIFF",
-        "name": "CORNISH, DAVID WESLEY",
-        "address": "230 SOUTH BROAD STREET 17TH FLOOR PHILADELPHIA PA 19102 (215)990-8686 cornerstonelegalgroup@gmail.com"
-      },
-      {
-        "seq": "2",
-        "type": "PLAINTIFF",
-        "name": "GRANT, NAZIER",
-        "address": "538 SOUTH 15TH STREET HARRISBURG PA 17104"
-      },
-      {
-        "seq": "3",
-        "type": "DEFENDANT",
-        "name": "OUTSIDE-IN SCHOOL",
-        "address": "196 HAMILL SCHOOL ROAD BOLIVAR PA 15923"
-      },
-      {
-        "seq": "4",
-        "type": "DEFENDANT",
-        "name": "OUTSIDE-IN SCHOOL OF EXPERIENTIAL EDUCATION",
-        "address": "196 HAMILL SCHOOL ROAD BOLIVAR PA 15923"
-      }
-    ],
-    "events": [],
-    "entries": [
-      {
-        "date": "31-OCT-2026",
-        "time": "11:48 PM",
-        "type": "ACTIVE CASE",
-        "party": ""
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "11:48 PM",
-        "type": "COMMENCEMENT OF CIVIL ACTION",
-        "party": "CORNISH, DAVID WESLEY"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "11:48 PM",
-        "type": "PRAE TO ISSUE WRIT OF SUMMONS",
-        "party": "CORNISH, DAVID WESLEY"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "11:48 PM",
-        "type": "WAITING TO LIST CASE MGMT CONF",
-        "party": "CORNISH, DAVID WESLEY"
-      }
-    ],
-    "last_entry": {
-      "date": "31-OCT-2026",
-      "time": "11:48 PM",
-      "type": "WAITING TO LIST CASE MGMT CONF",
-      "party": "CORNISH, DAVID WESLEY"
-    },
-    "entry_count": 4
-  },
-  {
-    "case_id": "261100027",
-    "caption": "SLOANE VS DISTINGUISHED MEMORIAL CHAPELS, INC. ETA",
-    "filing_date": "2026-10-31",
-    "filing_date_raw": "Saturday , October 31st, 2026",
-    "court": "MAJOR NON JURY",
-    "case_type": "PREMISES LIABILITY, SLIP/FALL",
-    "jury": "NON JURY",
-    "status": "WAITING TO LIST CASE MGMT CONF",
-    "plaintiffs": [
-      "SLOANE, KORENA"
-    ],
-    "defendants": [
-      "DISTINGUISHED MEMORIAL CHAPELS, INC.",
-      "CHI & HAN, LLC",
-      "CITY OF PHILADELPHIA"
-    ],
-    "parties": [
-      {
-        "seq": "1",
-        "type": "ATTORNEY FOR PLAINTIFF",
-        "name": "BENDO, MARC C",
-        "address": "1704 LOCUST ST 3RD FLOOR PHILADELPHIA PA 19103 (215)790-1220 bendolaw@yahoo.com"
-      },
-      {
-        "seq": "2",
-        "type": "PLAINTIFF",
-        "name": "SLOANE, KORENA",
-        "address": "2328 N. LAWRENCE STREET PHILADELPHIA PA 19133"
-      },
-      {
-        "seq": "3",
-        "type": "DEFENDANT",
-        "name": "DISTINGUISHED MEMORIAL CHAPELS, INC.",
-        "address": "544-48 N. 52ND STREET PHILADELPHIA PA 19131"
-      },
-      {
-        "seq": "4",
-        "type": "DEFENDANT",
-        "name": "CHI & HAN, LLC",
-        "address": "10 BRIARCREEK DRIVE VOORHEES NJ 08043"
-      },
-      {
-        "seq": "5",
-        "type": "DEFENDANT",
-        "name": "CITY OF PHILADELPHIA",
-        "address": "1515 ARCH STREET 14TH FLOOR PHILADELPHIA PA 19102"
-      }
-    ],
-    "events": [],
-    "entries": [
-      {
-        "date": "31-OCT-2026",
-        "time": "04:10 PM",
-        "type": "ACTIVE CASE",
-        "party": ""
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "04:10 PM",
-        "type": "COMMENCEMENT OF CIVIL ACTION",
-        "party": "BENDO, MARC C"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "04:10 PM",
-        "type": "COMPLAINT FILED NOTICE GIVEN",
-        "party": "BENDO, MARC C"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "04:10 PM",
-        "type": "WAITING TO LIST CASE MGMT CONF",
-        "party": "BENDO, MARC C"
-      }
-    ],
-    "last_entry": {
-      "date": "31-OCT-2026",
-      "time": "04:10 PM",
-      "type": "WAITING TO LIST CASE MGMT CONF",
-      "party": "BENDO, MARC C"
-    },
-    "entry_count": 4
-  },
-  {
-    "case_id": "261100025",
-    "caption": "CARTER VS CARSON VALLEY CHILDREN?S AID ETAL",
-    "filing_date": "2026-10-31",
-    "filing_date_raw": "Saturday , October 31st, 2026",
-    "court": "MAJOR NON JURY",
-    "case_type": "PERSONAL INJURY - OTHER",
-    "jury": "NON JURY",
-    "status": "WAITING TO LIST CASE MGMT CONF",
-    "plaintiffs": [
-      "CARTER, ZYKEE"
-    ],
-    "defendants": [
-      "CARSON VALLEY CHILDREN?S AID",
-      "CARSON VALLEY CHILDREN?S AID INC"
-    ],
-    "parties": [
-      {
-        "seq": "1",
-        "type": "ATTORNEY FOR PLAINTIFF",
-        "name": "CORNISH, DAVID WESLEY",
-        "address": "230 SOUTH BROAD STREET 17TH FLOOR PHILADELPHIA PA 19102 (215)990-8686 cornerstonelegalgroup@gmail.com"
-      },
-      {
-        "seq": "2",
-        "type": "PLAINTIFF",
-        "name": "CARTER, ZYKEE",
-        "address": "1212 POWELL STREET NORRISTOWN PA 19401"
-      },
-      {
-        "seq": "3",
-        "type": "DEFENDANT",
-        "name": "CARSON VALLEY CHILDREN?S AID",
-        "address": "1500 MARKET STREET PHILADELPHIA PA 19102"
-      },
-      {
-        "seq": "4",
-        "type": "DEFENDANT",
-        "name": "CARSON VALLEY CHILDREN?S AID INC",
-        "address": "1500 MARKET STREET PHILADELPHIA PA 19102"
-      }
-    ],
-    "events": [],
-    "entries": [
-      {
-        "date": "31-OCT-2026",
-        "time": "11:59 PM",
-        "type": "ACTIVE CASE",
-        "party": ""
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "11:59 PM",
-        "type": "COMMENCEMENT OF CIVIL ACTION",
-        "party": "CORNISH, DAVID WESLEY"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "11:59 PM",
-        "type": "PRAE TO ISSUE WRIT OF SUMMONS",
-        "party": "CORNISH, DAVID WESLEY"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "11:59 PM",
-        "type": "WAITING TO LIST CASE MGMT CONF",
-        "party": "CORNISH, DAVID WESLEY"
-      }
-    ],
-    "last_entry": {
-      "date": "31-OCT-2026",
-      "time": "11:59 PM",
-      "type": "WAITING TO LIST CASE MGMT CONF",
-      "party": "CORNISH, DAVID WESLEY"
-    },
-    "entry_count": 4
-  },
-  {
-    "case_id": "261100024",
-    "caption": "LACHEEN ETAL VS 6172 RIDGE HOLDINGS, LLC ETAL",
-    "filing_date": "2026-10-31",
-    "filing_date_raw": "Saturday , October 31st, 2026",
-    "court": "MAJOR NON JURY",
-    "case_type": "PERSONAL PROPERTY DAMAGE-OTHER",
-    "jury": "NON JURY",
-    "status": "WAITING TO LIST CASE MGMT CONF",
-    "plaintiffs": [
-      "LACHEEN, STUART",
-      "LACHEEN, ANN"
-    ],
-    "defendants": [
-      "6172 RIDGE HOLDINGS, LLC",
-      "PEDRO PALMER CONSTRUCTION, INC."
-    ],
-    "parties": [
-      {
-        "seq": "1",
-        "type": "ATTORNEY FOR PLAINTIFF",
-        "name": "BENTON, BRETT N",
-        "address": "OCHROCH BENTON, P.C. 318 SOUTH 16TH STREET PHILADELPHIA PA 19102 (215)735-2707 bbenton@ochroch-law.com"
-      },
-      {
-        "seq": "2",
-        "type": "PLAINTIFF",
-        "name": "LACHEEN, STUART",
-        "address": "6190 RIDGE AVE. PHILADELPHIA PA 19128"
-      },
-      {
-        "seq": "3",
-        "type": "PLAINTIFF",
-        "name": "LACHEEN, ANN",
-        "address": "6190 RIDGE AVE. PHILADELPHIA PA 19128"
-      },
-      {
-        "seq": "4",
-        "type": "DEFENDANT",
-        "name": "6172 RIDGE HOLDINGS, LLC",
-        "address": "616 SPRUCE LANE VILLANOVA PA 19085"
-      },
-      {
-        "seq": "5",
-        "type": "DEFENDANT",
-        "name": "PEDRO PALMER CONSTRUCTION, INC.",
-        "address": "2346 N. 8TH STREET PHILADELPHIA PA 19133"
-      }
-    ],
-    "events": [],
-    "entries": [
-      {
-        "date": "31-OCT-2026",
-        "time": "02:18 PM",
-        "type": "ACTIVE CASE",
-        "party": ""
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "02:18 PM",
-        "type": "COMMENCEMENT OF CIVIL ACTION",
-        "party": "BENTON, BRETT N"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "02:18 PM",
-        "type": "PRAE TO ISSUE WRIT OF SUMMONS",
-        "party": "BENTON, BRETT N"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "02:18 PM",
-        "type": "WAITING TO LIST CASE MGMT CONF",
-        "party": "BENTON, BRETT N"
-      }
-    ],
-    "last_entry": {
-      "date": "31-OCT-2026",
-      "time": "02:18 PM",
-      "type": "WAITING TO LIST CASE MGMT CONF",
-      "party": "BENTON, BRETT N"
-    },
-    "entry_count": 4
-  },
-  {
-    "case_id": "261100019",
-    "caption": "FIRST PORTFOLIO VENTURES II, LLC VS BAO",
-    "filing_date": "2026-10-31",
-    "filing_date_raw": "Saturday , October 31st, 2026",
-    "court": "ARBITRATION",
-    "case_type": "CONTRACTS OTHER",
-    "jury": "NON JURY",
-    "status": "ARBITRATION HEARING SCHEDULED",
-    "plaintiffs": [
-      "FIRST PORTFOLIO VENTURES II, LLC"
-    ],
-    "defendants": [
-      "BAO, HASSAN"
-    ],
-    "parties": [
-      {
-        "seq": "1",
-        "type": "ATTORNEY FOR PLAINTIFF",
-        "name": "TSAROUHIS, DEMETRIOS H",
-        "address": "1619 HAMILTON ST ALLENTOWN PA 18102 (610)628-2440 dht@pacollections.com"
-      },
-      {
-        "seq": "2",
-        "type": "DEFENDANT",
-        "name": "BAO, HASSAN",
-        "address": "6502 GRAYS AVE FLOOR 3 PHILADELPHIA PA 14142-2818"
-      },
-      {
-        "seq": "3",
-        "type": "PLAINTIFF",
-        "name": "FIRST PORTFOLIO VENTURES II, LLC",
-        "address": "3091 GOVERNORS LAKE DRIVE PEACHTREE GA 30071"
-      }
-    ],
-    "events": [
-      {
-        "event": "ARBITRATION HEARING",
-        "datetime": "02-AUG-2027 09:15 AM",
-        "room": "ARBITRATION CENTER",
-        "location": "1880 JFK BLVD 5TH FLOOR",
-        "judge": "unassigned"
-      }
-    ],
-    "entries": [
-      {
-        "date": "31-OCT-2026",
-        "time": "01:17 PM",
-        "type": "ACTIVE CASE",
-        "party": ""
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "01:17 PM",
-        "type": "COMMENCEMENT OF CIVIL ACTION",
-        "party": "TSAROUHIS, DEMETRIOS H"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "01:17 PM",
-        "type": "COMPLAINT FILED NOTICE GIVEN",
-        "party": "TSAROUHIS, DEMETRIOS H"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "01:17 PM",
-        "type": "CASE MANAGEMENT ORDER ISSUED",
-        "party": "TSAROUHIS, DEMETRIOS H"
-      },
-      {
-        "date": "02-NOV-2026",
-        "time": "09:40 AM",
-        "type": "ARBITRATION HEARING SCHEDULED",
-        "party": ""
-      }
-    ],
-    "last_entry": {
-      "date": "02-NOV-2026",
-      "time": "09:40 AM",
-      "type": "ARBITRATION HEARING SCHEDULED",
-      "party": ""
-    },
-    "entry_count": 5
-  },
-  {
-    "case_id": "261100014",
-    "caption": "TUCI VS THE SHERIFF OF PHILADELPHIA C/O ROCHELLE B",
-    "filing_date": "2026-10-31",
-    "filing_date_raw": "Saturday , October 31st, 2026",
-    "court": "MAJOR NON JURY",
-    "case_type": "MANDAMUS",
-    "jury": "NON JURY",
-    "status": "WAITING TO LIST CASE MGMT CONF",
-    "plaintiffs": [
-      "TUCI, REINA"
-    ],
-    "defendants": [
-      "THE SHERIFF OF PHILADELPHIA C/O ROCHELLE BILAL"
-    ],
-    "parties": [
-      {
-        "seq": "1",
-        "type": "ATTORNEY FOR PLAINTIFF",
-        "name": "DENENBERG, DAVID H",
-        "address": "1315 WALNUT STREET SUITE 500 PHILADELPHIA PA 19107 (215)546-1345 ddenenberg@adlawfirm.com"
-      },
-      {
-        "seq": "2",
-        "type": "PLAINTIFF",
-        "name": "TUCI, REINA",
-        "address": "4690 BRADLEY COURT DOYLESTOWN PA 18902"
-      },
-      {
-        "seq": "3",
-        "type": "DEFENDANT",
-        "name": "THE SHERIFF OF PHILADELPHIA C/O ROCHELLE BILAL",
-        "address": "100 SOUTH BROAD STREET 5TH FLOOR PHILADELPHIA PA 19110"
-      }
-    ],
-    "events": [],
-    "entries": [
-      {
-        "date": "31-OCT-2026",
-        "time": "07:11 AM",
-        "type": "ACTIVE CASE",
-        "party": ""
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "07:11 AM",
-        "type": "COMMENCEMENT OF CIVIL ACTION",
-        "party": "DENENBERG, DAVID H"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "07:11 AM",
-        "type": "COMPLAINT FILED NOTICE GIVEN",
-        "party": "DENENBERG, DAVID H"
-      },
-      {
-        "date": "31-OCT-2026",
-        "time": "07:11 AM",
-        "type": "WAITING TO LIST CASE MGMT CONF",
-        "party": "DENENBERG, DAVID H"
-      }
-    ],
-    "last_entry": {
-      "date": "31-OCT-2026",
-      "time": "07:11 AM",
-      "type": "WAITING TO LIST CASE MGMT CONF",
-      "party": "DENENBERG, DAVID H"
-    },
-    "entry_count": 4
   }
 ]

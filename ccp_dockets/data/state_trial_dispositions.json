@@ -2501,7 +2501,7 @@
     "first_seen": "2026-09-23",
     "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "251002333": {
@@ -2511,7 +2511,7 @@
     "first_seen": "2026-09-23",
     "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "251002412": {
@@ -2521,7 +2521,7 @@
     "first_seen": "2026-09-23",
     "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250800213": {
@@ -3064,18 +3064,20 @@
     "trial_date": "2026-12-01",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-10-08",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250800562": {
     "caption": "CONNEXUS CREDIT UNION VS RUDOLPH",
     "trial_date": "2026-12-01",
     "case_type": "REPLEVIN",
     "first_seen": "2026-10-08",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "JUDGMENT BY DEFAULT/FINAL DISP",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "251001552": {
     "caption": "MARTINEZ VS OLVIDA",
@@ -3183,9 +3185,10 @@
     "trial_date": "2026-12-01",
     "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "SUMMARY JUDG/DISP MOT GRANTED",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "251002742": {
     "caption": "LHOME MORTGAGE TRUST VS EFFICIENT DESIGNER",
@@ -3346,9 +3349,9 @@
     "trial_date": "2026-11-03",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "240701439": {
@@ -3366,9 +3369,10 @@
     "trial_date": "2026-12-01",
     "case_type": "CONTRACTS OTHER",
     "first_seen": "2026-10-21",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250401593": {
     "caption": "HERRERA ETAL VS ROSA ETAL",
