@@ -26,7 +26,15 @@
     },
     {
       "label": "Philadelphia Sheriff",
-      "rows": []
+      "rows": [
+        {
+          "case_id": "261102899",
+          "caption": "GUISE ETAL VS THE SHERIFF OF PHILADELPHIA",
+          "filing_date": "2026-11-23",
+          "matched_name": "SHERIFF OF PHILADELPHIA",
+          "roles": "DEFENDANT"
+        }
+      ]
     },
     {
       "label": "Philadelphia Fire Department",
@@ -53,6 +61,6 @@
       "rows": []
     }
   ],
-  "generated_at": "2026-11-26 20:19 EDT",
+  "generated_at": "2026-12-02 12:46 EDT",
   "window_days": 14
 }
