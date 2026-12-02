@@ -2429,9 +2429,9 @@
     "trial_date": "2026-11-30",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-09-15",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR DEFENDANT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "241201608": {
@@ -3241,9 +3241,9 @@
     "trial_date": "2026-11-09",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-10-10",
-    "last_status": "NON-SUIT ENTERED",
-    "reported": false,
-    "retired": false,
+    "last_status": "JUDGMENT-COURT ORDER FINAL DIS",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "240900417": {
@@ -3369,7 +3369,7 @@
     "trial_date": "2026-12-01",
     "case_type": "CONTRACTS OTHER",
     "first_seen": "2026-10-21",
-    "last_status": "LISTED FOR TRIAL",
+    "last_status": "LISTED RULE RETURNABLE DATE",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -3379,18 +3379,20 @@
     "trial_date": "2026-12-02",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
+    "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "251100377": {
     "caption": "ABRAHAM ETAL VS PLEASANT CONSTRUCTION",
     "trial_date": "2026-12-02",
     "case_type": "EQUITY - REAL ESTATE",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "STIPULATION - FINAL DISPO",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "251002570": {
     "caption": "TIOGA-FRANKLIN SAVINGS BANK VS RAZA PROPERTIES LLC",
@@ -3517,81 +3519,90 @@
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "JUDGMENT OF NON PROS ENTERED",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260303363": {
     "caption": "SEC. OF VETERANS AFFAIRS VS ROXBURY ETAL",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "ORDER ENTERED - FINAL DISPOS",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260303816": {
     "caption": "COPPOLA ETAL VS SHARP ETAL",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260304495": {
     "caption": "4657-61 PENN LLC VS ALL UNKNOWN OCCUPANTS",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260401232": {
     "caption": "SUGARMILL DEVELOPMENT ASSOC LP VS DOE ETAL",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "ORDER ENTERED - FINAL DISPOS",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260403163": {
     "caption": "DOSSO VS KAMARA ETAL",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "DISCONTINUANCE ORDERED",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260403468": {
     "caption": "JOHNSON VS EARLEY ETAL",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "PRAECIPE TO DISCONTINUE",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260403649": {
     "caption": "JSB PROPERTY GROUP VS ALL UNKNOWN OCCUPANTS",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260404199": {
     "caption": "POWELL-STANFORD VS UNKNOWN OCCUPANTS",
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-21",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250101130": {
     "caption": "GONZALEZ ETAL VS UNDERWOOD-CARTER",
@@ -3618,9 +3629,10 @@
     "trial_date": "2026-12-02",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-27",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "241200632": {
     "caption": "LIN ETAL VS WILKERSON",
