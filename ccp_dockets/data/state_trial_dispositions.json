@@ -2479,9 +2479,9 @@
     "trial_date": "2026-11-17",
     "case_type": "EJECTMENT",
     "first_seen": "2026-09-15",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "241102846": {
@@ -3084,9 +3084,10 @@
     "trial_date": "2026-12-03",
     "case_type": "EQUITY - REAL ESTATE",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250803226": {
     "caption": "LOANDEPOT.COM, LLC VS GILLIAM ETAL",
@@ -3261,9 +3262,9 @@
     "trial_date": "2026-11-24",
     "case_type": "CREDIT CARD COLLECTION",
     "first_seen": "2026-10-10",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "JUDGMENT ENTERED BY AGREEMENT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250900684": {
@@ -4306,6 +4307,330 @@
     "trial_date": "2026-12-11",
     "case_type": "BOARD OF REVISION OF TAXES-MVA",
     "first_seen": "2026-11-26",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250300619": {
+    "caption": "GHEE VS TORRES ETAL",
+    "trial_date": "2026-12-07",
+    "case_type": "PREMISES LIABILITY, SLIP/FALL",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250300396": {
+    "caption": "MONTGOMERY VS HILT",
+    "trial_date": "2026-12-10",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250103027": {
+    "caption": "WILLIAMS VS JEFFERSON METHODIST HOSPITAL ETAL",
+    "trial_date": "2026-12-14",
+    "case_type": "PREMISES LIABILITY, SLIP/FALL",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "240501169": {
+    "caption": "ANDRICKSON VS DOE ETAL",
+    "trial_date": "2026-12-21",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250502902": {
+    "caption": "WALKER VS LUWAM ETAL",
+    "trial_date": "2026-12-21",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250500393": {
+    "caption": "DIALLO VS PARNELL ETAL",
+    "trial_date": "2027-02-02",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "241202460": {
+    "caption": "WILSON NATHAN VS SILLAH",
+    "trial_date": "2027-02-09",
+    "case_type": "MC - SMALL CLAIMS APPEALS",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250602897": {
+    "caption": "CAPITAL ONE, N.A. VS WILLIAMS",
+    "trial_date": "2027-02-16",
+    "case_type": "CREDIT CARD COLLECTION",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250703561": {
+    "caption": "BANK OF AMERICA N.A. VS. UZOR, HARRISON",
+    "trial_date": "2027-02-16",
+    "case_type": "CONTRACTS (GOODS), ENFORCE",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "240601024": {
+    "caption": "CLEARCOVER INSURANCE COMPANY VS PEACE ETAL",
+    "trial_date": "2027-02-23",
+    "case_type": "SUBROGATION ACTION",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250601884": {
+    "caption": "STATE FARM AUTOMOBILE INS CO VS SANTOS ETAL",
+    "trial_date": "2027-02-23",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250803113": {
+    "caption": "FORD VS REALTY MARK PHILADELPHIA, LLC ETAL",
+    "trial_date": "2027-02-23",
+    "case_type": "FRAUD",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251001327": {
+    "caption": "SMYTHE STORES CONDO ASSOC VS DARNELL RUSSELL INVES",
+    "trial_date": "2027-03-01",
+    "case_type": "MC - SMALL CLAIMS APPEALS",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251102292": {
+    "caption": "WHEELER ETAL VS JOHNSON ETAL",
+    "trial_date": "2027-01-05",
+    "case_type": "QUIET TITLE",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250803304": {
+    "caption": "NOV VS MUHAMMAD ETAL",
+    "trial_date": "2027-01-19",
+    "case_type": "QUIET TITLE",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251001538": {
+    "caption": "JONES VS TANWAY ENTERPRISES, L.L.P. ETAL",
+    "trial_date": "2027-01-26",
+    "case_type": "PREMISES LIABILITY, SLIP/FALL",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251201816": {
+    "caption": "BEST VS TAYLOR-LEE",
+    "trial_date": "2027-02-04",
+    "case_type": "QUIET TITLE",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "241101765": {
+    "caption": "GARRIEST ETAL VS CONNOR ETAL",
+    "trial_date": "2027-02-08",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250600762": {
+    "caption": "ADAMS-DIA VS SHOP RITE ETAL",
+    "trial_date": "2027-02-10",
+    "case_type": "PREMISES LIABILITY, SLIP/FALL",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251203188": {
+    "caption": "ZHANG VS HE ETAL",
+    "trial_date": "2027-02-17",
+    "case_type": "CONTRACTS OTHER",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250500007": {
+    "caption": "CILLIONE VS PETTIGROSSO",
+    "trial_date": "2027-02-23",
+    "case_type": "CONSTRUCTION CONTRACT",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251202112": {
+    "caption": "STATE FARM MUTUAL AUTO INS CO VS WHEELS UP TOWING",
+    "trial_date": "2027-02-25",
+    "case_type": "REPLEVIN",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251202114": {
+    "caption": "STATE FARM MUTUAL AUTO INS CO VS WHEELS UP TOWING",
+    "trial_date": "2027-02-25",
+    "case_type": "REPLEVIN",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250603196": {
+    "caption": "FILER VS FNF PROPERTIES, LLC ETAL",
+    "trial_date": "2027-03-02",
+    "case_type": "PERSONAL INJURY - OTHER",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251203158": {
+    "caption": "STROMAN ET AL VS STROMAN JR",
+    "trial_date": "2027-03-03",
+    "case_type": "QUIET TITLE",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251200093": {
+    "caption": "SMITH VS SMITH",
+    "trial_date": "2027-04-01",
+    "case_type": "QUIET TITLE",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "241002931": {
+    "caption": "PA HOUSING FINANCE AGENCY VS PIRELA ETAL",
+    "trial_date": "2027-01-14",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250602719": {
+    "caption": "NEWREZ LLC VS FIELDS ET AL",
+    "trial_date": "2027-01-26",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250403615": {
+    "caption": "WILMINGTON SAVINGS FUND VS BUDGET APPROVAL CAR REN",
+    "trial_date": "2027-02-02",
+    "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250600991": {
+    "caption": "US BANK TRUST N.A. VS FLOWERS ET AL",
+    "trial_date": "2027-02-02",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "241102411": {
+    "caption": "HUNTINGTON NATIONAL BANK VS DURHAM",
+    "trial_date": "2027-02-10",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "191203150": {
+    "caption": "REVERSE MORTGAGE SOLUTIONS VS MASTRANDO",
+    "trial_date": "2027-02-16",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "221200931": {
+    "caption": "CITIZENS BANK, N.A. VS HOBE",
+    "trial_date": "2027-02-16",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "230802293": {
+    "caption": "COMMONWEALTH CAPITAL, LLC VS NIX ETAL",
+    "trial_date": "2027-02-18",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251103105": {
+    "caption": "US BANK TRUST N.A. VS JEP INC",
+    "trial_date": "2027-02-23",
+    "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+    "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250701518": {
+    "caption": "LOAN FUNDER LLC, SERIES 25240 VS JKL INVESTMENTS L",
+    "trial_date": "2027-03-09",
+    "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+    "first_seen": "2026-12-03",
     "last_status": "",
     "reported": false,
     "retired": false

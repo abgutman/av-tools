@@ -1,5 +1,45 @@
 [
   {
+    "case_id": "250401925",
+    "caption": "CITIBANK NA VS NWACHUKWU",
+    "case_type": "CREDIT CARD COLLECTION",
+    "trial_date": "2026-11-24",
+    "category": "Judgment",
+    "status": "JUDGMENT ENTERED BY AGREEMENT",
+    "known": true,
+    "disposition_date": "2026-12-03",
+    "award": "$9,584.88",
+    "plaintiffs": [
+      "CITIBANK NA"
+    ],
+    "defendants": [
+      "NWACHUKWU, EHIGIE"
+    ],
+    "logged_at": "2026-12-03"
+  },
+  {
+    "case_id": "241200904",
+    "caption": "MOODY ETAL VS PRIESTER ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-11-17",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-03",
+    "award": null,
+    "plaintiffs": [
+      "MOODY, VERA",
+      "MOODY, HARVEY",
+      "MOODY ESTATE OF, VERA H"
+    ],
+    "defendants": [
+      "PRIESTER, VERA",
+      "MARTIN, PAT",
+      "ANY/ALL OCCUPANTS"
+    ],
+    "logged_at": "2026-12-03"
+  },
+  {
     "case_id": "260404199",
     "caption": "POWELL-STANFORD VS UNKNOWN OCCUPANTS",
     "case_type": "EJECTMENT",
