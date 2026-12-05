@@ -84,7 +84,7 @@ if (sessionStorage.getItem('court_auth')==='1') {
 
 <div class="header">
     <h1>Abington and Cheltenham Civil Lawsuits</h1>
-    <div class="meta">Across Philadelphia, Montgomery, Bucks &amp; Delaware county courts &middot; Updated December 04, 2026 at 05:44 PM</div>
+    <div class="meta">Across Philadelphia, Montgomery, Bucks &amp; Delaware county courts &middot; Updated December 05, 2026 at 05:45 PM</div>
 </div>
 
 <div class="nav">
@@ -98,21 +98,41 @@ if (sessionStorage.getItem('court_auth')==='1') {
     <strong>any</strong> of the four regional Court of Common Pleas systems &mdash; Philadelphia,
     Montgomery, Bucks and Delaware &mdash; where at least one party (plaintiff or defendant, not
     their attorney) has an address in Abington, Cheltenham, Huntingdon Valley, Elkins Park, Glenside, Jenkintown, Willow Grove and Wyncote. Each case is tagged with the court where it
-    was filed. Tax and municipal liens are excluded. In this window: Bucks 9 · Philadelphia 25.
+    was filed. Tax and municipal liens are excluded. In this window: Bucks 8 · Philadelphia 25.
 </div>
 
 <div class="legend"><span class="lbl">Courts:</span><span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="court-badge" style="background:#009E73">Filed in: Montgomery County</span><span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><span class="court-badge" style="background:#D55E00">Filed in: Delaware County</span></div>
 
 <div class="tabs">
-    <div class="tab active" onclick="showTab('new', this)">New Lawsuits (14)</div>
+    <div class="tab active" onclick="showTab('new', this)">New Lawsuits (9)</div>
     <div class="tab" onclick="showTab('foreclosures', this)">Foreclosures (1)</div>
-    <div class="tab" onclick="showTab('older', this)">Older Cases (19)</div>
+    <div class="tab" onclick="showTab('older', this)">Older Cases (23)</div>
 </div>
 
 <div class="content">
     <div class="section" id="new">
-        <h2>&#x1f4c4; New Lawsuits (last 3 days) <span class="count">(14)</span></h2>
+        <h2>&#x1f4c4; New Lawsuits (last 3 days) <span class="count">(9)</span></h2>
         <div class="case-card">
+        <div class="case-header">
+            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261200944</span>
+            <span class="case-type">MALPRACTICE - LEGAL</span>
+            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
+        </div>
+        <div class="caption">ROTZELL VS PENNINGTON ETAL</div>
+        <div class="case-meta">Filed: 2026-12-04 &middot; WAITING TO LIST CASE MGMT CONF</div>
+        <div class="local-party"><strong>DEFENDANT:</strong> PENNINGTON, 	STEPHEN S <span class="locale">Jenkintown (19046)</span></div><div class="local-party"><strong>DEFENDANT:</strong> CAP CLIENT ASSISTANCE PROGRAM <span class="locale">Jenkintown (19046)</span></div>
+    </div>
+<div class="case-card">
+        <div class="case-header">
+            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261200900</span>
+            <span class="case-type">CONTRACTS OTHER</span>
+            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
+        </div>
+        <div class="caption">FRIDEY VS TOYOTA MOTOR SALES, U.S.A., INC.</div>
+        <div class="case-meta">Filed: 2026-12-04 &middot; ARBITRATION HEARING SCHEDULED</div>
+        <div class="local-party"><strong>PLAINTIFF:</strong> FRIDEY, JAMES <span class="locale">Glenside (19038)</span></div>
+    </div>
+<div class="case-card">
         <div class="case-header">
             <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261200795</span>
             <span class="case-type">PREMISES LIABILITY, SLIP/FALL</span>
@@ -182,7 +202,23 @@ if (sessionStorage.getItem('court_auth')==='1') {
         <div class="case-meta">Filed: 2026-12-02 &middot; WAITING TO LIST CASE MGMT CONF</div>
         <div class="local-party"><strong>DEFENDANT:</strong> HOLLOMAN, MARQUISE <span class="locale">Elkins Park (19027)</span></div>
     </div>
-<div class="case-card">
+    </div>
+    <div class="section" id="foreclosures">
+        <h2>&#x1f3e0; Foreclosures <span class="count">(1)</span></h2>
+        <div class="case-card">
+        <div class="case-header">
+            <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6401911" target="_blank" rel="noopener" class="case-number">2026-08509</a>
+            <span class="case-type">COMPLAINT IN MORTGAGE FORECLOSURE</span>
+            <a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6401911" target="_blank" rel="noopener" class="docket-link">View Docket &rarr;</a>
+        </div>
+        <div class="caption">WILMINGTON SAVINGS FUND SOCIETY FSB NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE OF CSMC 2019-SPL1 TRUST v. ENOGWE, FELIX ADMIN A/K/A</div>
+        <div class="case-meta">Filed: 2026-12-04</div>
+        <div class="local-party"><strong>Defendant:</strong> ENOGWE, FELIX ADMIN A/K/A <span class="locale">Elkins Park (19027)</span></div>
+    </div>
+    </div>
+    <div class="section" id="older">
+        <h2>&#x1f4cb; Older Cases (days 4&ndash;14) <span class="count">(23)</span></h2>
+        <div class="case-card">
         <div class="case-header">
             <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6401384" target="_blank" rel="noopener" class="case-number">2026-08416</a>
             <span class="case-type">APPEAL FROM SUSPENSION OF OPERATOR'S LICENSE</span>
@@ -252,23 +288,7 @@ if (sessionStorage.getItem('court_auth')==='1') {
         <div class="case-meta">Filed: 2026-12-01 &middot; ARBITRATION HEARING SCHEDULED</div>
         <div class="local-party"><strong>PLAINTIFF:</strong> HARRIS, JOHN <span class="locale">Glenside (19038)</span></div><div class="local-party"><strong>PLAINTIFF:</strong> HARRIS, MONICA <span class="locale">Glenside (19038)</span></div>
     </div>
-    </div>
-    <div class="section" id="foreclosures">
-        <h2>&#x1f3e0; Foreclosures <span class="count">(1)</span></h2>
-        <div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6401911" target="_blank" rel="noopener" class="case-number">2026-08509</a>
-            <span class="case-type">COMPLAINT IN MORTGAGE FORECLOSURE</span>
-            <a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6401911" target="_blank" rel="noopener" class="docket-link">View Docket &rarr;</a>
-        </div>
-        <div class="caption">WILMINGTON SAVINGS FUND SOCIETY FSB NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE OF CSMC 2019-SPL1 TRUST v. ENOGWE, FELIX ADMIN A/K/A</div>
-        <div class="case-meta">Filed: 2026-12-04</div>
-        <div class="local-party"><strong>Defendant:</strong> ENOGWE, FELIX ADMIN A/K/A <span class="locale">Elkins Park (19027)</span></div>
-    </div>
-    </div>
-    <div class="section" id="older">
-        <h2>&#x1f4cb; Older Cases (days 4&ndash;14) <span class="count">(19)</span></h2>
-        <div class="case-card">
+<div class="case-card">
         <div class="case-header">
             <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6401392" target="_blank" rel="noopener" class="case-number">2026-08403</a>
             <span class="case-type">WRIT OF SUMMONS</span>
@@ -427,36 +447,6 @@ if (sessionStorage.getItem('court_auth')==='1') {
         <div class="caption">VILSAINT VS PASCUA</div>
         <div class="case-meta">Filed: 2026-11-22 &middot; ARBITRATION HEARING SCHEDULED</div>
         <div class="local-party"><strong>DEFENDANT:</strong> PASCUA, SONIA <span class="locale">Elkins Park (19027)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6400798" target="_blank" rel="noopener" class="case-number">2026-08248</a>
-            <span class="case-type">COMPLAINT</span>
-            <a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6400798" target="_blank" rel="noopener" class="docket-link">View Docket &rarr;</a>
-        </div>
-        <div class="caption">RYDER TRUCKING RENTAL INC v. TMT TRUCKING LLC</div>
-        <div class="case-meta">Filed: 2026-11-20</div>
-        <div class="local-party"><strong>Defendant:</strong> TMT TRUCKING LLC <span class="locale">Huntingdon Valley (19006)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261102795</span>
-            <span class="case-type">PERSONAL PROPERTY DAMAGE-OTHER</span>
-            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
-        </div>
-        <div class="caption">PECO ENERGY COMPANY VS AMERICAN SITEWORK, LLC ETAL</div>
-        <div class="case-meta">Filed: 2026-11-20 &middot; WAITING TO LIST CASE MGMT CONF</div>
-        <div class="local-party"><strong>DEFENDANT:</strong> DOMUS INC <span class="locale">Glenside (19038)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261102789</span>
-            <span class="case-type">CONFESSION OF JUDGMENT</span>
-            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
-        </div>
-        <div class="caption">KEY BANK NATIONAL ASSOCIATION VS HIGHLINE AUTOMOTI</div>
-        <div class="case-meta">Filed: 2026-11-20 &middot; ACTIVE CASE</div>
-        <div class="local-party"><strong>DEFENDANT:</strong> HIGHLINE AUTOMOTIVE INC <span class="locale">Huntingdon Valley (19006)</span></div>
     </div>
     </div>
 </div>
