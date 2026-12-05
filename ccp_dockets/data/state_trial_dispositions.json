@@ -1516,7 +1516,7 @@
     "first_seen": "2026-08-06",
     "last_status": "ARBITRATION HEARING SCHEDULED",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250503006": {
@@ -1526,7 +1526,7 @@
     "first_seen": "2026-08-06",
     "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250803199": {
@@ -2958,9 +2958,10 @@
     "trial_date": "2026-12-04",
     "case_type": "MC - SMALL CLAIMS APPEALS",
     "first_seen": "2026-10-08",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "PRAECIPE TO DISCONTINUE",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250403761": {
     "caption": "THIRD S 836 LLC VS HAFFEY ETAL",
@@ -3196,9 +3197,10 @@
     "trial_date": "2026-12-04",
     "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
     "first_seen": "2026-10-08",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "PRAEC/SETTLE DISCONTINUE END",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "220602647": {
     "caption": "WBL SPO II, LLC VS ALSTON ETAL",
