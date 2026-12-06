@@ -1,14 +1,14 @@
 {
   "meta": {
-    "scraped_at": "2026-12-05T12:09:16 EDT",
+    "scraped_at": "2026-12-06T12:11:21 EDT",
     "source_url": "https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_04.zp_legalhearlist_menu_idx",
     "programs": {
       "CM": "Civil Motions (motion hearings, all judges)",
       "MJ": "Trial Dates Certain"
     },
     "date_range": {
-      "start": "2026-12-05",
-      "end": "2027-04-04"
+      "start": "2026-12-06",
+      "end": "2027-04-05"
     },
     "counts": {
       "CM": 358,
@@ -5961,7 +5961,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "MOTION HEARING",
+      "event_type": "ORAL ARGUMENT",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
