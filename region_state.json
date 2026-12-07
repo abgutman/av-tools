@@ -1,82 +1,5 @@
 {
   "evaluated": {
-    "bucks:2026-52641": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08026": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52640": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52639": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52638": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52637": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08024": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52636": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08023": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08022": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08021": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52635": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08020": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08019": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52634": "2026-11-16T19:17:32.518714",
-    "bucks:2026-52633": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08025": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08017": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08018": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08016": "2026-11-16T19:17:32.518714",
-    "bucks:2026-74448": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08014": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08015": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08010": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08013": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08005": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08006": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08007": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08012": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08001": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08011": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08004": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08000": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08002": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08003": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07999": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07996": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07995": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07998": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07997": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07994": "2026-11-16T19:17:32.518714",
-    "bucks:2026-74444": "2026-11-16T19:17:32.518714",
-    "bucks:2026-74445": "2026-11-16T19:17:32.518714",
-    "bucks:2026-74446": "2026-11-16T19:17:32.518714",
-    "bucks:2026-74447": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08008": "2026-11-16T19:17:32.518714",
-    "bucks:2026-08009": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07984": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07985": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07989": "2026-11-16T19:17:32.518714",
-    "bucks:2026-80131": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07968": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07969": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07970": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07971": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07972": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07986": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07987": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07988": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07993": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07991": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07992": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07983": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07978": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07979": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07980": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07981": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07982": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07973": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07974": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07975": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07976": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07977": "2026-11-16T19:17:32.518714",
-    "bucks:2026-07990": "2026-11-16T19:17:32.518714",
-    "delaware:CV-2026-010522": "2026-11-16T19:17:32.518714",
-    "delaware:CV-2026-010540": "2026-11-16T19:17:32.518714",
-    "delaware:CV-2026-010539": "2026-11-16T19:17:32.518714",
     "philadelphia:261102016": "2026-11-17T18:10:21.616503",
     "philadelphia:261102013": "2026-11-17T18:10:21.616503",
     "philadelphia:261102011": "2026-11-17T18:10:21.616503",
@@ -4029,75 +3952,49 @@
     "delaware:CV-2026-011189": "2026-12-06T17:40:17.728775",
     "delaware:CV-2026-011207": "2026-12-06T17:40:17.728775",
     "delaware:CV-2026-011211": "2026-12-06T17:40:17.728775",
-    "delaware:CV-2026-011147": "2026-12-06T17:40:17.728775"
+    "delaware:CV-2026-011147": "2026-12-06T17:40:17.728775",
+    "bucks:2026-74697": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08556": "2026-12-07T22:30:45.826036",
+    "bucks:2026-80139": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08555": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08554": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08552": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08553": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08551": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08550": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08547": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08549": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08546": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08548": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08545": "2026-12-07T22:30:45.826036",
+    "bucks:2026-74696": "2026-12-07T22:30:45.826036",
+    "bucks:2026-74695": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08544": "2026-12-07T22:30:45.826036",
+    "bucks:2026-74694": "2026-12-07T22:30:45.826036",
+    "bucks:2026-74693": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08543": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08542": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08541": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08540": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08539": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08538": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08537": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08536": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08530": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08528": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08532": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08531": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08533": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08529": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08534": "2026-12-07T22:30:45.826036",
+    "bucks:2026-08535": "2026-12-07T22:30:45.826036",
+    "delaware:CV-2026-011232": "2026-12-07T22:30:45.826036",
+    "delaware:CV-2026-011230": "2026-12-07T22:30:45.826036",
+    "delaware:CV-2026-011235": "2026-12-07T22:30:45.826036",
+    "delaware:CV-2026-011238": "2026-12-07T22:30:45.826036",
+    "delaware:CV-2026-011239": "2026-12-07T22:30:45.826036"
   },
   "matches": {
-    "bucks:2026-08158": {
-      "court": "bucks",
-      "case_number": "2026-08158",
-      "caption": "SAUL HERNANDEZ AS ADMINISTRATOR OF THE ESTATE OF CRUZ ANASTASIO GUACHIAC GUACHIAC DECEASED v. CLUB BET LLC",
-      "case_type": "COMPLAINT",
-      "filing_date": "2026-11-19",
-      "status": "",
-      "url": "https://propublic.buckscountyonline.org/psi/v/detail/Case/6400525",
-      "parties": [
-        {
-          "name": "SAUL HERNANDEZ AS ADMINISTRATOR OF THE ESTATE OF CRUZ ANASTASIO GUACHIAC GUACHIAC DECEASED",
-          "role": "Plaintiff",
-          "city": "Brooklyn",
-          "zip": "11229"
-        },
-        {
-          "name": "CLUB BET LLC",
-          "role": "Defendant",
-          "city": "Warrington",
-          "zip": "18940"
-        },
-        {
-          "name": "DE OLIVEIRA, MELISSA ANN",
-          "role": "Defendant",
-          "city": "Furlong",
-          "zip": "18925"
-        },
-        {
-          "name": "JOHN DOE 1-39",
-          "role": "Defendant",
-          "city": "Unknown",
-          "zip": "00000"
-        },
-        {
-          "name": "HENNE, RICHARD",
-          "role": "Defendant",
-          "city": "Willow Grove",
-          "zip": "19090"
-        }
-      ],
-      "first_seen": "2026-11-19T17:58:30.411564"
-    },
-    "bucks:2026-52666": {
-      "court": "bucks",
-      "case_number": "2026-52666",
-      "caption": "Bucks County Clerk of Courts v. KARCH, ERIC",
-      "case_type": "ORDER FOR JUDGMENT ENTERED IN FAVOR OF BUCKS COUNTY CLERK OF COURTS PURSUANT TO 42 PA.C.S. SEC. 9728 IN THE AMOUNT OF $",
-      "filing_date": "2026-11-19",
-      "status": "",
-      "url": "https://propublic.buckscountyonline.org/psi/v/detail/Case/6400608",
-      "parties": [
-        {
-          "name": "Bucks County Clerk of Courts",
-          "role": "Plaintiff",
-          "city": "Doylestown",
-          "zip": "18901"
-        },
-        {
-          "name": "KARCH, ERIC",
-          "role": "Defendant",
-          "city": "Jenkintown",
-          "zip": "19046"
-        }
-      ],
-      "first_seen": "2026-11-20T17:33:15.078284"
-    },
     "philadelphia:261102661": {
       "court": "philadelphia",
       "case_number": "261102661",
@@ -4151,588 +4048,6 @@
         }
       ],
       "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102718": {
-      "court": "philadelphia",
-      "case_number": "261102718",
-      "caption": "CALDWELL ETAL VS PENN MEDICINE ETAL",
-      "case_type": "MALPRACTICE - MEDICAL",
-      "filing_date": "2026-11-19",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "CALDWELL, APRIL",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19142"
-        },
-        {
-          "name": "CALDWELL, SHEILA",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19142"
-        },
-        {
-          "name": "PENN MEDICINE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19104"
-        },
-        {
-          "name": "HOSPITAL OF THE UNIVERSITY OF PENNSYLVANIA",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19104"
-        },
-        {
-          "name": "LANKENAU MEDICAL CENTER",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19096"
-        },
-        {
-          "name": "WILLOW TERRACE REHABILITATION AND NURSING CENTER",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19144"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102669": {
-      "court": "philadelphia",
-      "case_number": "261102669",
-      "caption": "MEARS ETAL VS KRAUTHAMER ETAL",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-11-19",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "MEARS, RONALD",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19122"
-        },
-        {
-          "name": "PAC MEDIA PRODUCTIONS LLC",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19122"
-        },
-        {
-          "name": "KRAUTHAMER, NATHAN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "EVERGREEN BROTHERS LP",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "EVERGREEN BROS LP",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "A1 HOME RENTALS LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102635": {
-      "court": "philadelphia",
-      "case_number": "261102635",
-      "caption": "CITY OF PHILADELPHIA VS E & A THERAPY HOLDINGS, IN",
-      "case_type": "CITY OF PHILA - TAX COLLECTION",
-      "filing_date": "2026-11-19",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "CITY OF PHILADELPHIA",
-          "role": "PLAINTIFF",
-          "city": "14Th Floor Philadelphia",
-          "zip": "19107"
-        },
-        {
-          "name": "E & A THERAPY HOLDINGS, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19087"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102625": {
-      "court": "philadelphia",
-      "case_number": "261102625",
-      "caption": "PARKE BANK VS 1823 CALLOWHILL ASSOCIATES LLC ETAL",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-11-19",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "PARKE BANK",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "08080"
-        },
-        {
-          "name": "1823 CALLOWHILL ASSOCIATES LLC",
-          "role": "DEFENDANT",
-          "city": "Suite 104 Philadelphia",
-          "zip": "19123"
-        },
-        {
-          "name": "ORENS, SCOTT",
-          "role": "DEFENDANT",
-          "city": "Suite 115 Philadelphia",
-          "zip": "19123"
-        },
-        {
-          "name": "ORENS, GUY R",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19004"
-        },
-        {
-          "name": "ORENS, JONATHAN",
-          "role": "DEFENDANT",
-          "city": "Apt. 1212 Philadelphia",
-          "zip": "19103"
-        },
-        {
-          "name": "ORENS BROTHERS REAL ESTATE, INC.",
-          "role": "DEFENDANT",
-          "city": "Suite 104 Philadelphia",
-          "zip": "19123"
-        },
-        {
-          "name": "ORENS PARTNERSHIP",
-          "role": "DEFENDANT",
-          "city": "Suite 104 Philadelphia",
-          "zip": "19123"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102560": {
-      "court": "philadelphia",
-      "case_number": "261102560",
-      "caption": "VALTRI VS WAWA, INC. ETAL",
-      "case_type": "MASS TORT - TOBACCO",
-      "filing_date": "2026-11-19",
-      "status": "WAITING FOR LISTING MASS TORT",
-      "url": "",
-      "parties": [
-        {
-          "name": "VALTRI, LINA",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19146"
-        },
-        {
-          "name": "WAWA, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "R.J. REYNOLDS TOBACCO COMPANY",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27101"
-        },
-        {
-          "name": "PHILIP MORRIS USA INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "23230"
-        },
-        {
-          "name": "LIGGETT GROUP, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27302"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102552": {
-      "court": "philadelphia",
-      "case_number": "261102552",
-      "caption": "WHITE VS WAWA, INC. ETAL",
-      "case_type": "MASS TORT - TOBACCO",
-      "filing_date": "2026-11-19",
-      "status": "WAITING FOR LISTING MASS TORT",
-      "url": "",
-      "parties": [
-        {
-          "name": "WHITE, APRIL",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19143"
-        },
-        {
-          "name": "WAWA, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "R.J. REYNOLDS TOBACCO COMPANY",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27101"
-        },
-        {
-          "name": "PHILIP MORRIS USA INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "23230"
-        },
-        {
-          "name": "LIGGETT GROUP, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27302"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102539": {
-      "court": "philadelphia",
-      "case_number": "261102539",
-      "caption": "MARATHON EMERGENCY SERVICES LLC VS MARIENO",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-11-19",
-      "status": "ARBITRATION HEARING SCHEDULED",
-      "url": "",
-      "parties": [
-        {
-          "name": "MARATHON EMERGENCY SERVICES LLC",
-          "role": "PLAINTIFF",
-          "city": "Ste. 102 Wayne",
-          "zip": "19087"
-        },
-        {
-          "name": "MARIENO, RAYMOND",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19104"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102520": {
-      "court": "philadelphia",
-      "case_number": "261102520",
-      "caption": "SAUNDERS ETAL VS WAWA, INC. ETAL",
-      "case_type": "MASS TORT - TOBACCO",
-      "filing_date": "2026-11-19",
-      "status": "WAITING FOR LISTING MASS TORT",
-      "url": "",
-      "parties": [
-        {
-          "name": "SAUNDERS, JOYCE",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19138"
-        },
-        {
-          "name": "SAUNDERS, SHAKEEHA",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19027"
-        },
-        {
-          "name": "WAWA, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "R.J. REYNOLDS TOBACCO COMPANY",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27101"
-        },
-        {
-          "name": "PHILIP MORRIS USA INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "23230"
-        },
-        {
-          "name": "LIGGETT GROUP, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27302"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "philadelphia:261102518": {
-      "court": "philadelphia",
-      "case_number": "261102518",
-      "caption": "WISEMAN VS AAMCO TRANSMISSION, INC. ETAL",
-      "case_type": "MASS TORT - ASBESTOS",
-      "filing_date": "2026-11-19",
-      "status": "WAITING FOR LISTING MASS TORT",
-      "url": "",
-      "parties": [
-        {
-          "name": "WISEMAN, STEVE G",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "18436"
-        },
-        {
-          "name": "EIS BRAKE PARTS DIVISION",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "11101"
-        },
-        {
-          "name": "FEDERAL- MOGUL ASBESTOS PERSONAL INJURY TRUST",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19801"
-        },
-        {
-          "name": "FORD MOTOR COMPANY",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "10005"
-        },
-        {
-          "name": "GENUINE PARTS COMPANY, TRADING AS NAPA  AUTO PARTS",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "30046"
-        },
-        {
-          "name": "GOULD ELECTRONICS INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "43219"
-        },
-        {
-          "name": "GRINNELL LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "10005"
-        },
-        {
-          "name": "ITT LLC., I/A/A/S/T BELL & GOSSETT",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "10005"
-        },
-        {
-          "name": "MACK TRUCKS, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "10005"
-        },
-        {
-          "name": "MORSE TEC LLC, F/K/A BORG WARNER MORSE TEC LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19801"
-        },
-        {
-          "name": "MCCORD CORPORATION",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "48170"
-        },
-        {
-          "name": "AAMCO TRANSMISSION, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19004"
-        },
-        {
-          "name": "NAVISTAR, INC., A/K/A INTERNATIONAL TRUCK & ENGINE CORP.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "12207"
-        },
-        {
-          "name": "NISSAN NORTH AMERICA, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "12207"
-        },
-        {
-          "name": "PNEUMO ABEX LLC, SUCCESSOR IN INTEREST TO ABEX CORP (ABEX)",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19808"
-        },
-        {
-          "name": "REDCO CORPORATION F/K/A CRANE CO.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19801"
-        },
-        {
-          "name": "RENTAVLA LLC., IAAST TAPPAN AND COPES-VULCAN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19801"
-        },
-        {
-          "name": "STERLING WANDER LLLP F/K/A HONEYWELL INTERNATIONAL, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "08628"
-        },
-        {
-          "name": "TENNECO AUTOMOTIVE OPERATING COMPANY INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "60045"
-        },
-        {
-          "name": "GOODYEAR TIRE AND RUBBER COMPANY",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "12207"
-        },
-        {
-          "name": "TOYOTA MOTOR SALES U.S.A., INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "91203"
-        },
-        {
-          "name": "AMERICAN HONDA MOTOR CO., INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "12207"
-        },
-        {
-          "name": "BW/IP, INC. AND ITS WHOLLY OWNED SUBSIDIARIES",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "75039"
-        },
-        {
-          "name": "CARLISLE INDUSTRIAL BRAKE & FRICTION, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19808"
-        },
-        {
-          "name": "DAIMLER TRUCKS NORTH AMERICA LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "10011"
-        },
-        {
-          "name": "DCO LLC F/K/A DANA COMPANIES, LLC",
-          "role": "DEFENDANT",
-          "city": "#285 Glen Allen",
-          "zip": "23060"
-        },
-        {
-          "name": "DEERE & CO.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "61265"
-        },
-        {
-          "name": "EATON CORPORATION ASII TO CUTLER-HAMMER, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "10005"
-        }
-      ],
-      "first_seen": "2026-11-21T16:37:07.855140"
-    },
-    "delaware:CV-2026-010668": {
-      "court": "delaware",
-      "case_number": "CV-2026-010668",
-      "caption": "Paek et al v. Kim et al",
-      "case_type": "Civil - Miscellaneous - Civil Miscellaneous: Other",
-      "filing_date": "2026-11-19",
-      "status": "",
-      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/8282dced86a725fdedb4cd4850d06b829e013796206e3fb5da516c3a8607ffc9",
-      "parties": [
-        {
-          "name": "Michael Paek",
-          "role": "Plaintiff",
-          "city": "Media",
-          "zip": "19063"
-        },
-        {
-          "name": "Cheong Paek",
-          "role": "Plaintiff",
-          "city": "Broomall",
-          "zip": "19008"
-        },
-        {
-          "name": "Matthew Paek",
-          "role": "Plaintiff",
-          "city": "Reisterstown",
-          "zip": "21136"
-        },
-        {
-          "name": "Grarinn Property, LLC",
-          "role": "Defendant",
-          "city": "Broomall",
-          "zip": "19008"
-        },
-        {
-          "name": "Hyungjin Kim",
-          "role": "Defendant",
-          "city": "North Wales",
-          "zip": "19454"
-        },
-        {
-          "name": "Yoo S. Han",
-          "role": "Defendant",
-          "city": "Broomall",
-          "zip": "19008"
-        }
-      ],
-      "first_seen": "2026-11-22T16:54:02.622636"
-    },
-    "delaware:CV-2026-010679": {
-      "court": "delaware",
-      "case_number": "CV-2026-010679",
-      "caption": "Lawrence v. Burke",
-      "case_type": "Civil - Tort - Motor Vehicle",
-      "filing_date": "2026-11-19",
-      "status": "",
-      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/f0101dec586eaf22964d266a1c2b62336d0686b22160bb976ba980a5e997f284",
-      "parties": [
-        {
-          "name": "Henry C Lawrence",
-          "role": "Plaintiff",
-          "city": "Warrington",
-          "zip": "18976"
-        },
-        {
-          "name": "Burke Paul Burke",
-          "role": "Defendant",
-          "city": "Ardmore",
-          "zip": "19003"
-        }
-      ],
-      "first_seen": "2026-11-22T16:54:02.622636"
     },
     "delaware:CV-2026-010680": {
       "court": "delaware",
@@ -8381,7 +7696,163 @@
         }
       ],
       "first_seen": "2026-12-06T17:40:17.728775"
+    },
+    "bucks:2026-08550": {
+      "court": "bucks",
+      "case_number": "2026-08550",
+      "caption": "ASSET ACQUISITIONS GROUP LLC v. JOHNSON, MYESHA",
+      "case_type": "CERTIFICATION OF JUDGMENT FROM ANOTHER COURT FILED. ASSUMPSIT. JUDGMENT ENTERED IN THE SUM OF $",
+      "filing_date": "2026-12-07",
+      "status": "",
+      "url": "https://propublic.buckscountyonline.org/psi/v/detail/Case/6402061",
+      "parties": [
+        {
+          "name": "ASSET ACQUISITIONS GROUP LLC",
+          "role": "Plaintiff",
+          "city": "Jenkintown",
+          "zip": "19046"
+        },
+        {
+          "name": "JOHNSON, MYESHA",
+          "role": "Defendant",
+          "city": "Marcus Hook",
+          "zip": "19061"
+        }
+      ],
+      "first_seen": "2026-12-07T22:30:45.826036"
+    },
+    "bucks:2026-08549": {
+      "court": "bucks",
+      "case_number": "2026-08549",
+      "caption": "NEWREZ LLC v. GUCKIN, SCOTT",
+      "case_type": "COMPLAINT",
+      "filing_date": "2026-12-07",
+      "status": "",
+      "url": "https://propublic.buckscountyonline.org/psi/v/detail/Case/6402055",
+      "parties": [
+        {
+          "name": "NEWREZ LLC",
+          "role": "Plaintiff",
+          "city": "Wayne",
+          "zip": "19087"
+        },
+        {
+          "name": "GUCKIN, SCOTT",
+          "role": "Defendant",
+          "city": "Levittown",
+          "zip": "19056"
+        }
+      ],
+      "first_seen": "2026-12-07T22:30:45.826036"
+    },
+    "bucks:2026-08548": {
+      "court": "bucks",
+      "case_number": "2026-08548",
+      "caption": "NEWREZ LLC v. MAZER, NINA",
+      "case_type": "COMPLAINT",
+      "filing_date": "2026-12-07",
+      "status": "",
+      "url": "https://propublic.buckscountyonline.org/psi/v/detail/Case/6402036",
+      "parties": [
+        {
+          "name": "NEWREZ LLC",
+          "role": "Plaintiff",
+          "city": "Wayne",
+          "zip": "19087"
+        },
+        {
+          "name": "MAZER, NINA",
+          "role": "Defendant",
+          "city": "Jamison",
+          "zip": "18929"
+        }
+      ],
+      "first_seen": "2026-12-07T22:30:45.826036"
+    },
+    "bucks:2026-08540": {
+      "court": "bucks",
+      "case_number": "2026-08540",
+      "caption": "ASSET ACQUISITIONS GROUP LLC v. ROBINSON, DEANNA",
+      "case_type": "CERTIFICATION OF JUDGMENT FROM ANOTHER COURT FILED. ASSUMPSIT. JUDGMENT ENTERED IN THE SUM OF $",
+      "filing_date": "2026-12-07",
+      "status": "",
+      "url": "https://propublic.buckscountyonline.org/psi/v/detail/Case/6402017",
+      "parties": [
+        {
+          "name": "ASSET ACQUISITIONS GROUP LLC",
+          "role": "Plaintiff",
+          "city": "Jenkintown",
+          "zip": "19046"
+        },
+        {
+          "name": "ROBINSON, DEANNA",
+          "role": "Defendant",
+          "city": "Folcroft",
+          "zip": "19032"
+        }
+      ],
+      "first_seen": "2026-12-07T22:30:45.826036"
+    },
+    "delaware:CV-2026-011232": {
+      "court": "delaware",
+      "case_number": "CV-2026-011232",
+      "caption": "THE DONOHUE FUNERAL HOME, INC. /AKA v. Delaware County Board of Assessment Appeals et al",
+      "case_type": "Civil - Civil Appeal - Board of Assessment",
+      "filing_date": "2026-12-04",
+      "status": "",
+      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/8847e75f55abad4f8ec367ba3773f631c6b2fb16990e02101581c4c39b47b60c",
+      "parties": [
+        {
+          "name": "THE DONOHUE FUNERAL HOME, INC. /AKA",
+          "role": "Plaintiff",
+          "city": "UPPER DARBY",
+          "zip": "19082"
+        },
+        {
+          "name": "Delaware County Board of Assessment Appeals",
+          "role": "Defendant",
+          "city": "Media",
+          "zip": "19063"
+        },
+        {
+          "name": "The Upper Darby School District",
+          "role": "Defendant",
+          "city": "Upper Darby",
+          "zip": "19082"
+        },
+        {
+          "name": "County of Delaware County, Office of the Solicitor",
+          "role": "Defendant",
+          "city": "Media",
+          "zip": "19063"
+        }
+      ],
+      "first_seen": "2026-12-07T22:30:45.826036"
+    },
+    "delaware:CV-2026-011230": {
+      "court": "delaware",
+      "case_number": "CV-2026-011230",
+      "caption": "Adam v. Harrell",
+      "case_type": "Civil - Tort - Motor Vehicle",
+      "filing_date": "2026-12-04",
+      "status": "",
+      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/d51090fc72f9e1b3cd4489fff52863637568d7987d44815b0aca1864edf6950f",
+      "parties": [
+        {
+          "name": "Nadirah Harrell",
+          "role": "Defendant",
+          "city": "Folcroft",
+          "zip": "19032"
+        },
+        {
+          "name": "Brian Adam",
+          "role": "Plaintiff",
+          "city": "Broomall,",
+          "zip": "19008"
+        }
+      ],
+      "first_seen": "2026-12-07T22:30:45.826036"
     }
   },
-  "last_run": "2026-12-06T17:40:24.907299"
+  "last_run": "2026-12-07T22:30:57.680844"
 }
