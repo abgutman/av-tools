@@ -1614,9 +1614,10 @@
     "trial_date": "2026-12-07",
     "case_type": "EQUITY - NO REAL ESTATE",
     "first_seen": "2026-08-08",
-    "last_status": "",
+    "last_status": "LISTED FOR STATUS CONFERENCE",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250902036": {
     "caption": "YOUNIS VS YOUNG",
@@ -4120,9 +4121,10 @@
     "trial_date": "2026-12-07",
     "case_type": "SUBROGATION ACTION",
     "first_seen": "2026-11-25",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250901940": {
     "caption": "GERACHIS VS CREWS",
@@ -4318,9 +4320,10 @@
     "trial_date": "2026-12-07",
     "case_type": "PREMISES LIABILITY, SLIP/FALL",
     "first_seen": "2026-12-03",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250300396": {
     "caption": "MONTGOMERY VS HILT",
@@ -4633,6 +4636,15 @@
     "trial_date": "2027-03-09",
     "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
     "first_seen": "2026-12-03",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251102643": {
+    "caption": "OSBOURNE VS HELPING HANDS WARMING HEARTS TRANSPORT",
+    "trial_date": "2027-04-06",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-07",
     "last_status": "",
     "reported": false,
     "retired": false

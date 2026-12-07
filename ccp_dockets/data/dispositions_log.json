@@ -13,6 +13,26 @@
     "logged_at": "2026-12-05"
   },
   {
+    "case_id": "250300619",
+    "caption": "GHEE VS TORRES ETAL",
+    "case_type": "PREMISES LIABILITY, SLIP/FALL",
+    "trial_date": "2026-12-07",
+    "category": "Settlement",
+    "status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "known": true,
+    "disposition_date": "2026-12-04",
+    "award": null,
+    "plaintiffs": [
+      "GHEE, JERMAINE"
+    ],
+    "defendants": [
+      "TORRES, MONICA L",
+      "GONZALEZ, MARIA",
+      "AP-GENERAL CONSTRUCTION INC"
+    ],
+    "logged_at": "2026-12-07"
+  },
+  {
     "case_id": "250401925",
     "caption": "CITIBANK NA VS NWACHUKWU",
     "case_type": "CREDIT CARD COLLECTION",
@@ -184,6 +204,25 @@
       "DOE, JOHN"
     ],
     "logged_at": "2026-12-02"
+  },
+  {
+    "case_id": "250201194",
+    "caption": "INTERRANTE ETAL VS MURPHY REASON",
+    "case_type": "SUBROGATION ACTION",
+    "trial_date": "2026-12-07",
+    "category": "Settlement",
+    "status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "known": true,
+    "disposition_date": "2026-12-02",
+    "award": null,
+    "plaintiffs": [
+      "STATE FARM MUTUAL AUTOMOBILE INSURANCE COMPANY",
+      "INTERRANTE, VALERIE"
+    ],
+    "defendants": [
+      "MURPHY REASON, KHALEEF"
+    ],
+    "logged_at": "2026-12-07"
   },
   {
     "case_id": "260403468",
