@@ -26,15 +26,7 @@
     },
     {
       "label": "Philadelphia Sheriff",
-      "rows": [
-        {
-          "case_id": "261102899",
-          "caption": "GUISE ETAL VS THE SHERIFF OF PHILADELPHIA",
-          "filing_date": "2026-11-23",
-          "matched_name": "SHERIFF OF PHILADELPHIA",
-          "roles": "DEFENDANT"
-        }
-      ]
+      "rows": []
     },
     {
       "label": "Philadelphia Fire Department",
@@ -42,15 +34,7 @@
     },
     {
       "label": "Drexel University",
-      "rows": [
-        {
-          "case_id": "261102842",
-          "caption": "FELICIANO VS STC OPCO, LLC D/B/A ST. CHRISTOPHER'S",
-          "filing_date": "2026-11-23",
-          "matched_name": "DREXEL UNIVERSITY",
-          "roles": "DEFENDANT"
-        }
-      ]
+      "rows": []
     },
     {
       "label": "Academy of Natural Sciences",
@@ -61,6 +45,6 @@
       "rows": []
     }
   ],
-  "generated_at": "2026-12-02 16:46 EDT",
+  "generated_at": "2026-12-07 20:23 EDT",
   "window_days": 14
 }
