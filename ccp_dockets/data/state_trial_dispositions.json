@@ -2301,7 +2301,7 @@
     "trial_date": "2026-11-02",
     "case_type": "MALPRACTICE - LEGAL",
     "first_seen": "2026-09-15",
-    "last_status": "WAITING TO LIST FOR TRIAL",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -2321,9 +2321,10 @@
     "trial_date": "2026-12-08",
     "case_type": "CONTRACTS OTHER",
     "first_seen": "2026-09-15",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250903069": {
     "caption": "PALACIO VS WILLARD",
@@ -3096,9 +3097,10 @@
     "trial_date": "2026-12-08",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250302444": {
     "caption": "SMITH ETAL VS STATE FARM FIRE AND CASUALTY COMPANY",
@@ -3653,9 +3655,10 @@
     "trial_date": "2026-12-08",
     "case_type": "BOARD OF REVISION OF TAXES-MVA",
     "first_seen": "2026-11-04",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260101512": {
     "caption": "IN RE: APPEAL OF ELLIOTT, PHAEDRA",
@@ -3680,9 +3683,10 @@
     "trial_date": "2026-12-08",
     "case_type": "CONTRACTS (GOODS), ENFORCE",
     "first_seen": "2026-11-07",
-    "last_status": "",
+    "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "241101245": {
     "caption": "CAVALRY SPV I, LLC VS CURTIS",
@@ -3788,9 +3792,10 @@
     "trial_date": "2026-12-08",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-11-07",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250500719": {
     "caption": "WALTON VS CARTER",
@@ -3986,9 +3991,10 @@
     "trial_date": "2026-12-08",
     "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
     "first_seen": "2026-11-07",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250703571": {
     "caption": "DEUTSCHE BANK NATIONAL TRUST VS ALSTON",
