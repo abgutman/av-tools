@@ -2,27 +2,11 @@
   "labels": [
     {
       "label": "DraftKings",
-      "rows": [
-        {
-          "case_id": "261103176",
-          "caption": "MIKESELL VS DRAFTKINGS INC. ETAL",
-          "filing_date": "2026-11-24",
-          "matched_name": "DRAFTKINGS INC",
-          "roles": "DEFENDANT"
-        }
-      ]
+      "rows": []
     },
     {
       "label": "FanDuel",
-      "rows": [
-        {
-          "case_id": "261103176",
-          "caption": "MIKESELL VS DRAFTKINGS INC. ETAL",
-          "filing_date": "2026-11-24",
-          "matched_name": "FANDUEL GROUP PARENT LLC",
-          "roles": "DEFENDANT"
-        }
-      ]
+      "rows": []
     },
     {
       "label": "Philadelphia Sheriff",
@@ -45,6 +29,6 @@
       "rows": []
     }
   ],
-  "generated_at": "2026-12-07 20:23 EDT",
+  "generated_at": "2026-12-08 20:26 EDT",
   "window_days": 14
 }
