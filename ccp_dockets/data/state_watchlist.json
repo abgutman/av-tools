@@ -466,8 +466,8 @@
     }
   },
   "260800873": {
-    "sig": "58|09-NOV-2026|PREL OBJECT-ASSIGNMENT UPDATED",
-    "entry_count": 58,
+    "sig": "61|08-DEC-2026|ORDER ENTERED/236 NOTICE GIVEN",
+    "entry_count": 61,
     "note": "SAVE OUR NEIGHBORHOOD FOR TOMORROW, INC. v. BAR X et al. \u2014 real property dispute; City of Philadelphia among defendants (filed 2026-08-06)",
     "docket": {
       "case_id": "260800873",
@@ -952,15 +952,33 @@
           "time": "03:50 PM",
           "type": "PREL OBJECT-ASSIGNMENT UPDATED",
           "party": ""
+        },
+        {
+          "date": "08-DEC-2026",
+          "time": "11:17 AM",
+          "type": "ORDER ENTERED/236 NOTICE GIVEN",
+          "party": "YU, KAY"
+        },
+        {
+          "date": "08-DEC-2026",
+          "time": "11:23 AM",
+          "type": "ORDER ENTERED/236 NOTICE GIVEN",
+          "party": "YU, KAY"
+        },
+        {
+          "date": "08-DEC-2026",
+          "time": "11:27 AM",
+          "type": "ORDER ENTERED/236 NOTICE GIVEN",
+          "party": "YU, KAY"
         }
       ],
       "last_entry": {
-        "date": "09-NOV-2026",
-        "time": "03:50 PM",
-        "type": "PREL OBJECT-ASSIGNMENT UPDATED",
-        "party": ""
+        "date": "08-DEC-2026",
+        "time": "11:27 AM",
+        "type": "ORDER ENTERED/236 NOTICE GIVEN",
+        "party": "YU, KAY"
       },
-      "entry_count": 58
+      "entry_count": 61
     }
   }
 }

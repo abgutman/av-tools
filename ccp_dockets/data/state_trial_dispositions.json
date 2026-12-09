@@ -4155,63 +4155,70 @@
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260203024": {
     "caption": "1324 LLC VS ALASTAIR ETAL",
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260203406": {
     "caption": "DANIELS VS DOE ETAL",
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260203539": {
     "caption": "NEUMAN VS NEUMAN AND ALL OCCUPANTS ETAL",
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260300855": {
     "caption": "SHELTON VS WILLIAMS",
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260404109": {
     "caption": "BALLY VS ALL OCCUPANTS ETAL",
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "PRAECIPE TO DISCONTINUE",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260404217": {
     "caption": "GERMAN VS CARTER ETAL",
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260203075": {
     "caption": "SHANE HOLDINGS LLC VS MEARS ETAL",
@@ -4651,6 +4658,15 @@
     "trial_date": "2027-04-06",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-12-07",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250601151": {
+    "caption": "BARBOSA VS PHILADELPHIA PARKING AUTHORITY TOWING",
+    "trial_date": "2027-02-01",
+    "case_type": "MC - SMALL CLAIMS APPEALS",
+    "first_seen": "2026-12-09",
     "last_status": "",
     "reported": false,
     "retired": false

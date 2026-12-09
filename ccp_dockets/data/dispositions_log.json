@@ -1,5 +1,24 @@
 [
   {
+    "case_id": "260404109",
+    "caption": "BALLY VS ALL OCCUPANTS ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-09",
+    "category": "Discontinuance",
+    "status": "PRAECIPE TO DISCONTINUE",
+    "known": true,
+    "disposition_date": "2026-12-07",
+    "award": null,
+    "plaintiffs": [
+      "BALLY, KEITA"
+    ],
+    "defendants": [
+      "ALL OCCUPANTS,",
+      "PEAKE, THELMA"
+    ],
+    "logged_at": "2026-12-09"
+  },
+  {
     "case_id": "250203314",
     "caption": "LAW VS 311 WEST MARSHALL LLC ETAL",
     "case_type": "CONTRACTS OTHER",
