@@ -1,5 +1,43 @@
 [
   {
+    "case_id": "251101261",
+    "caption": "CARMICHAEL ETAL VS BANKERS TRUST COMPANY OF CALIFO",
+    "case_type": "QUIET TITLE",
+    "trial_date": "2026-12-08",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-09",
+    "award": null,
+    "plaintiffs": [
+      "CARMICHAEL, PATRICE",
+      "CARMICHAEL, ERIC"
+    ],
+    "defendants": [
+      "BANKERS TRUST COMPANY OF CALIFORNIA NA AS TRUSTEE"
+    ],
+    "logged_at": "2026-12-10"
+  },
+  {
+    "case_id": "240602480",
+    "caption": "US BANK N.A. VS AOZ PROPERTIES",
+    "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+    "trial_date": "2026-12-08",
+    "category": "Settlement",
+    "status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "known": true,
+    "disposition_date": "2026-12-09",
+    "award": null,
+    "plaintiffs": [
+      "US BANK TRUST NA",
+      "US BANK NA"
+    ],
+    "defendants": [
+      "AOZ PROPERTIES LLC"
+    ],
+    "logged_at": "2026-12-10"
+  },
+  {
     "case_id": "260404109",
     "caption": "BALLY VS ALL OCCUPANTS ETAL",
     "case_type": "EJECTMENT",
@@ -223,6 +261,25 @@
       "DOE, JOHN"
     ],
     "logged_at": "2026-12-02"
+  },
+  {
+    "case_id": "250302444",
+    "caption": "SMITH ETAL VS STATE FARM FIRE AND CASUALTY COMPANY",
+    "case_type": "CONTRACTS OTHER",
+    "trial_date": "2026-12-10",
+    "category": "Settlement",
+    "status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "known": true,
+    "disposition_date": "2026-12-02",
+    "award": null,
+    "plaintiffs": [
+      "SMITH, BRONWYN",
+      "WOODS, MICHAEL"
+    ],
+    "defendants": [
+      "STATE FARM FIRE AND CASUALTY COMPANY"
+    ],
+    "logged_at": "2026-12-10"
   },
   {
     "case_id": "250201194",

@@ -2970,9 +2970,10 @@
     "trial_date": "2026-12-10",
     "case_type": "FRAUD",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "240900536": {
     "caption": "DISCOVER BANK VS WILSON",
@@ -3107,9 +3108,10 @@
     "trial_date": "2026-12-10",
     "case_type": "CONTRACTS OTHER",
     "first_seen": "2026-10-08",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "240902805": {
     "caption": "EDWARDS ETAL VS MAYFAIR IMPORTS AUTO SALES, INC. E",
@@ -3792,9 +3794,9 @@
     "trial_date": "2026-12-08",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-11-07",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250500719": {
@@ -3991,9 +3993,9 @@
     "trial_date": "2026-12-08",
     "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
     "first_seen": "2026-11-07",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250703571": {
@@ -4343,9 +4345,10 @@
     "trial_date": "2026-12-10",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-12-03",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL DATE CERTAIN",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250103027": {
     "caption": "WILLIAMS VS JEFFERSON METHODIST HOSPITAL ETAL",
