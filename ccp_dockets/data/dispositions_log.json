@@ -1,5 +1,58 @@
 [
   {
+    "case_id": "250902031",
+    "caption": "CARRINGTON MORTGAGE SERVICES VS CACERES ETAL",
+    "case_type": "QUIET TITLE",
+    "trial_date": "2026-11-20",
+    "category": "Non pros (dismissed)",
+    "status": "JUDGMENT OF NON PROS ENTERED",
+    "known": true,
+    "disposition_date": "2026-12-11",
+    "award": null,
+    "plaintiffs": [
+      "CARRINGTON MORTGAGE SERVICES LLC"
+    ],
+    "defendants": [
+      "CACERES, EWDDY",
+      "NORWEST FINANCIAL CONSUMER DISCOUNT COMPANY",
+      "PUBLIC FINANCE CONSUMER DISCOUNT COMPANY OF PHILA"
+    ],
+    "logged_at": "2026-12-12"
+  },
+  {
+    "case_id": "250403761",
+    "caption": "THIRD S 836 LLC VS HAFFEY ETAL",
+    "case_type": "FRAUD",
+    "trial_date": "2026-12-10",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-11",
+    "award": "$35,595.30",
+    "plaintiffs": [
+      "THIRD S 836 LLC"
+    ],
+    "defendants": [
+      "HAFFEY, SCOTT",
+      "AUFSTAND JETZT"
+    ],
+    "logged_at": "2026-12-12"
+  },
+  {
+    "case_id": "260100340",
+    "caption": "IN RE: APPEAL OF ORTIZ, STEVEN",
+    "case_type": "BOARD OF REVISION OF TAXES-MVA",
+    "trial_date": "2026-12-08",
+    "category": "Settlement",
+    "status": "SETTLED BY STIPULATION",
+    "known": true,
+    "disposition_date": "2026-12-10",
+    "award": null,
+    "plaintiffs": [],
+    "defendants": [],
+    "logged_at": "2026-12-12"
+  },
+  {
     "case_id": "251101261",
     "caption": "CARMICHAEL ETAL VS BANKERS TRUST COMPANY OF CALIFO",
     "case_type": "QUIET TITLE",
