@@ -2383,7 +2383,7 @@
     "first_seen": "2026-09-15",
     "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250902522": {
@@ -2891,9 +2891,10 @@
     "trial_date": "2026-12-14",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-02",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "150101366": {
     "caption": "TAGGART VS JP MORGAN MORGAGE TRUST 2006-A-7 ETAL",
@@ -4356,9 +4357,10 @@
     "trial_date": "2026-12-14",
     "case_type": "PREMISES LIABILITY, SLIP/FALL",
     "first_seen": "2026-12-03",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL DATE CERTAIN",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "240501169": {
     "caption": "ANDRICKSON VS DOE ETAL",
@@ -4698,6 +4700,15 @@
     "trial_date": "2027-01-27",
     "case_type": "LANDLORD/TENANT - COMPLAINT",
     "first_seen": "2026-12-12",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251101136": {
+    "caption": "BUTCHER VS DALTON ETAL",
+    "trial_date": "2027-04-13",
+    "case_type": "LANDLORD/TENANT - COMPLAINT",
+    "first_seen": "2026-12-14",
     "last_status": "",
     "reported": false,
     "retired": false
