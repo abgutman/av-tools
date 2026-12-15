@@ -1,5 +1,102 @@
 [
   {
+    "case_id": "260502335",
+    "caption": "KELEMEN VS KRAUSE",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-14",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR DEFENDANT",
+    "known": true,
+    "disposition_date": "2026-12-15",
+    "award": null,
+    "plaintiffs": [
+      "KELEMEN, ELONA"
+    ],
+    "defendants": [
+      "KRAUSE, ROBERT"
+    ],
+    "logged_at": "2026-12-15"
+  },
+  {
+    "case_id": "260404217",
+    "caption": "GERMAN VS CARTER ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-09",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR DEFENDANT",
+    "known": true,
+    "disposition_date": "2026-12-14",
+    "award": null,
+    "plaintiffs": [
+      "GORDON-GERMAN, CYNTHIA L"
+    ],
+    "defendants": [
+      "CARTER, GWENDOLYN",
+      "JONES, PAMELA",
+      "ALL UNKNOWN OCCUPANTS"
+    ],
+    "logged_at": "2026-12-15"
+  },
+  {
+    "case_id": "260300855",
+    "caption": "SHELTON VS WILLIAMS",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-09",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-14",
+    "award": null,
+    "plaintiffs": [
+      "SHELTON, NIKOLE"
+    ],
+    "defendants": [
+      "WILLIAMS, ERIK T"
+    ],
+    "logged_at": "2026-12-15"
+  },
+  {
+    "case_id": "260203406",
+    "caption": "DANIELS VS DOE ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-09",
+    "category": "Discontinuance",
+    "status": "DISCONTINUANCE ORDERED",
+    "known": false,
+    "disposition_date": "2026-12-14",
+    "award": null,
+    "plaintiffs": [
+      "DANIELS, SHARON ANN"
+    ],
+    "defendants": [
+      "DOE, JANE",
+      "DOE, JOHN",
+      "OCCUPANTS, ALL UNKNOWN"
+    ],
+    "logged_at": "2026-12-15"
+  },
+  {
+    "case_id": "260203024",
+    "caption": "1324 LLC VS ALASTAIR ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-09",
+    "category": "Settlement",
+    "status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "known": true,
+    "disposition_date": "2026-12-14",
+    "award": null,
+    "plaintiffs": [
+      "1324 LLC"
+    ],
+    "defendants": [
+      "ALASTAIR, SABREEA",
+      "FULTON JR, ROBERT",
+      "FULTON, MARY",
+      "ALL UNKNOWN OCCUPANTS,"
+    ],
+    "logged_at": "2026-12-15"
+  },
+  {
     "case_id": "250902031",
     "caption": "CARRINGTON MORTGAGE SERVICES VS CACERES ETAL",
     "case_type": "QUIET TITLE",
@@ -1789,6 +1886,25 @@
     "logged_at": "2026-11-03"
   },
   {
+    "case_id": "220602647",
+    "caption": "WBL SPO II, LLC VS ALSTON ETAL",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "trial_date": "2026-12-15",
+    "category": "Default judgment",
+    "status": "JUDGMENT BY DEFAULT/FINAL DISP",
+    "known": false,
+    "disposition_date": "2026-10-22",
+    "award": null,
+    "plaintiffs": [
+      "WBL SPO II LLC"
+    ],
+    "defendants": [
+      "ALSTON, AL",
+      "UNITED STATES OF AMERICA"
+    ],
+    "logged_at": "2026-12-15"
+  },
+  {
     "case_id": "251001176",
     "caption": "GJ HOLDINGS LLC VS OSTROFF ETAL",
     "case_type": "EJECTMENT",
@@ -2255,6 +2371,24 @@
       "DAVIS, EBONY"
     ],
     "logged_at": "2026-10-14"
+  },
+  {
+    "case_id": "250402377",
+    "caption": "BARNETT VS SOUTHEASTERN PENNSYLVANIA TRANSPORTATIO",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "trial_date": "2026-12-15",
+    "category": "Settlement",
+    "status": "PRAEC/SETTLE DISCONTINUE END",
+    "known": true,
+    "disposition_date": "2026-10-12",
+    "award": null,
+    "plaintiffs": [
+      "BARNETT, JUSTINA"
+    ],
+    "defendants": [
+      "SOUTHEASTERN PENNSYLVANIA TRANSPORTATION AUTHORITY"
+    ],
+    "logged_at": "2026-12-15"
   },
   {
     "case_id": "220102136",

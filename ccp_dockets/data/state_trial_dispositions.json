@@ -2891,9 +2891,9 @@
     "trial_date": "2026-12-14",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-02",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR DEFENDANT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "150101366": {
@@ -3119,18 +3119,20 @@
     "trial_date": "2026-12-15",
     "case_type": "FRAUD",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250402377": {
     "caption": "BARNETT VS SOUTHEASTERN PENNSYLVANIA TRANSPORTATIO",
     "trial_date": "2026-12-15",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-10-08",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "PRAEC/SETTLE DISCONTINUE END",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250703409": {
     "caption": "AMERICAN CREDIT ACCEPTANCE VS FINAL DESTINATION",
@@ -3213,9 +3215,10 @@
     "trial_date": "2026-12-15",
     "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
     "first_seen": "2026-10-08",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "JUDGMENT BY DEFAULT/FINAL DISP",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250600180": {
     "caption": "FEDERAL HOME LOAN MORTGAGE VS MICHAUD",
@@ -3348,7 +3351,7 @@
     "trial_date": "2026-11-03",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-10-21",
-    "last_status": "LISTED FOR TRIAL",
+    "last_status": "WAITING TO ENTER WORKSHEET",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -3777,18 +3780,20 @@
     "trial_date": "2026-12-15",
     "case_type": "BOARD OF REVISION OF TAXES-MVA",
     "first_seen": "2026-11-07",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250401393": {
     "caption": "IN RE: APPEAL OF PMC 33 N 22ND STREET ASSOCIATES L",
     "trial_date": "2026-12-15",
     "case_type": "BOARD OF REVISION OF TAXES-MVA",
     "first_seen": "2026-11-07",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "251101261": {
     "caption": "CARMICHAEL ETAL VS BANKERS TRUST COMPANY OF CALIFO",
@@ -4168,9 +4173,9 @@
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260203406": {
@@ -4178,9 +4183,9 @@
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "DISCONTINUANCE ORDERED",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260203539": {
@@ -4188,7 +4193,7 @@
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
+    "last_status": "STAYED BY ORDER OF COURT",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -4198,9 +4203,9 @@
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260404109": {
@@ -4218,9 +4223,9 @@
     "trial_date": "2026-12-09",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR DEFENDANT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260203075": {
