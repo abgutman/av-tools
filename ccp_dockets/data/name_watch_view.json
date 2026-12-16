@@ -6,7 +6,15 @@
     },
     {
       "label": "FanDuel",
-      "rows": []
+      "rows": [
+        {
+          "case_id": "261202113",
+          "caption": "SUTHERLAND JR ETAL VS CESCAPHE AT THE WATERWORKS,",
+          "filing_date": "2026-12-15",
+          "matched_name": "FANDUEL, INC.",
+          "roles": "DEFENDANT"
+        }
+      ]
     },
     {
       "label": "Philadelphia Sheriff",
@@ -37,6 +45,6 @@
       "rows": []
     }
   ],
-  "generated_at": "2026-12-15 18:23 EDT",
+  "generated_at": "2026-12-16 11:39 EDT",
   "window_days": 14
 }
