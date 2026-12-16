@@ -3351,9 +3351,9 @@
     "trial_date": "2026-11-03",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-10-21",
-    "last_status": "WAITING TO ENTER WORKSHEET",
-    "reported": false,
-    "retired": false,
+    "last_status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "251002869": {
@@ -4099,9 +4099,10 @@
     "trial_date": "2026-12-16",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-11-10",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL DATE CERTAIN",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "220701786": {
     "caption": "COMMONWEALTH OF PA VS CARSPOT INC",
@@ -4145,18 +4146,20 @@
     "trial_date": "2026-12-16",
     "case_type": "CONTRACTS (GOODS), ENFORCE",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED/ASSESSMNT DAMAGES HRNG",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250102963": {
     "caption": "SACKO VS ESTATE OF WINSTON C. WHITE ETAL",
     "trial_date": "2026-12-16",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED/ASSESSMNT DAMAGES HRNG",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "251201163": {
     "caption": "BRONZE CAPITAL, LLC VS OCCUPANTS",
@@ -4233,99 +4236,110 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260600649": {
     "caption": "H & R REAL ESTATE BROTHERS LLC VS QUEEDY ETAL",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260600954": {
     "caption": "CABINESS VS UNKNOWN OCCUPANTS",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260601468": {
     "caption": "SMITH VS BUCKLEY",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260601534": {
     "caption": "JOHNSON VS ALLEN ETAL",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260601915": {
     "caption": "LITTLE-HARRIS VS HARRIS",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260601927": {
     "caption": "DENT VS DENT",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "ORDER ENTERED - FINAL DISPOS",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "260602136": {
     "caption": "BATTLE VS PIERRE",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260602460": {
     "caption": "SAINT JEAN VS MICHEL",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260602547": {
     "caption": "BURNEY VS ALL OCCUPANTS",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "260603221": {
     "caption": "MARLIN VS HENRY",
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250200123": {
     "caption": "IN RE: APPEAL OF 2990 HOLME REALTY LLC",
@@ -4352,9 +4366,9 @@
     "trial_date": "2026-12-10",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-12-03",
-    "last_status": "LISTED FOR TRIAL DATE CERTAIN",
-    "reported": false,
-    "retired": false,
+    "last_status": "JURY VERDICT FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250103027": {

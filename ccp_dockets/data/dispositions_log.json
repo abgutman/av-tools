@@ -1,5 +1,23 @@
 [
   {
+    "case_id": "260601927",
+    "caption": "DENT VS DENT",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Judgment",
+    "status": "ORDER ENTERED - FINAL DISPOS",
+    "known": true,
+    "disposition_date": "2026-12-15",
+    "award": null,
+    "plaintiffs": [
+      "DENT, RONEECE"
+    ],
+    "defendants": [
+      "DENT, DA'NAIRA"
+    ],
+    "logged_at": "2026-12-16"
+  },
+  {
     "case_id": "260502335",
     "caption": "KELEMEN VS KRAUSE",
     "case_type": "EJECTMENT",
@@ -16,6 +34,42 @@
       "KRAUSE, ROBERT"
     ],
     "logged_at": "2026-12-15"
+  },
+  {
+    "case_id": "250302754",
+    "caption": "MILLIGAN VS 2133 ARCH STREET ASSOCIATES, LLC",
+    "case_type": "QUIET TITLE",
+    "trial_date": "2026-11-03",
+    "category": "Settlement",
+    "status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "known": true,
+    "disposition_date": "2026-12-15",
+    "award": null,
+    "plaintiffs": [
+      "MILLIGAN, JOHN"
+    ],
+    "defendants": [
+      "2133 ARCH STREET ASSOCIATES LLC"
+    ],
+    "logged_at": "2026-12-16"
+  },
+  {
+    "case_id": "250300396",
+    "caption": "MONTGOMERY VS HILT",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "trial_date": "2026-12-10",
+    "category": "Finding / verdict",
+    "status": "JURY VERDICT FOR PLAINTIFF",
+    "known": false,
+    "disposition_date": "2026-12-15",
+    "award": "$4,395.24",
+    "plaintiffs": [
+      "MONTGOMERY, ALEX"
+    ],
+    "defendants": [
+      "HILT, MICHELLE CLARA"
+    ],
+    "logged_at": "2026-12-16"
   },
   {
     "case_id": "260404217",

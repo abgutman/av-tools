@@ -466,8 +466,8 @@
     }
   },
   "260800873": {
-    "sig": "64|08-DEC-2026|NOTICE GIVEN UNDER RULE 236",
-    "entry_count": 64,
+    "sig": "65|15-DEC-2026|MOTION ASSIGNMENT UPDATED",
+    "entry_count": 65,
     "note": "SAVE OUR NEIGHBORHOOD FOR TOMORROW, INC. v. BAR X et al. \u2014 real property dispute; City of Philadelphia among defendants (filed 2026-08-06)",
     "docket": {
       "case_id": "260800873",
@@ -988,15 +988,21 @@
           "time": "11:27 AM",
           "type": "NOTICE GIVEN UNDER RULE 236",
           "party": ""
+        },
+        {
+          "date": "15-DEC-2026",
+          "time": "02:36 PM",
+          "type": "MOTION ASSIGNMENT UPDATED",
+          "party": ""
         }
       ],
       "last_entry": {
-        "date": "08-DEC-2026",
-        "time": "11:27 AM",
-        "type": "NOTICE GIVEN UNDER RULE 236",
+        "date": "15-DEC-2026",
+        "time": "02:36 PM",
+        "type": "MOTION ASSIGNMENT UPDATED",
         "party": ""
       },
-      "entry_count": 64
+      "entry_count": 65
     }
   }
 }
