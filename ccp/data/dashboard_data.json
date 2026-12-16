@@ -1,6 +1,6 @@
 {
   "meta": {
-    "scraped_at": "2026-12-15T22:50:28 EDT",
+    "scraped_at": "2026-12-16T13:49:28 EDT",
     "source_url": "https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_04.zp_legalhearlist_menu_idx",
     "programs": {
       "CM": "Civil Motions (motion hearings, all judges)",
@@ -11,9 +11,9 @@
       "end": "2027-04-15"
     },
     "counts": {
-      "CM": 323,
+      "CM": 327,
       "MJ": 109,
-      "total": 432
+      "total": 436
     },
     "note": "Calendar listing only. Verify every detail against the official FJD docket before publishing."
   },
@@ -578,23 +578,6 @@
       "case_type": "EJECTMENT",
       "attorneys": "MITCHELL L. PAUL (Attorney For Plaintiff)",
       "trial_days": "1"
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "2602M0019",
-      "caption": "COMPUTER INCORE SAMIR FOUZIR, LLC VS SKGKK INVESTM",
-      "raw_date": "16-DEC-2026",
-      "iso_date": "2026-12-16",
-      "time": "10:00 AM",
-      "room": "Courtroom 275",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "CHRISTOPHER HALL",
-      "court_type": "MECHANICS LIEN",
-      "case_type": "MECHANICS LIEN",
-      "attorneys": "WALTER WEIR (Attorney For Plaintiff)",
-      "trial_days": ""
     },
     {
       "program": "CM",
@@ -1262,23 +1245,6 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
-      "case_id": "261101288",
-      "caption": "PENNSYLVANIA HEALTHY ALTERNATIVES ASSOCIATION ETAL",
-      "raw_date": "18-DEC-2026",
-      "iso_date": "2026-12-18",
-      "time": "12:00 PM",
-      "room": "Courtroom 643",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "MAJOR NON JURY EXPEDITED",
-      "case_type": "EQUITY - NO REAL ESTATE (TRO)",
-      "attorneys": "MELISSA MEDINA (Attorney For Defendant); ANNE MCDERMOTT (Attorney For Defendant); PATRICK C. CAMPBELL (Attorney For Plaintiff)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
       "case_id": "261200347",
       "caption": "COLE VS HOLNESS ETAL",
       "raw_date": "21-DEC-2026",
@@ -1494,7 +1460,7 @@
       "judge": "BRIAN KISIELEWSKI",
       "court_type": "MAJOR NON JURY",
       "case_type": "CONTRACTS OTHER",
-      "attorneys": "BART E. LEVY (Attorney For Plaintiff)",
+      "attorneys": "TODD L. BARITZ (Attorney For Defendant); MARK RENALDO (Attorney For Defendant); BART E. LEVY (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -3024,7 +2990,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
-      "attorneys": "JERMAINE HARRIS (Attorney For Defendant); MICHAEL KULDINER (Attorney For Plaintiff)",
+      "attorneys": "JERMAINE HARRIS (Attorney For Defendant); MICHAEL KULDINER (Attorney For Plaintiff); JOSEPH HOSEY (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -4091,7 +4057,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "MOTION HEARING",
+      "event_type": "ORAL ARGUMENT",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
@@ -4335,6 +4301,40 @@
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
       "attorneys": "JAMES R. ANDRZEJEWSKI (Attorney For Additional Dft); ARIEL A. MCKEEVER (Attorney For Additional Dft); RICHARD L. VANDERSLICE (Attorney For Defendant); ANASTASIA K. LATTANZE (Attorney For Defendant); CHRISOVALANTE P. FLIAKOS (Attorney For Plaintiff); ROBERT WENDT (Attorney For Plaintiff)",
       "trial_days": "1"
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "2001T0351",
+      "caption": "CITY OF PHILADELPHIA VS RODRIQUEZ ETAL",
+      "raw_date": "19-JAN-2027",
+      "iso_date": "2027-01-19",
+      "time": "10:30 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "REAL ESTATE TAX LIEN PETITION",
+      "case_type": "REAL ESTATE TAX LIEN PETITION",
+      "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "2210T0083",
+      "caption": "CITY OF PHILADELPHIA VS SPEAR ETAL",
+      "raw_date": "19-JAN-2027",
+      "iso_date": "2027-01-19",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "REAL ESTATE TAX LIEN PETITION",
+      "case_type": "REAL ESTATE TAX LIEN PETITION",
+      "attorneys": "NICOLA MITCHELL (Attorney For Petitioner); LAUREN BURGESS (Attorney For Plaintiff)",
+      "trial_days": ""
     },
     {
       "program": "CM",
@@ -6615,6 +6615,23 @@
       "trial_days": "2"
     },
     {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260301327",
+      "caption": "SMITH VS CARROLL",
+      "raw_date": "03-FEB-2027",
+      "iso_date": "2027-02-03",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MAJOR NON JURY EXPEDITED",
+      "case_type": "MOTOR VEHICLE ACCIDENT",
+      "attorneys": "MICHAEL T. LEABMAN (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
       "program": "MJ",
       "program_label": "Trial Dates Certain",
       "case_id": "251201816",
@@ -6630,6 +6647,57 @@
       "case_type": "QUIET TITLE",
       "attorneys": "JULIUS E. CRAWFORD (Attorney For Defendant)",
       "trial_days": "1"
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261100167",
+      "caption": "TBF FINANCIAL LLC VS LITTLE HANDS ON EDUCATION LLC",
+      "raw_date": "05-FEB-2027",
+      "iso_date": "2027-02-05",
+      "time": "10:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "PETITIONS",
+      "case_type": "CONFIRM ARBITRATORS AWARD",
+      "attorneys": "RICHARD W. KEIFER III (Attorney For Petitioner)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261100317",
+      "caption": "WOOD VS NORTHWESTERN MUTUAL INVESTMENT SERVICES, L",
+      "raw_date": "05-FEB-2027",
+      "iso_date": "2027-02-05",
+      "time": "10:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "PETITIONS",
+      "case_type": "CONFIRM ARBITRATORS AWARD",
+      "attorneys": "DOUGLAS G. FOGLE (Attorney For Petitioner)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261100489",
+      "caption": "TBF FINANCIAL LLC VS EDWARDS",
+      "raw_date": "05-FEB-2027",
+      "iso_date": "2027-02-05",
+      "time": "10:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "PETITIONS",
+      "case_type": "CONFIRM ARBITRATORS AWARD",
+      "attorneys": "RICHARD W. KEIFER III (Attorney For Petitioner)",
+      "trial_days": ""
     },
     {
       "program": "CM",
