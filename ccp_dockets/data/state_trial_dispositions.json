@@ -2981,18 +2981,20 @@
     "trial_date": "2026-12-17",
     "case_type": "CREDIT CARD COLLECTION",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "241101092": {
     "caption": "DISCOVER BANK VS WATKINS",
     "trial_date": "2026-12-17",
     "case_type": "CREDIT CARD COLLECTION",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "251001407": {
     "caption": "SELF MENTOR TRUST VS WILSON ETAL",
@@ -4099,9 +4101,9 @@
     "trial_date": "2026-12-16",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-11-10",
-    "last_status": "LISTED FOR TRIAL DATE CERTAIN",
-    "reported": false,
-    "retired": false,
+    "last_status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "220701786": {
@@ -4376,7 +4378,7 @@
     "trial_date": "2026-12-14",
     "case_type": "PREMISES LIABILITY, SLIP/FALL",
     "first_seen": "2026-12-03",
-    "last_status": "LISTED FOR TRIAL DATE CERTAIN",
+    "last_status": "NON-SUIT ENTERED",
     "reported": false,
     "retired": false,
     "_polled_before": true
