@@ -1676,7 +1676,7 @@
     "first_seen": "2026-08-19",
     "last_status": "WAITING FOR LISTING MASS TORT",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "220300429": {
@@ -1686,7 +1686,7 @@
     "first_seen": "2026-08-20",
     "last_status": "SUMMARY JUDG/DISP MOT GRANTED",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250803402": {
@@ -2303,7 +2303,7 @@
     "first_seen": "2026-09-15",
     "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250303356": {
@@ -3227,9 +3227,10 @@
     "trial_date": "2026-12-18",
     "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250601138": {
     "caption": "PENNA. HOUSING FINANCE AGENCY VS MORRIS",
@@ -3383,7 +3384,7 @@
     "trial_date": "2026-12-01",
     "case_type": "CONTRACTS OTHER",
     "first_seen": "2026-10-21",
-    "last_status": "LISTED RULE RETURNABLE DATE",
+    "last_status": "WAITING TO LIST ASSESSMENT",
     "reported": false,
     "retired": false,
     "_polled_before": true
