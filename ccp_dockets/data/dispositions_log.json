@@ -1,5 +1,208 @@
 [
   {
+    "case_id": "260603221",
+    "caption": "MARLIN VS HENRY",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR DEFENDANT",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "MARLIN, VIRGILIO"
+    ],
+    "defendants": [
+      "HENRY, JEFFREY"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260602547",
+    "caption": "BURNEY VS ALL OCCUPANTS",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Non pros (dismissed)",
+    "status": "JUDGMENT OF NON PROS ENTERED",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "BURNEY, JOVAN"
+    ],
+    "defendants": [
+      "ALL OCCUPANTS"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260602460",
+    "caption": "SAINT JEAN VS MICHEL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Non pros (dismissed)",
+    "status": "JUDGMENT OF NON PROS ENTERED",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "JEAN, CHARLES SAINT"
+    ],
+    "defendants": [
+      "MICHEL, J MARIE"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260601915",
+    "caption": "LITTLE-HARRIS VS HARRIS",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR DEFENDANT",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "LITTLE-HARRIS, TIJUNDA"
+    ],
+    "defendants": [
+      "HARRIS, JAMES E"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260601534",
+    "caption": "JOHNSON VS ALLEN ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR DEFENDANT",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "JOHNSON, GEORGE L",
+      "JOHNSON, GEORGE"
+    ],
+    "defendants": [
+      "ALLEN, CHRISTINE",
+      "ALL UNKNOWN OCCUPANTS"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260601468",
+    "caption": "SMITH VS BUCKLEY",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Discontinuance",
+    "status": "PRAECIPE TO DISCONTINUE",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "SMITH, RAMONA D"
+    ],
+    "defendants": [
+      "BUCKLEY, RAMONA",
+      "BROOKS, RUEL S",
+      "ALL UNKNOWN OCCUPANTS"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260600954",
+    "caption": "CABINESS VS UNKNOWN OCCUPANTS",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Non pros (dismissed)",
+    "status": "JUDGMENT OF NON PROS ENTERED",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "CABINESS, FAKIH"
+    ],
+    "defendants": [
+      "UNKNOWN OCCUPANTS"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260600649",
+    "caption": "H & R REAL ESTATE BROTHERS LLC VS QUEEDY ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Judgment",
+    "status": "JUDGMENT ENTERED BY AGREEMENT",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": "$5,000.00",
+    "plaintiffs": [
+      "H&R REAL ESTATE BROTHERS LLC"
+    ],
+    "defendants": [
+      "QUEEDY, TAILEY",
+      "ALL OCCUPANTS,"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "260203075",
+    "caption": "SHANE HOLDINGS LLC VS MEARS ETAL",
+    "case_type": "EJECTMENT",
+    "trial_date": "2026-12-16",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "SHANE HOLDINGS LLC"
+    ],
+    "defendants": [
+      "MEARS, DAMON",
+      "MEARS, TYNISA",
+      "BROWN, ALPHONSO",
+      "MEARS-BROWN, DONNA",
+      "OCCUPANTS"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "250401878",
+    "caption": "BEAUX ARTS LOFTS CONDO ASSOC VS KUJDYCH",
+    "case_type": "CONTRACTS OTHER",
+    "trial_date": "2026-12-08",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": "$42,453.92",
+    "plaintiffs": [
+      "BEAUX ARTS LOFTS CONDOMINIUM ASSOCIATION"
+    ],
+    "defendants": [
+      "KUJDYCH, NATALIA"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "250101602",
+    "caption": "IN RE: APPEAL OF 27 NORTH 9TH STREET ASSOCIATES LL",
+    "case_type": "BOARD OF REVISION OF TAXES-MVA",
+    "trial_date": "2026-12-15",
+    "category": "Settlement",
+    "status": "STIPULATION - FINAL DISPO",
+    "known": true,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [],
+    "defendants": [],
+    "logged_at": "2026-12-19"
+  },
+  {
     "case_id": "220300429",
     "caption": "PARKER ETAL VS SYNGENTA CROP PROTECTION, LLC ETAL",
     "case_type": "MT - PARAQUAT PRODUCTS",

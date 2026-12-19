@@ -2321,9 +2321,9 @@
     "trial_date": "2026-12-08",
     "case_type": "CONTRACTS OTHER",
     "first_seen": "2026-09-15",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250903069": {
@@ -2413,7 +2413,7 @@
     "first_seen": "2026-09-15",
     "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250902031": {
@@ -3783,9 +3783,9 @@
     "trial_date": "2026-12-15",
     "case_type": "BOARD OF REVISION OF TAXES-MVA",
     "first_seen": "2026-11-07",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "STIPULATION - FINAL DISPO",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250401393": {
@@ -4239,9 +4239,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260600649": {
@@ -4249,9 +4249,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "JUDGMENT ENTERED BY AGREEMENT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260600954": {
@@ -4259,9 +4259,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "JUDGMENT OF NON PROS ENTERED",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260601468": {
@@ -4269,9 +4269,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "PRAECIPE TO DISCONTINUE",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260601534": {
@@ -4279,9 +4279,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR DEFENDANT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260601915": {
@@ -4289,9 +4289,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR DEFENDANT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260601927": {
@@ -4319,9 +4319,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "JUDGMENT OF NON PROS ENTERED",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260602547": {
@@ -4329,9 +4329,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "JUDGMENT OF NON PROS ENTERED",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "260603221": {
@@ -4339,9 +4339,9 @@
     "trial_date": "2026-12-16",
     "case_type": "EJECTMENT",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR DEFENDANT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250200123": {
