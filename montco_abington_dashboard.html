@@ -84,7 +84,7 @@ if (sessionStorage.getItem('court_auth')==='1') {
 
 <div class="header">
     <h1>Abington and Cheltenham Civil Lawsuits</h1>
-    <div class="meta">Across Philadelphia, Montgomery, Bucks &amp; Delaware county courts &middot; Updated December 19, 2026 at 02:52 PM</div>
+    <div class="meta">Across Philadelphia, Montgomery, Bucks &amp; Delaware county courts &middot; Updated December 20, 2026 at 03:03 PM</div>
 </div>
 
 <div class="nav">
@@ -104,14 +104,14 @@ if (sessionStorage.getItem('court_auth')==='1') {
 <div class="legend"><span class="lbl">Courts:</span><span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="court-badge" style="background:#009E73">Filed in: Montgomery County</span><span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><span class="court-badge" style="background:#D55E00">Filed in: Delaware County</span></div>
 
 <div class="tabs">
-    <div class="tab active" onclick="showTab('new', this)">New Lawsuits (6)</div>
+    <div class="tab active" onclick="showTab('new', this)">New Lawsuits (3)</div>
     <div class="tab" onclick="showTab('foreclosures', this)">Foreclosures (0)</div>
-    <div class="tab" onclick="showTab('older', this)">Older Cases (50)</div>
+    <div class="tab" onclick="showTab('older', this)">Older Cases (53)</div>
 </div>
 
 <div class="content">
     <div class="section" id="new">
-        <h2>&#x1f4c4; New Lawsuits (last 3 days) <span class="count">(6)</span></h2>
+        <h2>&#x1f4c4; New Lawsuits (last 3 days) <span class="count">(3)</span></h2>
         <div class="case-card">
         <div class="case-header">
             <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261202581</span>
@@ -142,7 +142,14 @@ if (sessionStorage.getItem('court_auth')==='1') {
         <div class="case-meta">Filed: 2026-12-17 &middot; WAITING FOR LISTING MASS TORT</div>
         <div class="local-party"><strong>PLAINTIFF:</strong> MARONE, MICHAEL T <span class="locale">Willow Grove (19090)</span></div><div class="local-party"><strong>PLAINTIFF:</strong> MARONE, PATRICA <span class="locale">Willow Grove (19090)</span></div>
     </div>
-<div class="case-card">
+    </div>
+    <div class="section" id="foreclosures">
+        <h2>&#x1f3e0; Foreclosures <span class="count">(0)</span></h2>
+        <div class="empty">No cases in this category.</div>
+    </div>
+    <div class="section" id="older">
+        <h2>&#x1f4cb; Older Cases (days 4&ndash;14) <span class="count">(53)</span></h2>
+        <div class="case-card">
         <div class="case-header">
             <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261202159</span>
             <span class="case-type">EQUITY - NO REAL ESTATE (TRO)</span>
@@ -172,14 +179,7 @@ if (sessionStorage.getItem('court_auth')==='1') {
         <div class="case-meta">Filed: 2026-12-16 &middot; ARBITRATION HEARING SCHEDULED</div>
         <div class="local-party"><strong>DEFENDANT:</strong> MOFFITT, AIDEN <span class="locale">Huntingdon Valley (19006)</span></div>
     </div>
-    </div>
-    <div class="section" id="foreclosures">
-        <h2>&#x1f3e0; Foreclosures <span class="count">(0)</span></h2>
-        <div class="empty">No cases in this category.</div>
-    </div>
-    <div class="section" id="older">
-        <h2>&#x1f4cb; Older Cases (days 4&ndash;14) <span class="count">(50)</span></h2>
-        <div class="case-card">
+<div class="case-card">
         <div class="case-header">
             <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261202017</span>
             <span class="case-type">EQUITY - NO REAL ESTATE (TRO)</span>
