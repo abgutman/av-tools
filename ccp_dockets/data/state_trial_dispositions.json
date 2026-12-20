@@ -3426,7 +3426,7 @@
     "first_seen": "2026-10-21",
     "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "260500805": {
@@ -3506,7 +3506,7 @@
     "first_seen": "2026-10-21",
     "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "251200079": {
