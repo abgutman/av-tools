@@ -1,19 +1,19 @@
 {
   "meta": {
-    "scraped_at": "2026-12-20T09:05:03 EDT",
+    "scraped_at": "2026-12-21T12:41:36 EDT",
     "source_url": "https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_04.zp_legalhearlist_menu_idx",
     "programs": {
       "CM": "Civil Motions (motion hearings, all judges)",
       "MJ": "Trial Dates Certain"
     },
     "date_range": {
-      "start": "2026-12-20",
-      "end": "2027-04-19"
+      "start": "2026-12-21",
+      "end": "2027-04-20"
     },
     "counts": {
-      "CM": 325,
+      "CM": 332,
       "MJ": 91,
-      "total": 416
+      "total": 423
     },
     "note": "Calendar listing only. Verify every detail against the official FJD docket before publishing."
   },
@@ -1194,6 +1194,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "260901963",
+      "caption": "CASCADE FUNDING MORTGAGE TRUST HB8 VS NKANTA ETAL",
+      "raw_date": "04-JAN-2027",
+      "iso_date": "2027-01-04",
+      "time": "01:30 PM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "RENT, LEASE & EJECTMENT",
+      "case_type": "EJECTMENT",
+      "attorneys": "M TROY. FREEDMAN (Attorney For Plaintiff); DANIELLE DREIER (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "2412T0168",
       "caption": "CITY OF PHILADELPHIA VS THE LOTUS ACADEMY, INC. ET",
       "raw_date": "05-JAN-2027",
@@ -1903,6 +1920,23 @@
       "court_type": "MUNICIPAL COURT APPEAL",
       "case_type": "MC - DENIAL TO OPEN JUDGMENT",
       "attorneys": "",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "1901T0101",
+      "caption": "CITY OF PHILADELPHIA VS JONES ETAL",
+      "raw_date": "08-JAN-2027",
+      "iso_date": "2027-01-08",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "REAL ESTATE TAX LIEN PETITION",
+      "case_type": "REAL ESTATE TAX LIEN PETITION",
+      "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -3428,7 +3462,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "MOTION HEARING",
+      "event_type": "ORAL ARGUMENT",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
@@ -3965,6 +3999,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "260900723",
+      "caption": "BSD 1818 LLC VS DOE ETAL",
+      "raw_date": "20-JAN-2027",
+      "iso_date": "2027-01-20",
+      "time": "11:30 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "RENT, LEASE & EJECTMENT",
+      "case_type": "EJECTMENT",
+      "attorneys": "ROBERT S. TINTNER (Attorney For Defendant); EDWARD J. HAYES (Attorney For Defendant); CAROLINE M. HINNENKAMP (Attorney For Defendant); SEAN L. PHELAN (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "190606691",
       "caption": "REVERSE MORTGAGE SOLUTIONS INC VS TRAINA ETAL",
       "raw_date": "21-JAN-2027",
@@ -4249,23 +4300,6 @@
       "court_type": "PETITIONS",
       "case_type": "CONFIRM ARBITRATORS AWARD",
       "attorneys": "RICHARD W. KEIFER III (Attorney For Petitioner)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "2406T0190",
-      "caption": "CITY OF PHILADELPHIA VS HUANG",
-      "raw_date": "25-JAN-2027",
-      "iso_date": "2027-01-25",
-      "time": "01:30 PM",
-      "room": "Courtroom 475",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "DAMARIS GARCIA",
-      "court_type": "REAL ESTATE TAX LIEN PETITION",
-      "case_type": "REAL ESTATE TAX LIEN PETITION",
-      "attorneys": "JASON L. RABINOVICH (Attorney For Petitioner); GEORGE V. BAKER (Attorney For Plaintiff); MARK S. KARPO (Attorney For Respondent)",
       "trial_days": ""
     },
     {
@@ -5784,23 +5818,6 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
-      "case_id": "2406T0190",
-      "caption": "CITY OF PHILADELPHIA VS HUANG",
-      "raw_date": "28-JAN-2027",
-      "iso_date": "2027-01-28",
-      "time": "09:30 AM",
-      "room": "Courtroom 475",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "DAMARIS GARCIA",
-      "court_type": "REAL ESTATE TAX LIEN PETITION",
-      "case_type": "REAL ESTATE TAX LIEN PETITION",
-      "attorneys": "JASON L. RABINOVICH (Attorney For Petitioner); GEORGE V. BAKER (Attorney For Plaintiff); MARK S. KARPO (Attorney For Respondent)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
       "case_id": "2408T0042",
       "caption": "CITY OF PHILADELPHIA VS WILLIAMS ETAL",
       "raw_date": "28-JAN-2027",
@@ -6158,6 +6175,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "261001257",
+      "caption": "CURRAN VS MCFARLAND",
+      "raw_date": "03-FEB-2027",
+      "iso_date": "2027-02-03",
+      "time": "01:30 PM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MUNICIPAL COURT APPEAL",
+      "case_type": "MC - SUPPLEMENTAL ORDER",
+      "attorneys": "",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "261102689",
       "caption": "CARUSO VS COMMONWEALTH OF PENNSYLVANIA, DEPARTMENT",
       "raw_date": "03-FEB-2027",
@@ -6224,6 +6258,23 @@
       "trial_days": ""
     },
     {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261103003",
+      "caption": "TITLE ALLIANCE, LTD. VS RICE ETAL",
+      "raw_date": "04-FEB-2027",
+      "iso_date": "2027-02-04",
+      "time": "01:30 PM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "PETITIONS",
+      "case_type": "MISCELLANEOUS PETITION",
+      "attorneys": "PHILLIP D. BERGER (Attorney For Petitioner)",
+      "trial_days": ""
+    },
+    {
       "program": "MJ",
       "program_label": "Trial Dates Certain",
       "case_id": "251201816",
@@ -6239,6 +6290,57 @@
       "case_type": "QUIET TITLE",
       "attorneys": "JULIUS E. CRAWFORD (Attorney For Defendant)",
       "trial_days": "1"
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261003707",
+      "caption": "ALLEN VS HALL",
+      "raw_date": "04-FEB-2027",
+      "iso_date": "2027-02-04",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MAJOR NON JURY EXPEDITED",
+      "case_type": "EQUITY - NO REAL ESTATE (TRO)",
+      "attorneys": "",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261103301",
+      "caption": "MARK GREEN AUTO SALES & REPAIRS VS MUHAMMAD ETAL",
+      "raw_date": "04-FEB-2027",
+      "iso_date": "2027-02-04",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "PETITIONS",
+      "case_type": "MISCELLANEOUS PETITION",
+      "attorneys": "JONATHAN J. SOBEL (Attorney For Petitioner)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261103303",
+      "caption": "MARK GREEN AUTO SALES & REPAIRS VS BYRD",
+      "raw_date": "04-FEB-2027",
+      "iso_date": "2027-02-04",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "PETITIONS",
+      "case_type": "MISCELLANEOUS PETITION",
+      "attorneys": "JONATHAN J. SOBEL (Attorney For Petitioner)",
+      "trial_days": ""
     },
     {
       "program": "CM",
@@ -6289,6 +6391,23 @@
       "court_type": "PETITIONS",
       "case_type": "CONFIRM ARBITRATORS AWARD",
       "attorneys": "RICHARD W. KEIFER III (Attorney For Petitioner)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "2406T0190",
+      "caption": "CITY OF PHILADELPHIA VS HUANG",
+      "raw_date": "08-FEB-2027",
+      "iso_date": "2027-02-08",
+      "time": "09:30 AM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "REAL ESTATE TAX LIEN PETITION",
+      "case_type": "REAL ESTATE TAX LIEN PETITION",
+      "attorneys": "JASON L. RABINOVICH (Attorney For Petitioner); GEORGE V. BAKER (Attorney For Plaintiff); MARK S. KARPO (Attorney For Respondent)",
       "trial_days": ""
     },
     {
