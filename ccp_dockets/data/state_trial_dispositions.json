@@ -1536,7 +1536,7 @@
     "first_seen": "2026-08-06",
     "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250800514": {
@@ -3237,9 +3237,10 @@
     "trial_date": "2026-12-21",
     "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250202767": {
     "caption": "GEDEUS VS NGO",
@@ -3702,9 +3703,10 @@
     "trial_date": "2026-12-21",
     "case_type": "CREDIT CARD COLLECTION",
     "first_seen": "2026-11-07",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "PRAECIPE TO DISCONTINUE",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250203469": {
     "caption": "PARK PLAZA CONDOMINIUM ASSOCIATION VS KANE ETAL",
@@ -4389,18 +4391,20 @@
     "trial_date": "2026-12-21",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-12-03",
-    "last_status": "",
-    "reported": false,
-    "retired": false
+    "last_status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "reported": true,
+    "retired": true,
+    "_polled_before": true
   },
   "250502902": {
     "caption": "WALKER VS LUWAM ETAL",
     "trial_date": "2026-12-21",
     "case_type": "MOTOR VEHICLE ACCIDENT",
     "first_seen": "2026-12-03",
-    "last_status": "",
+    "last_status": "LISTED FOR TRIAL DATE CERTAIN",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250500393": {
     "caption": "DIALLO VS PARNELL ETAL",

@@ -320,6 +320,26 @@
     "logged_at": "2026-12-16"
   },
   {
+    "case_id": "240501169",
+    "caption": "ANDRICKSON VS DOE ETAL",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "trial_date": "2026-12-21",
+    "category": "Settlement",
+    "status": "SETTLED PRIOR TO ASSGN TRL JUD",
+    "known": true,
+    "disposition_date": "2026-12-15",
+    "award": null,
+    "plaintiffs": [
+      "ANDRICKSON, JOSE"
+    ],
+    "defendants": [
+      "DOE, JOHN",
+      "HERTZ CORPORATION",
+      "LEE, MICHAEL"
+    ],
+    "logged_at": "2026-12-21"
+  },
+  {
     "case_id": "260404217",
     "caption": "GERMAN VS CARTER ETAL",
     "case_type": "EJECTMENT",
@@ -450,6 +470,24 @@
     "plaintiffs": [],
     "defendants": [],
     "logged_at": "2026-12-12"
+  },
+  {
+    "case_id": "241101245",
+    "caption": "CAVALRY SPV I, LLC VS CURTIS",
+    "case_type": "CREDIT CARD COLLECTION",
+    "trial_date": "2026-12-21",
+    "category": "Discontinuance",
+    "status": "PRAECIPE TO DISCONTINUE",
+    "known": true,
+    "disposition_date": "2026-12-10",
+    "award": null,
+    "plaintiffs": [
+      "CAVALRY SPV I LLC"
+    ],
+    "defendants": [
+      "CURTIS, SHANON A"
+    ],
+    "logged_at": "2026-12-21"
   },
   {
     "case_id": "251101261",
