@@ -1,5 +1,23 @@
 [
   {
+    "case_id": "250901940",
+    "caption": "GERACHIS VS CREWS",
+    "case_type": "CONTRACTS (GOODS), ENFORCE",
+    "trial_date": "2026-12-16",
+    "category": "Damages assessed",
+    "status": "DAMAGES ASSESSED",
+    "known": true,
+    "disposition_date": "2026-12-21",
+    "award": "$17,384.78",
+    "plaintiffs": [
+      "GERACHIS, LANESE"
+    ],
+    "defendants": [
+      "CREWS, RASHEEN"
+    ],
+    "logged_at": "2026-12-22"
+  },
+  {
     "case_id": "260603221",
     "caption": "MARLIN VS HENRY",
     "case_type": "EJECTMENT",
@@ -201,6 +219,25 @@
     "plaintiffs": [],
     "defendants": [],
     "logged_at": "2026-12-19"
+  },
+  {
+    "case_id": "241101092",
+    "caption": "DISCOVER BANK VS WATKINS",
+    "case_type": "CREDIT CARD COLLECTION",
+    "trial_date": "2026-12-17",
+    "category": "Judgment",
+    "status": "JUDGMENT ENTERED BY AGREEMNT",
+    "known": false,
+    "disposition_date": "2026-12-18",
+    "award": null,
+    "plaintiffs": [
+      "DISCOVER BANK",
+      "CAPITAL ONE NA SUCCESSOR BY MERGER TO DISCOVER BANK"
+    ],
+    "defendants": [
+      "WATKINS, JASMINE"
+    ],
+    "logged_at": "2026-12-22"
   },
   {
     "case_id": "220300429",

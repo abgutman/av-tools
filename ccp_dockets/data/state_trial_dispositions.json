@@ -2991,9 +2991,9 @@
     "trial_date": "2026-12-17",
     "case_type": "CREDIT CARD COLLECTION",
     "first_seen": "2026-10-08",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "JUDGMENT ENTERED BY AGREEMNT",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "251001407": {
@@ -3141,9 +3141,10 @@
     "trial_date": "2026-12-22",
     "case_type": "REPLEVIN",
     "first_seen": "2026-10-08",
-    "last_status": "",
+    "last_status": "LISTED IN TRIAL READY POOL",
     "reported": false,
-    "retired": false
+    "retired": false,
+    "_polled_before": true
   },
   "250901043": {
     "caption": "MALBACIAS VS HUYNH",
@@ -3237,7 +3238,7 @@
     "trial_date": "2026-12-21",
     "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
     "first_seen": "2026-10-08",
-    "last_status": "LISTED FOR TRIAL",
+    "last_status": "WAITING TO LIST CONCILIATION",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -4151,9 +4152,9 @@
     "trial_date": "2026-12-16",
     "case_type": "CONTRACTS (GOODS), ENFORCE",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED/ASSESSMNT DAMAGES HRNG",
-    "reported": false,
-    "retired": false,
+    "last_status": "DAMAGES ASSESSED",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250102963": {
