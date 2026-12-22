@@ -1,81 +1,5 @@
 {
   "evaluated": {
-    "bucks:2026-08399": "2026-11-30T21:59:07.395080",
-    "bucks:2026-80134": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08397": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08398": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08396": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08395": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08394": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08393": "2026-11-30T21:59:07.395080",
-    "bucks:2026-30617": "2026-11-30T21:59:07.395080",
-    "bucks:2026-30616": "2026-11-30T21:59:07.395080",
-    "bucks:2026-30615": "2026-11-30T21:59:07.395080",
-    "bucks:2026-30614": "2026-11-30T21:59:07.395080",
-    "bucks:2026-30613": "2026-11-30T21:59:07.395080",
-    "bucks:2026-30612": "2026-11-30T21:59:07.395080",
-    "bucks:2026-30611": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08363": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08350": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08351": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08352": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08353": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08354": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08355": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08356": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08357": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08358": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08359": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08360": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08361": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08362": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08349": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08391": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08364": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08368": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08369": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08392": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08390": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08389": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08388": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08387": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08386": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08385": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08384": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08383": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08382": "2026-11-30T21:59:07.395080",
-    "bucks:2026-74595": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08381": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08380": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08379": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08378": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08377": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08376": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08375": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08374": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08373": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08372": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08371": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08348": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08370": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08367": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08366": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08365": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08345": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08343": "2026-11-30T21:59:07.395080",
-    "bucks:2026-08342": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010886": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010885": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010933": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010904": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010930": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010947": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010956": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010958": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010897": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010884": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010905": "2026-11-30T21:59:07.395080",
-    "delaware:CV-2026-010906": "2026-11-30T21:59:07.395080",
     "philadelphia:261200095": "2026-12-02T06:33:55.868493",
     "philadelphia:261200096": "2026-12-02T06:33:55.868493",
     "philadelphia:261200094": "2026-12-02T06:33:55.868493",
@@ -3896,153 +3820,136 @@
     "delaware:CV-2026-012050": "2026-12-21T18:38:44.019038",
     "delaware:CV-2026-012051": "2026-12-21T18:38:44.019038",
     "delaware:CV-2026-012052": "2026-12-21T18:38:44.019038",
-    "delaware:CV-2026-012053": "2026-12-21T18:38:44.019038"
+    "delaware:CV-2026-012053": "2026-12-21T18:38:44.019038",
+    "philadelphia:261202773": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202772": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202771": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202770": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202769": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202768": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202767": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202766": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202765": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202763": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202762": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202761": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202760": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202758": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202757": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202755": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202754": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202753": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202752": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202751": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202750": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202748": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202747": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202746": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202745": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202734": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202733": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202722": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202713": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202670": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202665": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202663": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202661": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202660": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202659": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202774": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202764": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202759": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202756": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202749": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202744": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202742": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202741": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202740": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202739": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202738": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202737": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202736": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202735": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202732": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202731": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202730": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202729": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202728": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202727": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202725": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202724": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202721": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202719": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202717": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202714": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202712": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202711": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202710": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202707": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202706": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202705": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202703": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202702": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202701": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202700": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202699": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202698": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202697": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202694": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202693": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202692": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202690": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202687": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202686": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202685": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202684": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202683": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202682": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202681": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202680": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202678": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202677": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202676": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202675": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202674": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202673": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202667": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202666": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202658": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202657": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202656": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202655": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202654": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202653": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202652": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202651": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202650": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202649": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202648": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202647": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202646": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202644": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202643": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202642": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202641": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202640": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202639": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202633": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202632": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202638": "2026-12-22T16:29:28.193982",
+    "philadelphia:261202637": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012069": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012077": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012061": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012086": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012089": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012039": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012041": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012049": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012056": "2026-12-22T16:29:28.193982",
+    "delaware:CV-2026-012066": "2026-12-22T16:29:28.193982"
   },
   "matches": {
-    "bucks:2026-08509": {
-      "court": "bucks",
-      "case_number": "2026-08509",
-      "caption": "WILMINGTON SAVINGS FUND SOCIETY FSB NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE OF CSMC 2019-SPL1 TRUST v. ENOGWE, FELIX ADMIN A/K/A",
-      "case_type": "COMPLAINT IN MORTGAGE FORECLOSURE",
-      "filing_date": "2026-12-04",
-      "status": "",
-      "url": "https://propublic.buckscountyonline.org/psi/v/detail/Case/6401911",
-      "parties": [
-        {
-          "name": "WILMINGTON SAVINGS FUND SOCIETY FSB NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS OWNER TRUSTEE OF CSMC 2019-SPL1 TRUST",
-          "role": "Plaintiff",
-          "city": "Coppell",
-          "zip": "75019"
-        },
-        {
-          "name": "ENOGWE, FELIX ADMIN A/K/A",
-          "role": "Defendant",
-          "city": "Elkins Park",
-          "zip": "19027"
-        }
-      ],
-      "first_seen": "2026-12-04T17:43:36.601051"
-    },
-    "philadelphia:261200944": {
-      "court": "philadelphia",
-      "case_number": "261200944",
-      "caption": "ROTZELL VS PENNINGTON ETAL",
-      "case_type": "MALPRACTICE - LEGAL",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "ROTZELL, LYNN",
-          "role": "PRO SE FILER",
-          "city": "",
-          "zip": "18080"
-        },
-        {
-          "name": "PENNINGTON, \tSTEPHEN S",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "CAP CLIENT ASSISTANCE PROGRAM",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "ROTZELL, LYNN",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "18017"
-        }
-      ],
-      "first_seen": "2026-12-05T17:45:31.887382"
-    },
-    "philadelphia:261200929": {
-      "court": "philadelphia",
-      "case_number": "261200929",
-      "caption": "KEY BANK NATIONAL ASSOCIATION VS USA PAVING LLC ET",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-12-04",
-      "status": "ARBITRATION HEARING SCHEDULED",
-      "url": "",
-      "parties": [
-        {
-          "name": "KEY BANK NATIONAL ASSOCIATION",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19115"
-        },
-        {
-          "name": "USA PAVING LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19073"
-        },
-        {
-          "name": "STEVENS, VINNIE M",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19320"
-        }
-      ],
-      "first_seen": "2026-12-05T17:45:31.887382"
-    },
-    "philadelphia:261200901": {
-      "court": "philadelphia",
-      "case_number": "261200901",
-      "caption": "STURZ ETAL VS FORD MOTOR COMPANY",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-12-04",
-      "status": "ARBITRATION HEARING SCHEDULED",
-      "url": "",
-      "parties": [
-        {
-          "name": "STURZ, JONATHAN",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19073"
-        },
-        {
-          "name": "STURZ, GRACE",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19073"
-        },
-        {
-          "name": "FORD MOTOR COMPANY",
-          "role": "DEFENDANT",
-          "city": "Suite 401 Harrisburg",
-          "zip": "17101"
-        }
-      ],
-      "first_seen": "2026-12-05T17:45:31.887382"
-    },
-    "philadelphia:261200900": {
-      "court": "philadelphia",
-      "case_number": "261200900",
-      "caption": "FRIDEY VS TOYOTA MOTOR SALES, U.S.A., INC.",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-12-04",
-      "status": "ARBITRATION HEARING SCHEDULED",
-      "url": "",
-      "parties": [
-        {
-          "name": "FRIDEY, JAMES",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19038"
-        },
-        {
-          "name": "TOYOTA MOTOR SALES, U.S.A., INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "75024"
-        }
-      ],
-      "first_seen": "2026-12-05T17:45:31.887382"
-    },
     "bucks:2026-08550": {
       "court": "bucks",
       "case_number": "2026-08550",
@@ -4138,474 +4045,6 @@
         }
       ],
       "first_seen": "2026-12-07T22:30:45.826036"
-    },
-    "delaware:CV-2026-011232": {
-      "court": "delaware",
-      "case_number": "CV-2026-011232",
-      "caption": "THE DONOHUE FUNERAL HOME, INC. /AKA v. Delaware County Board of Assessment Appeals et al",
-      "case_type": "Civil - Civil Appeal - Board of Assessment",
-      "filing_date": "2026-12-04",
-      "status": "",
-      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/8847e75f55abad4f8ec367ba3773f631c6b2fb16990e02101581c4c39b47b60c",
-      "parties": [
-        {
-          "name": "THE DONOHUE FUNERAL HOME, INC. /AKA",
-          "role": "Plaintiff",
-          "city": "UPPER DARBY",
-          "zip": "19082"
-        },
-        {
-          "name": "Delaware County Board of Assessment Appeals",
-          "role": "Defendant",
-          "city": "Media",
-          "zip": "19063"
-        },
-        {
-          "name": "The Upper Darby School District",
-          "role": "Defendant",
-          "city": "Upper Darby",
-          "zip": "19082"
-        },
-        {
-          "name": "County of Delaware County, Office of the Solicitor",
-          "role": "Defendant",
-          "city": "Media",
-          "zip": "19063"
-        }
-      ],
-      "first_seen": "2026-12-07T22:30:45.826036"
-    },
-    "delaware:CV-2026-011230": {
-      "court": "delaware",
-      "case_number": "CV-2026-011230",
-      "caption": "Adam v. Harrell",
-      "case_type": "Civil - Tort - Motor Vehicle",
-      "filing_date": "2026-12-04",
-      "status": "",
-      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/d51090fc72f9e1b3cd4489fff52863637568d7987d44815b0aca1864edf6950f",
-      "parties": [
-        {
-          "name": "Nadirah Harrell",
-          "role": "Defendant",
-          "city": "Folcroft",
-          "zip": "19032"
-        },
-        {
-          "name": "Brian Adam",
-          "role": "Plaintiff",
-          "city": "Broomall,",
-          "zip": "19008"
-        }
-      ],
-      "first_seen": "2026-12-07T22:30:45.826036"
-    },
-    "philadelphia:261201058": {
-      "court": "philadelphia",
-      "case_number": "261201058",
-      "caption": "POWELL VS REGENCY TOWERS APARTMENT ASSOCIATES ETAL",
-      "case_type": "PREMISES LIABILITY, SLIP/FALL",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "POWELL, YVONNE",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19090"
-        },
-        {
-          "name": "REGENCY TOWERS APARTMENT ASSOCIATES",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "REGENCY TOWERS APARTMENTS",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19090"
-        },
-        {
-          "name": "GALMAN GROUP MANAGEMENT PHILADLEPHIA, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "GALMAN GROUP, LTD.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19090"
-        },
-        {
-          "name": "GALMAN REGENCY, LP",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19090"
-        },
-        {
-          "name": "DOES I-III, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "DOES IV-VI, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19090"
-        },
-        {
-          "name": "DOES VII-IX, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19090"
-        }
-      ],
-      "first_seen": "2026-12-08T21:09:38.200175"
-    },
-    "philadelphia:261201055": {
-      "court": "philadelphia",
-      "case_number": "261201055",
-      "caption": "PATRICK VS BJ'S WHOLESALE CLUB, INC. ETAL",
-      "case_type": "PREMISES LIABILITY, SLIP/FALL",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "PATRICK, JOANNE",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19015"
-        },
-        {
-          "name": "STRINE, BLAKE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "STRINE, JR., WILLIAM",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "DOES I-III, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "DOES IV-VI, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "BJ'S WHOLESALE CLUB, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19064"
-        },
-        {
-          "name": "MEDIA REAL ESTATE, LP",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "MEDIA REAL ESTATE COMPANY, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "MEDIA REAL ESTATE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "COMMONWEALTH REAL ESTATE INVESTORS",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "ROCKWELL CENTER COMMONWEALTH REAL ESTATE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "STRINE, WILLIAM",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "STRINE, TODD",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "COMMONWEALTH REAL ESTATE INVESTORS",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "ROCKWELL CENTER COMMONWEALTH REAL ESTATE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        }
-      ],
-      "first_seen": "2026-12-08T21:09:38.200175"
-    },
-    "philadelphia:261201002": {
-      "court": "philadelphia",
-      "case_number": "261201002",
-      "caption": "GARY VS VERIZON VALUE, INC. ETAL",
-      "case_type": "PREMISES LIABILITY, SLIP/FALL",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "GARY, LISA",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19140"
-        },
-        {
-          "name": "VERIZON VALUE, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "33178"
-        },
-        {
-          "name": "VERIZON COMMUNICATIONS, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "10036"
-        },
-        {
-          "name": "CHOE, CHARLIE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "CHOE, SOOKIE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "SOUTHEASTERN PENNSYLVANIA TRANSPORTATION AUTHORITY",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19107"
-        },
-        {
-          "name": "CITY OF PHILADELPHIA",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19102"
-        },
-        {
-          "name": "DOE(S) 1-3, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19103"
-        }
-      ],
-      "first_seen": "2026-12-08T21:09:38.200175"
-    },
-    "philadelphia:261200993": {
-      "court": "philadelphia",
-      "case_number": "261200993",
-      "caption": "AIKEN ETAL VS DARDEN RESTAURANTS, INC. ETAL",
-      "case_type": "PERSONAL INJURY - OTHER",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "AIKEN, AMARI",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19132"
-        },
-        {
-          "name": "AIKEN, KAIA",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19096"
-        },
-        {
-          "name": "DARDEN RESTAURANTS, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19107"
-        },
-        {
-          "name": "BAHAMA BREEZE",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19406"
-        },
-        {
-          "name": "O'BRIEN, TIM",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19406"
-        },
-        {
-          "name": "GMRI, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "32837"
-        },
-        {
-          "name": "DDRTC OVERLOOK AT KING OF PRUSSIA LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "44122"
-        },
-        {
-          "name": "DOES (1-99), JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19000"
-        }
-      ],
-      "first_seen": "2026-12-08T21:09:38.200175"
-    },
-    "philadelphia:261200988": {
-      "court": "philadelphia",
-      "case_number": "261200988",
-      "caption": "ROBINSON VS RIDDLE MEMORIAL HOSPITAL ETAL",
-      "case_type": "MALPRACTICE - MEDICAL",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "ROBINSON, JOHN J.",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19023"
-        },
-        {
-          "name": "RIDDLE MEMORIAL HOSPITAL",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "MAIN LINE HOSPITALS, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "MAIN LINE HEALTH SYSTEM",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19087"
-        },
-        {
-          "name": "1412 LANSDOWNE OPERATING, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19023"
-        },
-        {
-          "name": "BAUER, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19446"
-        }
-      ],
-      "first_seen": "2026-12-08T21:09:38.200175"
-    },
-    "philadelphia:261200984": {
-      "court": "philadelphia",
-      "case_number": "261200984",
-      "caption": "426 RENOVATIONS LLC VS UNITED STATES LIABILITY INS",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "426 RENOVATIONS LLC",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19129"
-        },
-        {
-          "name": "UNITED STATES LIABILITY INSURANCE GROUP (USLI)",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19087"
-        }
-      ],
-      "first_seen": "2026-12-08T21:09:38.200175"
-    },
-    "philadelphia:261200975": {
-      "court": "philadelphia",
-      "case_number": "261200975",
-      "caption": "SANTORO ETAL VS RAFI MINI MARKET, LLC ETAL",
-      "case_type": "PREMISES LIABILITY, SLIP/FALL",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "SANTORO, KALI",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19145"
-        },
-        {
-          "name": "SANTORO, DOMINICK",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19145"
-        },
-        {
-          "name": "RAFI MINI MARKET, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19145"
-        },
-        {
-          "name": "BETSY RENTAL, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19006"
-        },
-        {
-          "name": "CITY OF PHILADELPHIA",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19102"
-        },
-        {
-          "name": "DOE(S) 1-3, JOHN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": ""
-        }
-      ],
-      "first_seen": "2026-12-08T21:09:38.200175"
     },
     "bucks:2026-52797": {
       "court": "bucks",
@@ -5323,114 +4762,6 @@
           "role": "DEFENDANT",
           "city": "",
           "zip": "19139"
-        }
-      ],
-      "first_seen": "2026-12-09T23:53:54.527905"
-    },
-    "philadelphia:261201154": {
-      "court": "philadelphia",
-      "case_number": "261201154",
-      "caption": "FINN ETAL VS WAWA, INC. ETAL",
-      "case_type": "MASS TORT - TOBACCO",
-      "filing_date": "2026-12-04",
-      "status": "WAITING FOR LISTING MASS TORT",
-      "url": "",
-      "parties": [
-        {
-          "name": "FINN, DIANE",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19111"
-        },
-        {
-          "name": "FINN, ANDREW",
-          "role": "PLAINTIFF",
-          "city": "Philadelphia",
-          "zip": "19111"
-        },
-        {
-          "name": "WAWA, INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19063"
-        },
-        {
-          "name": "R.J. REYNOLDS TOBACCO COMPANY",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27101"
-        },
-        {
-          "name": "PHILIP MORRIS USA INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "23230"
-        },
-        {
-          "name": "LIGGETT GROUP, LLC",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "27302"
-        }
-      ],
-      "first_seen": "2026-12-09T23:53:54.527905"
-    },
-    "philadelphia:261201124": {
-      "court": "philadelphia",
-      "case_number": "261201124",
-      "caption": "ANGRY APPLES MARKETING, LLC VS DATAVAULT AI INC.",
-      "case_type": "CONTRACTS OTHER",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "ANGRY APPLES MARKETING, LLC",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19046"
-        },
-        {
-          "name": "DATAVAULT AI INC.",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19103"
-        }
-      ],
-      "first_seen": "2026-12-09T23:53:54.527905"
-    },
-    "philadelphia:261201110": {
-      "court": "philadelphia",
-      "case_number": "261201110",
-      "caption": "BLACK ETAL VS OVODOVA ETAL",
-      "case_type": "MOTOR VEHICLE ACCIDENT",
-      "filing_date": "2026-12-04",
-      "status": "WAITING TO LIST CASE MGMT CONF",
-      "url": "",
-      "parties": [
-        {
-          "name": "BLACK, EBONY",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19120"
-        },
-        {
-          "name": "OVODOVA, ALEXANDRIA",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19087"
-        },
-        {
-          "name": "MOORE, TYIE",
-          "role": "PLAINTIFF",
-          "city": "",
-          "zip": "19120"
-        },
-        {
-          "name": "STANISLAV, ALEMASKIN",
-          "role": "DEFENDANT",
-          "city": "",
-          "zip": "19087"
         }
       ],
       "first_seen": "2026-12-09T23:53:54.527905"
@@ -10696,7 +10027,463 @@
         }
       ],
       "first_seen": "2026-12-21T18:38:44.019038"
+    },
+    "philadelphia:261202759": {
+      "court": "philadelphia",
+      "case_number": "261202759",
+      "caption": "STALLINGS, DECEASED ETAL VS PRIME HEALTHCARE SERVI",
+      "case_type": "MALPRACTICE - MEDICAL",
+      "filing_date": "2026-12-18",
+      "status": "WAITING TO LIST CASE MGMT CONF",
+      "url": "",
+      "parties": [
+        {
+          "name": "STALLINGS, MARK",
+          "role": "ADMINISTRATOR - PLAINTIFF",
+          "city": "",
+          "zip": "17602"
+        },
+        {
+          "name": "SEDLAK, PA-C, CHRISTEN",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19128"
+        },
+        {
+          "name": "DOES 1-5, JOHN/JANE",
+          "role": "DEFENDANT",
+          "city": "Unknown Unknown",
+          "zip": "00000"
+        },
+        {
+          "name": "STALLINGS, DECEASED, EST. OF CONNIE",
+          "role": "PLAINTIFF",
+          "city": "",
+          "zip": "17602"
+        },
+        {
+          "name": "PRIME HEALTHCARE SERVICES-ROXBOROUGH, LLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19128"
+        },
+        {
+          "name": "PRIME HEALTHCARE FOUNDATION, INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19128"
+        },
+        {
+          "name": "PRIME HEALTHCARE SERVICES-ROXBOROUGH PROVIDERS, LLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19128"
+        },
+        {
+          "name": "PRIME HEALTHCARE SERVICES, INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19128"
+        },
+        {
+          "name": "ROXBOROUGH MEMORIAL HOSPITAL",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19128"
+        },
+        {
+          "name": "OPOKU PLASTIC SURGERY, PLLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19004"
+        },
+        {
+          "name": "OPOKU-AGYEMAN DO, JUDE",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19004"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "philadelphia:261202730": {
+      "court": "philadelphia",
+      "case_number": "261202730",
+      "caption": "PA DEPT. OF L&I, BUREAU OF LABOR LAW COMPLIANCE OB",
+      "case_type": "EMPLOYMENT, WRONGFUL DISCHARGE",
+      "filing_date": "2026-12-18",
+      "status": "ARBITRATION HEARING SCHEDULED",
+      "url": "",
+      "parties": [
+        {
+          "name": "PA DEPT. OF L&I, BUREAU OF LABOR LAW COMPLIANCE OBO J.E.",
+          "role": "PLAINTIFF",
+          "city": "10Th Fl Harrisburg",
+          "zip": "17121"
+        },
+        {
+          "name": "XYZ CONSTRUCTION LLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19102"
+        },
+        {
+          "name": "LAKHAMNA, GAGANDEEP S",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19035"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "philadelphia:261202711": {
+      "court": "philadelphia",
+      "case_number": "261202711",
+      "caption": "WRIGHT VS BOGLE ETAL",
+      "case_type": "MOTOR VEHICLE ACCIDENT",
+      "filing_date": "2026-12-18",
+      "status": "WAITING TO LIST CASE MGMT CONF",
+      "url": "",
+      "parties": [
+        {
+          "name": "WRIGHT, RITA",
+          "role": "PLAINTIFF",
+          "city": "",
+          "zip": "19038"
+        },
+        {
+          "name": "BOGLE, KRISTEN",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19130"
+        },
+        {
+          "name": "WRIGHT, HAROLD",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19038"
+        },
+        {
+          "name": "DOE, JOHN",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": ""
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "philadelphia:261202707": {
+      "court": "philadelphia",
+      "case_number": "261202707",
+      "caption": "JASINSKI VS ERIE INSURANCE",
+      "case_type": "MOTOR VEHICLE ACCIDENT",
+      "filing_date": "2026-12-18",
+      "status": "WAITING TO LIST CASE MGMT CONF",
+      "url": "",
+      "parties": [
+        {
+          "name": "JASINSKI, LUKE",
+          "role": "PLAINTIFF",
+          "city": "",
+          "zip": "19012"
+        },
+        {
+          "name": "ERIE INSURANCE",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "16530"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "philadelphia:261202684": {
+      "court": "philadelphia",
+      "case_number": "261202684",
+      "caption": "TRADER VS WALMART SUPERCENTER ETAL",
+      "case_type": "PREMISES LIABILITY, SLIP/FALL",
+      "filing_date": "2026-12-18",
+      "status": "ARBITRATION HEARING SCHEDULED",
+      "url": "",
+      "parties": [
+        {
+          "name": "TRADER, SHAKEYA",
+          "role": "PLAINTIFF",
+          "city": "",
+          "zip": "19044"
+        },
+        {
+          "name": "DOE 1, JOHN",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "00000"
+        },
+        {
+          "name": "DOE 2, JOHN",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "00000"
+        },
+        {
+          "name": "DOE 3, JOHN",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "00000"
+        },
+        {
+          "name": "WALMART SUPERCENTER",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19090"
+        },
+        {
+          "name": "WALMART STORES EAST INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "17101"
+        },
+        {
+          "name": "WALMART STORES INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "17101"
+        },
+        {
+          "name": "WALMART INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "17101"
+        },
+        {
+          "name": "WALMART STORES EAST LP",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "17101"
+        },
+        {
+          "name": "BRUCE D. MICHAELS REALTY PARTNERS LP",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19046"
+        },
+        {
+          "name": "2101 BLAIR MILL ASSOCIATES LLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19046"
+        },
+        {
+          "name": "C&J OUTDOOR SERVICES LLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19030"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "philadelphia:261202682": {
+      "court": "philadelphia",
+      "case_number": "261202682",
+      "caption": "CARTER ETAL VS BOCCELLA",
+      "case_type": "MOTOR VEHICLE ACCIDENT",
+      "filing_date": "2026-12-18",
+      "status": "WAITING TO LIST CASE MGMT CONF",
+      "url": "",
+      "parties": [
+        {
+          "name": "CARTER, KENYA",
+          "role": "PLAINTIFF",
+          "city": "",
+          "zip": "19121"
+        },
+        {
+          "name": "JACKSON, KENYATTA",
+          "role": "PLAINTIFF",
+          "city": "",
+          "zip": "19144"
+        },
+        {
+          "name": "BOCCELLA, CHRISTOPHER",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19027"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "philadelphia:261202641": {
+      "court": "philadelphia",
+      "case_number": "261202641",
+      "caption": "BROWN VS ZETTLEMOYER ETAL",
+      "case_type": "MOTOR VEHICLE ACCIDENT",
+      "filing_date": "2026-12-18",
+      "status": "WAITING TO LIST CASE MGMT CONF",
+      "url": "",
+      "parties": [
+        {
+          "name": "BROWN, ASHLEY D",
+          "role": "ADMINISTRATRIX - PLAINTIFF",
+          "city": "",
+          "zip": "17824"
+        },
+        {
+          "name": "ZETTLEMOYER, DYLAN JOHN",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "17772"
+        },
+        {
+          "name": "AMAZON.COM SERVICES, LLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "98109"
+        },
+        {
+          "name": "AMAZON.COM, INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "98109"
+        },
+        {
+          "name": "AMAZON LOGISTICS, INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "98109"
+        },
+        {
+          "name": "DREAMSONWHEELZ LLC",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19006"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "philadelphia:261202633": {
+      "court": "philadelphia",
+      "case_number": "261202633",
+      "caption": "ESTATE OF MARY MANGOLD, DECEASED ETAL VS PRATSOS E",
+      "case_type": "MALPRACTICE - MEDICAL",
+      "filing_date": "2026-12-18",
+      "status": "WAITING TO LIST CASE MGMT CONF",
+      "url": "",
+      "parties": [
+        {
+          "name": "MANGOLD, WALTER",
+          "role": "EXECUTOR - PLAINTIFF",
+          "city": "",
+          "zip": "19073"
+        },
+        {
+          "name": "ESTATE OF MARY MANGOLD, DECEASED",
+          "role": "PLAINTIFF",
+          "city": "",
+          "zip": "19073"
+        },
+        {
+          "name": "PRATSOS MD, ANTONIS",
+          "role": "DEFENDANT",
+          "city": "Broomall",
+          "zip": "19008"
+        },
+        {
+          "name": "MAIN LINE HEALTHCARE",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19096"
+        },
+        {
+          "name": "BRYN MAWR HOSPITAL",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19010"
+        },
+        {
+          "name": "LANKENAU MEDICAL CENTER",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19096"
+        },
+        {
+          "name": "MAIN LINE HEALTH HOSPITALS, INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19096"
+        },
+        {
+          "name": "MAIN LINE HEALTH SYSTEM, INC.",
+          "role": "DEFENDANT",
+          "city": "",
+          "zip": "19010"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "delaware:CV-2026-012041": {
+      "court": "delaware",
+      "case_number": "CV-2026-012041",
+      "caption": "The Estate of Margaret DiNicola v. Wallingford Nursing and Rehabilitation  Center-Wallingford PA LLC d/b/a  Wallingford Nursing and Rehabilitation Center et al",
+      "case_type": "Civil - Professional Liability Action - Medical",
+      "filing_date": "2026-12-21",
+      "status": "",
+      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/a180dd4eca617dfb2be225171dea1b03e57492479ef4fd96450190aade25c8da",
+      "parties": [
+        {
+          "name": "The Estate of Margaret DiNicola",
+          "role": "Plaintiff",
+          "city": "Brookhaven",
+          "zip": "19015"
+        },
+        {
+          "name": "115 S Providence Road Operations LLC d/b/a Wallingford Nursing and Rehabilitation Center",
+          "role": "Defendant",
+          "city": "Wallingford",
+          "zip": "19086"
+        },
+        {
+          "name": "Carmella Cribb",
+          "role": "Administratrix",
+          "city": "Brookhaven",
+          "zip": "19015"
+        },
+        {
+          "name": "Wallingford Nursing and Rehabilitation  Center-Wallingford PA LLC d/b/a  Wallingford Nursing and Rehabilitation Center",
+          "role": "Defendant",
+          "city": "Wallingford",
+          "zip": "19086"
+        },
+        {
+          "name": "Genesis PM Pa Operations LLC",
+          "role": "Defendant",
+          "city": "Kennett Square",
+          "zip": "19348"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
+    },
+    "delaware:CV-2026-012056": {
+      "court": "delaware",
+      "case_number": "CV-2026-012056",
+      "caption": "Dartmouth Associats TDBA Darthmouth House v. Tootle",
+      "case_type": "Civil - Real Property - Landlord/Tenant Dispute",
+      "filing_date": "2026-12-21",
+      "status": "",
+      "url": "https://delcopublicaccess.co.delaware.pa.us/#/cases/bf8fefd8c96c973fde64f6f4de5f35ec4ad17f54c4dadaf94010e47aa2f7aaa0",
+      "parties": [
+        {
+          "name": "Emani Tootle",
+          "role": "Defendant",
+          "city": "Swarthmore",
+          "zip": "19081"
+        },
+        {
+          "name": "Dartmouth Associats TDBA Darthmouth House",
+          "role": "Plaintiff",
+          "city": "Southampton",
+          "zip": "18966"
+        }
+      ],
+      "first_seen": "2026-12-22T16:29:28.193982"
     }
   },
-  "last_run": "2026-12-21T18:38:47.590720"
+  "last_run": "2026-12-22T16:29:30.721793"
 }
