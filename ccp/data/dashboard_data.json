@@ -1,125 +1,23 @@
 {
   "meta": {
-    "scraped_at": "2026-12-22T10:50:09 EDT",
+    "scraped_at": "2026-12-23T10:41:24 EDT",
     "source_url": "https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_04.zp_legalhearlist_menu_idx",
     "programs": {
       "CM": "Civil Motions (motion hearings, all judges)",
       "MJ": "Trial Dates Certain"
     },
     "date_range": {
-      "start": "2026-12-22",
-      "end": "2027-04-21"
+      "start": "2026-12-23",
+      "end": "2027-04-22"
     },
     "counts": {
-      "CM": 336,
-      "MJ": 89,
-      "total": 425
+      "CM": 332,
+      "MJ": 88,
+      "total": 420
     },
     "note": "Calendar listing only. Verify every detail against the official FJD docket before publishing."
   },
   "hearings": [
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "261202735",
-      "caption": "HEYWARD VS PHILADELPHIA PARKING AUTHORITY ETAL",
-      "raw_date": "22-DEC-2026",
-      "iso_date": "2026-12-22",
-      "time": "01:30 PM",
-      "room": "Courtroom 633",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "MAJOR NON JURY",
-      "case_type": "EQUITY - NO REAL ESTATE (TRO)",
-      "attorneys": "",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "261200301",
-      "caption": "LUCAS VS STARLIGHT BUILDERS LLC ETAL",
-      "raw_date": "22-DEC-2026",
-      "iso_date": "2026-12-22",
-      "time": "10:00 AM",
-      "room": "Courtroom 633",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "MAJOR JURY-EXPEDITED",
-      "case_type": "CONTRACTS OTHER",
-      "attorneys": "MARK D. COPOULOS (Attorney For Defendant); DEVIN I. RACE (Attorney For Plaintiff)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "261201500",
-      "caption": "SMITH VS ODEN",
-      "raw_date": "22-DEC-2026",
-      "iso_date": "2026-12-22",
-      "time": "10:00 AM",
-      "room": "Courtroom 633",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "MAJOR NON JURY EXPEDITED",
-      "case_type": "CONTRACTS OTHER",
-      "attorneys": "",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "240102519",
-      "caption": "WELLS FARGO BANK, N.A. VS POLLIS ETAL",
-      "raw_date": "22-DEC-2026",
-      "iso_date": "2026-12-22",
-      "time": "11:00 AM",
-      "room": "Courtroom 633",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "MORTGAGE FORECLOSURE",
-      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
-      "attorneys": "KARINA VELTER (Attorney For Plaintiff); JOLANTA M. PEKALSKA (Attorney For Plaintiff); HARRY B. REESE (Attorney For Plaintiff); BRANDON D. PACK (Attorney For Plaintiff); NICOLE RIZZO (Attorney For Plaintiff); LEAH D. ZAWASKY (Attorney For Plaintiff); CIERRA-ZADIYAH MENDEZ (Attorney For Plaintiff); DANIELLE DREIER (Attorney For Plaintiff)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "260903698",
-      "caption": "PEARSON VS FLOWERS",
-      "raw_date": "22-DEC-2026",
-      "iso_date": "2026-12-22",
-      "time": "11:00 AM",
-      "room": "Courtroom 633",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "RENT, LEASE & EJECTMENT",
-      "case_type": "EJECTMENT",
-      "attorneys": "",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "261003089",
-      "caption": "VIP TOWING VS MONTANEZ ETAL",
-      "raw_date": "22-DEC-2026",
-      "iso_date": "2026-12-22",
-      "time": "11:30 AM",
-      "room": "Courtroom 633",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "PETITIONS",
-      "case_type": "MISCELLANEOUS PETITION",
-      "attorneys": "MICHAEL M. GESSNER (Attorney For Petitioner)",
-      "trial_days": ""
-    },
     {
       "program": "CM",
       "program_label": "Civil Motions",
@@ -164,7 +62,7 @@
       "time": "01:30 PM",
       "room": "Courtroom 633",
       "location": "City Hall",
-      "event_type": "EMERGENCY MOTION HEARING",
+      "event_type": "MOTION HEARING",
       "judge": "BRIAN KISIELEWSKI",
       "court_type": "MUNICIPAL COURT APPEAL",
       "case_type": "MC - LANDLORD/TENANT",
@@ -464,7 +362,7 @@
       "program": "CM",
       "program_label": "Civil Motions",
       "case_id": "260702464",
-      "caption": "U.S. BANK TRUST COMPANY NATIONAL ASSOCIATION VS RI",
+      "caption": "US BANK N.A. VS RICKETTS ET AL",
       "raw_date": "28-DEC-2026",
       "iso_date": "2026-12-28",
       "time": "01:30 PM",
@@ -481,7 +379,7 @@
       "program": "CM",
       "program_label": "Civil Motions",
       "case_id": "260702680",
-      "caption": "U.S. BANK NATIONAL ASSOCIATION NOT IN ITS INDIVIDU",
+      "caption": "US BANK N.A. VS 2515 NORTH HOLLYWOOD LLC ET AL",
       "raw_date": "28-DEC-2026",
       "iso_date": "2026-12-28",
       "time": "01:30 PM",
@@ -678,7 +576,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
-      "attorneys": "HARRY J. GIACOMETTI (Attorney For Plaintiff)",
+      "attorneys": "ALEX D. COREY (Attorney For Defendant); HARRY J. GIACOMETTI (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -939,6 +837,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "241000957",
+      "caption": "PENNYMAC LOAN SERVICES, LLC VS HUGHES",
+      "raw_date": "30-DEC-2026",
+      "iso_date": "2026-12-30",
+      "time": "12:00 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "GERALDINE M. LINN (Attorney For Plaintiff); DANIELLE M. DILEVA (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "241003766",
       "caption": "U.S. BANK NATIONAL ASSOCIATION VS DESIR",
       "raw_date": "30-DEC-2026",
@@ -951,6 +866,23 @@
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
       "attorneys": "RACHEL LABUSH (Attorney For Defendant); GERALDINE M. LINN (Attorney For Plaintiff); SEAN M. DUFFY (Attorney For Plaintiff); DANIELLE M. DILEVA (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "241202598",
+      "caption": "PENNSYLVANIA HOUSING FINANCE AGENCY VS WILLIAMS",
+      "raw_date": "30-DEC-2026",
+      "iso_date": "2026-12-30",
+      "time": "12:00 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "GERALDINE M. LINN (Attorney For Plaintiff); DANIELLE M. DILEVA (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -1001,7 +933,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
-      "attorneys": "CAROLYN TREGLIA (Attorney For Plaintiff); KARIN SCHWEIGER (Attorney For Plaintiff)",
+      "attorneys": "ROSEMARIE DIAMOND (Attorney For Plaintiff); CAROLYN TREGLIA (Attorney For Plaintiff); KARIN SCHWEIGER (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -1070,6 +1002,23 @@
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
       "attorneys": "M TROY. FREEDMAN (Attorney For Plaintiff); DANIELLE A. COLEMAN (Attorney For Plaintiff); ADRIENNA HUNSBERGER (Attorney For Plaintiff); LAVANDA KIARA. HARRIS (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260202021",
+      "caption": "FEDERAL HOME LOAN MORTGAGE CORP VS LEVY ETAL",
+      "raw_date": "30-DEC-2026",
+      "iso_date": "2026-12-30",
+      "time": "12:00 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "GERALDINE M. LINN (Attorney For Plaintiff); JILL P. JENKINS (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -1360,23 +1309,6 @@
       "case_type": "BOARD OF REVISION OF TAXES-NPT",
       "attorneys": "AMANDA J. DOUGHERTY (Attorney For Appellant); FRANCESCO J. GRIECO (Attorney For Appellant)",
       "trial_days": ""
-    },
-    {
-      "program": "MJ",
-      "program_label": "Trial Dates Certain",
-      "case_id": "250300216",
-      "caption": "PARK PLAZA CONDOMINIUM ASSOCIATION VS KANE",
-      "raw_date": "05-JAN-2027",
-      "iso_date": "2027-01-05",
-      "time": "09:30 AM",
-      "room": "Complex Litigation Ctr Rm 622",
-      "location": "City Hall",
-      "event_type": "",
-      "judge": "",
-      "court_type": "Arbitration Appeals",
-      "case_type": "CONTRACTS OTHER",
-      "attorneys": "LAUREN H. KANE (Attorney For Defendant); JOSEPH CARR (Attorney For Defendant); MATTHEW C. COLLINS (Attorney For Plaintiff); RACHEL LYNN GAWRONSKI (Attorney For Plaintiff); VIRGINIA M. SWIATEK (Attorney For Plaintiff)",
-      "trial_days": "1"
     },
     {
       "program": "MJ",
@@ -1733,23 +1665,6 @@
       "court_type": "AGENCY APPEAL",
       "case_type": "MISC ADMINISTRATIVE AGENCY",
       "attorneys": "DENNIS G. WELDON JR (Attorney For Appellee); STEVEN C. BOC (Attorney For Appellee)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "260600489",
-      "caption": "IN RE: APPEAL OF V&V HOLDINGS, LLC",
-      "raw_date": "07-JAN-2027",
-      "iso_date": "2027-01-07",
-      "time": "09:30 AM",
-      "room": "Courtroom 643",
-      "location": "City Hall",
-      "event_type": "ORAL ARGUMENT",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "AGENCY APPEAL",
-      "case_type": "FAIR HOUSING COMMISSION",
-      "attorneys": "DIMITRI SMIRNOV (Attorney For Appellant); DAVID H. DENENBERG (Attorney For Petitioner)",
       "trial_days": ""
     },
     {
@@ -3428,7 +3343,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "MOTION HEARING",
+      "event_type": "ORAL ARGUMENT",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
@@ -3723,6 +3638,23 @@
       "case_type": "EQUITY - NO REAL ESTATE",
       "attorneys": "ELI GABAY (Attorney For Defendant); LIONEL ARTOM-GINZBURG (Attorney For Defendant); SAVERIO P. MIRARCHI (Attorney For Plaintiff); SHAWN M. BACHMAN (Attorney For Plaintiff); MARK I. BERNSTEIN (Discovery Hearing Officer)",
       "trial_days": "30"
+    },
+    {
+      "program": "MJ",
+      "program_label": "Trial Dates Certain",
+      "case_id": "250403071",
+      "caption": "GESNA VS FRANCK",
+      "raw_date": "19-JAN-2027",
+      "iso_date": "2027-01-19",
+      "time": "09:30 AM",
+      "room": "Complex Litigation Ctr Rm 622",
+      "location": "City Hall",
+      "event_type": "",
+      "judge": "",
+      "court_type": "Major Non-Jury",
+      "case_type": "CONSTRUCTION CONTRACT",
+      "attorneys": "ALEXANDER PALMER (Attorney For Defendant); CHARLES K. SUNWABE JR (Attorney For Plaintiff)",
+      "trial_days": "1"
     },
     {
       "program": "MJ",
@@ -4454,23 +4386,6 @@
       "case_type": "CONTRACTS OTHER",
       "attorneys": "",
       "trial_days": ""
-    },
-    {
-      "program": "MJ",
-      "program_label": "Trial Dates Certain",
-      "case_id": "250101345",
-      "caption": "BLACKWOOD VS JOHNSON ETAL",
-      "raw_date": "25-JAN-2027",
-      "iso_date": "2027-01-25",
-      "time": "09:00 AM",
-      "room": "Courtroom Unassigned",
-      "location": "City Hall",
-      "event_type": "",
-      "judge": "",
-      "court_type": "Arbitration Appeals",
-      "case_type": "MOTOR VEHICLE ACCIDENT",
-      "attorneys": "JENNIFER ROSE. OPRYSKO (Attorney For Defendant); JARED S. ZAFRAN (Attorney For Plaintiff); RANDY M. KENNY (Attorney For Plaintiff); JEFFREY S. SHORR (Judge Pro Tempore)",
-      "trial_days": "3"
     },
     {
       "program": "MJ",
