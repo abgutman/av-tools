@@ -1,5 +1,38 @@
 [
   {
+    "case_id": "250401393",
+    "caption": "IN RE: APPEAL OF PMC 33 N 22ND STREET ASSOCIATES L",
+    "case_type": "BOARD OF REVISION OF TAXES-MVA",
+    "trial_date": "2026-12-15",
+    "category": "Settlement",
+    "status": "STIPULATION - FINAL DISPO",
+    "known": true,
+    "disposition_date": "2026-12-22",
+    "award": null,
+    "plaintiffs": [],
+    "defendants": [],
+    "logged_at": "2026-12-23"
+  },
+  {
+    "case_id": "240900536",
+    "caption": "DISCOVER BANK VS WILSON",
+    "case_type": "CREDIT CARD COLLECTION",
+    "trial_date": "2026-12-17",
+    "category": "Settlement",
+    "status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "known": true,
+    "disposition_date": "2026-12-22",
+    "award": null,
+    "plaintiffs": [
+      "DISCOVER BANK",
+      "CAPITAL ONE NA SUCCESSOR BY MERGER TO DISCOVER BANK"
+    ],
+    "defendants": [
+      "WILSON, DANIELLE V"
+    ],
+    "logged_at": "2026-12-23"
+  },
+  {
     "case_id": "250901940",
     "caption": "GERACHIS VS CREWS",
     "case_type": "CONTRACTS (GOODS), ENFORCE",

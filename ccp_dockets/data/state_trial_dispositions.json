@@ -2981,9 +2981,9 @@
     "trial_date": "2026-12-17",
     "case_type": "CREDIT CARD COLLECTION",
     "first_seen": "2026-10-08",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "SETTLED AFTER ASSGN TRIAL JUDG",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "241101092": {
@@ -3796,9 +3796,9 @@
     "trial_date": "2026-12-15",
     "case_type": "BOARD OF REVISION OF TAXES-MVA",
     "first_seen": "2026-11-07",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "STIPULATION - FINAL DISPO",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "251101261": {
@@ -4162,7 +4162,7 @@
     "trial_date": "2026-12-16",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-11-25",
-    "last_status": "LISTED/ASSESSMNT DAMAGES HRNG",
+    "last_status": "DAMAGES ASSESSED - FINAL DISPO",
     "reported": false,
     "retired": false,
     "_polled_before": true
