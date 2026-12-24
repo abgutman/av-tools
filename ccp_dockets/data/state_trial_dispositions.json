@@ -2451,7 +2451,7 @@
     "trial_date": "2026-11-30",
     "case_type": "QUIET TITLE",
     "first_seen": "2026-09-15",
-    "last_status": "LISTED IN TRIAL READY POOL",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -2461,7 +2461,7 @@
     "trial_date": "2026-11-19",
     "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
     "first_seen": "2026-09-15",
-    "last_status": "LISTED IN TRIAL READY POOL",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -3101,7 +3101,7 @@
     "trial_date": "2026-12-08",
     "case_type": "EJECTMENT",
     "first_seen": "2026-10-08",
-    "last_status": "LISTED IN TRIAL READY POOL",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -3178,7 +3178,7 @@
     "trial_date": "2026-11-19",
     "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
     "first_seen": "2026-10-08",
-    "last_status": "LISTED IN TRIAL READY POOL",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -3694,7 +3694,7 @@
     "trial_date": "2026-12-08",
     "case_type": "CONTRACTS (GOODS), ENFORCE",
     "first_seen": "2026-11-07",
-    "last_status": "LISTED IN TRIAL READY POOL",
+    "last_status": "LISTED FOR TRIAL",
     "reported": false,
     "retired": false,
     "_polled_before": true
@@ -4736,6 +4736,375 @@
     "trial_date": "2027-04-13",
     "case_type": "LANDLORD/TENANT - COMPLAINT",
     "first_seen": "2026-12-14",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250701131": {
+    "caption": "AMERICAN HOME CONCEPTS INC VS ST. JULIEN ETAL",
+    "trial_date": "2027-01-04",
+    "case_type": "CONTRACTS OTHER",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250100709": {
+    "caption": "SIMMONS VS RAWLS",
+    "trial_date": "2027-01-11",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "250202807": {
+    "caption": "FRIPPS VS TEMPLE UNIVERSITY HEALTH SYSTEM, INC. ET",
+    "trial_date": "2027-01-27",
+    "case_type": "PREMISES LIABILITY, SLIP/FALL",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260103602": {
+    "caption": "IN RE: APPEAL OF INGRAM, MICHAEL",
+    "trial_date": "2027-01-06",
+    "case_type": "BOARD OF REVISION OF TAXES-MVA",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260200663": {
+    "caption": "IN RE: APPEAL OF DAS, RAHUL",
+    "trial_date": "2027-01-11",
+    "case_type": "BOARD OF REVISION OF TAXES-MVA",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251203508": {
+    "caption": "IN RE: APPEAL OF WILLIAMS, AMIRRA",
+    "trial_date": "2027-01-12",
+    "case_type": "BOARD OF REVISION OF TAXES-MVA",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260202815": {
+    "caption": "IN RE: APPEAL OF TANG, XIAODAN",
+    "trial_date": "2027-01-26",
+    "case_type": "BOARD OF REVISION OF TAXES-MVA",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251202279": {
+    "caption": "CRUZ VS ROSERO",
+    "trial_date": "2027-01-05",
+    "case_type": "QUIET TITLE",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "221001550": {
+    "caption": "HOLMES ETAL VS LY ETAL",
+    "trial_date": "2027-01-06",
+    "case_type": "QUIET TITLE",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260700367": {
+    "caption": "PARKER VS TRANSDEV NORTH AMERICA, INC. ETAL",
+    "trial_date": "2027-01-13",
+    "case_type": "MOTOR VEHICLE ACCIDENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260900560": {
+    "caption": "NEVODOMSKY ETAL VS HAMMEL ETAL",
+    "trial_date": "2027-01-13",
+    "case_type": "FRAUD",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "240800824": {
+    "caption": "GELT PROPERTIES, LLC VS DUNNA",
+    "trial_date": "2027-01-13",
+    "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "220202394": {
+    "caption": "LY VS MCCREY-HOLMES ETAL",
+    "trial_date": "2027-01-06",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260502561": {
+    "caption": "PK INVESTMENT GROUP LLC VS DIABATE",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260504016": {
+    "caption": "PHILA HOMEOWNERSHIP PROJECT GP VS OCCUPANTS",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260600196": {
+    "caption": "RAHMAN VS BOUKRID",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260600776": {
+    "caption": "CASCADE MORTGAGE FUNDING MORTGAGE TRUST HB7 VS DOE",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260601588": {
+    "caption": "NATIONSTAR MORTGAGE LLC VS HARRISON ETAL",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260602394": {
+    "caption": "US BANK TRUST N.A. VS SHARAF ET AL",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260602732": {
+    "caption": "SIMPSON ETAL VS STIFF ETAL",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260700617": {
+    "caption": "LUCKEY VS CLEMENTS ETAL",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260700902": {
+    "caption": "WELLS FARGO BANK VS AMERO ETAL",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260701167": {
+    "caption": "BOYD VS BOYD",
+    "trial_date": "2027-01-13",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260701495": {
+    "caption": "FED NATIONAL MORTGAGE ASSOC VS JAMES ET AL",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260701570": {
+    "caption": "TAPIA VS DECERIO ETAL",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260701828": {
+    "caption": "SANTIAGO VS TREVOR ETAL",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260701917": {
+    "caption": "STRAMPELLO, ESQUIRE VS JONES ETAL",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260702147": {
+    "caption": "HILL VS HILL",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260702535": {
+    "caption": "ERIC & DANIELLE TRADING PLACES LLC VS DOE ETAL",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260703508": {
+    "caption": "MOJARAD VS HATCHETT",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260703752": {
+    "caption": "ISLAM VS SHERROD",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260703824": {
+    "caption": "LEMAY VS LEMAY ET AL",
+    "trial_date": "2027-01-20",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "251101382": {
+    "caption": "BRUCE ETAL VS DREW",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260101253": {
+    "caption": "JORDAN SR VS BEDFORD JORDAN & ALL UNKNOWN OCCUPANT",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260302685": {
+    "caption": "DIAZ VS RODRIGUEZ",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260303074": {
+    "caption": "ONUOHA VS ALL UNKNOWN OCCUPANTS",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260602763": {
+    "caption": "CRUZ VS RICHARDSON ETAL",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260603647": {
+    "caption": "NATIONSTAR MORTGAGE LLC VS ALI ETAL",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260603749": {
+    "caption": "PENDLETON VS OCCUPANTS",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260603802": {
+    "caption": "SANTANDER BANK, N.A. VS OCCUPANTS",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
+    "last_status": "",
+    "reported": false,
+    "retired": false
+  },
+  "260700450": {
+    "caption": "BROWN VS BROWN ETAL",
+    "trial_date": "2027-01-27",
+    "case_type": "EJECTMENT",
+    "first_seen": "2026-12-24",
     "last_status": "",
     "reported": false,
     "retired": false

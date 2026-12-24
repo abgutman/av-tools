@@ -466,8 +466,8 @@
     }
   },
   "260800873": {
-    "sig": "65|15-DEC-2026|MOTION ASSIGNMENT UPDATED",
-    "entry_count": 65,
+    "sig": "68|23-DEC-2026|MOTION HEARING SCHEDULED",
+    "entry_count": 68,
     "note": "SAVE OUR NEIGHBORHOOD FOR TOMORROW, INC. v. BAR X et al. \u2014 real property dispute; City of Philadelphia among defendants (filed 2026-08-06)",
     "docket": {
       "case_id": "260800873",
@@ -582,6 +582,13 @@
         }
       ],
       "events": [
+        {
+          "event": "MOTION HEARING",
+          "datetime": "08-JAN-2027 01:30 PM",
+          "room": "CITY HALL",
+          "location": "COURTROOM 643",
+          "judge": "KISIELEWSKI, BRIAN"
+        },
         {
           "event": "PROJECTED SETTLEMENT CONF DATE",
           "datetime": "06-DEC-2027 09:00 AM",
@@ -994,15 +1001,33 @@
           "time": "02:36 PM",
           "type": "MOTION ASSIGNMENT UPDATED",
           "party": ""
+        },
+        {
+          "date": "23-DEC-2026",
+          "time": "09:39 AM",
+          "type": "RULE ISSUED",
+          "party": "KISIELEWSKI, BRIAN"
+        },
+        {
+          "date": "23-DEC-2026",
+          "time": "09:39 AM",
+          "type": "NOTICE GIVEN UNDER RULE 236",
+          "party": ""
+        },
+        {
+          "date": "23-DEC-2026",
+          "time": "09:48 AM",
+          "type": "MOTION HEARING SCHEDULED",
+          "party": ""
         }
       ],
       "last_entry": {
-        "date": "15-DEC-2026",
-        "time": "02:36 PM",
-        "type": "MOTION ASSIGNMENT UPDATED",
+        "date": "23-DEC-2026",
+        "time": "09:48 AM",
+        "type": "MOTION HEARING SCHEDULED",
         "party": ""
       },
-      "entry_count": 65
+      "entry_count": 68
     }
   }
 }
