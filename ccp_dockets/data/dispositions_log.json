@@ -1,5 +1,29 @@
 [
   {
+    "case_id": "240902805",
+    "caption": "EDWARDS ETAL VS MAYFAIR IMPORTS AUTO SALES, INC. E",
+    "case_type": "FRAUD",
+    "trial_date": "2026-12-15",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-24",
+    "award": "$32,449.50",
+    "plaintiffs": [
+      "EDWARDS, DESTINY K",
+      "EDWARDS, GEORGE E"
+    ],
+    "defendants": [
+      "MAYFAIR IMPORTS AUTO SALES INC",
+      "EXETER FINANCE LLC",
+      "NASHER, MOHAMMED",
+      "LOPEZ, DANNY",
+      "PHILLY CAR KINGS INC",
+      "MAYFAIR AUTO SALES"
+    ],
+    "logged_at": "2026-12-25"
+  },
+  {
     "case_id": "250401393",
     "caption": "IN RE: APPEAL OF PMC 33 N 22ND STREET ASSOCIATES L",
     "case_type": "BOARD OF REVISION OF TAXES-MVA",

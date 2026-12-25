@@ -3121,9 +3121,9 @@
     "trial_date": "2026-12-15",
     "case_type": "FRAUD",
     "first_seen": "2026-10-08",
-    "last_status": "LISTED FOR TRIAL",
-    "reported": false,
-    "retired": false,
+    "last_status": "FINDING FOR PLAINTIFF",
+    "reported": true,
+    "retired": true,
     "_polled_before": true
   },
   "250402377": {
