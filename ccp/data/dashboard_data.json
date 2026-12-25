@@ -1,19 +1,19 @@
 {
   "meta": {
-    "scraped_at": "2026-12-24T10:41:28 EDT",
+    "scraped_at": "2026-12-25T10:34:09 EDT",
     "source_url": "https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_04.zp_legalhearlist_menu_idx",
     "programs": {
       "CM": "Civil Motions (motion hearings, all judges)",
       "MJ": "Trial Dates Certain"
     },
     "date_range": {
-      "start": "2026-12-24",
-      "end": "2027-04-23"
+      "start": "2026-12-25",
+      "end": "2027-04-24"
     },
     "counts": {
-      "CM": 350,
-      "MJ": 136,
-      "total": 486
+      "CM": 356,
+      "MJ": 135,
+      "total": 491
     },
     "note": "Calendar listing only. Verify every detail against the official FJD docket before publishing."
   },
@@ -304,7 +304,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
-      "attorneys": "ALEX D. COREY (Attorney For Defendant); HARRY J. GIACOMETTI (Attorney For Plaintiff)",
+      "attorneys": "MARK S. HALTZMAN (Attorney For Defendant); ALEX D. COREY (Attorney For Defendant); HARRY J. GIACOMETTI (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -599,6 +599,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "250201379",
+      "caption": "SANTANDER BANK, N.A. VS BURROWS",
+      "raw_date": "30-DEC-2026",
+      "iso_date": "2026-12-30",
+      "time": "12:00 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "ROSEMARIE DIAMOND (Attorney For Plaintiff); CAROLYN TREGLIA (Attorney For Plaintiff); KARIN SCHWEIGER (Attorney For Plaintiff); PAIGE ZIRRITH (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "250401714",
       "caption": "COMMUNITY LOAN SERVICING LLC VS CISSE ETAL",
       "raw_date": "30-DEC-2026",
@@ -713,6 +730,23 @@
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
       "attorneys": "M TROY. FREEDMAN (Attorney For Plaintiff); DANIELLE A. COLEMAN (Attorney For Plaintiff); ADRIENNA HUNSBERGER (Attorney For Plaintiff); LAVANDA KIARA. HARRIS (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260200004",
+      "caption": "U.S. BANK TRUST COMPANY, NATIONAL ASSOCIATION, NOT",
+      "raw_date": "30-DEC-2026",
+      "iso_date": "2026-12-30",
+      "time": "12:00 PM",
+      "room": "Courtroom 475",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "DAMARIS GARCIA",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "DEAN F. OWENS (Attorney For Defendant); ANDREW T. KRAVITZ (Attorney For Plaintiff); ROBERT F. FLACCO (Attorney For Plaintiff); NICOLE M. FRANCESE (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -1239,7 +1273,7 @@
       "judge": "BRIAN KISIELEWSKI",
       "court_type": "MAJOR NON JURY EXPEDITED",
       "case_type": "EQUITY - REAL ESTATE (TRO)",
-      "attorneys": "AMY A. SKILES (Attorney For Defendant); KATHRYN PIETRAGALLO (Attorney For Defendant); TODD L. BARITZ (Attorney For Plaintiff); JOHN R. BEHRMANN (Attorney For Plaintiff)",
+      "attorneys": "AMY A. SKILES (Attorney For Defendant); JOHN O. WIECZOREK (Attorney For Defendant); KATHRYN PIETRAGALLO (Attorney For Defendant); TODD L. BARITZ (Attorney For Plaintiff); JOHN R. BEHRMANN (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -1376,23 +1410,6 @@
       "court_type": "REAL ESTATE TAX LIEN PETITION",
       "case_type": "REAL ESTATE TAX LIEN PETITION",
       "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff)",
-      "trial_days": ""
-    },
-    {
-      "program": "CM",
-      "program_label": "Civil Motions",
-      "case_id": "080402977",
-      "caption": "LVNV FUNDING LLC VS NGUYEN",
-      "raw_date": "07-JAN-2027",
-      "iso_date": "2027-01-07",
-      "time": "01:30 PM",
-      "room": "Courtroom 643",
-      "location": "City Hall",
-      "event_type": "MOTION HEARING",
-      "judge": "BRIAN KISIELEWSKI",
-      "court_type": "ARBITRATION",
-      "case_type": "CONTRACTS (GOODS), ENFORCE",
-      "attorneys": "PREDRAG FILIPOVIC (Attorney For Defendant); SARAH HILLMAN (Attorney For Garnishee); FRANCIS X. GRIMES (Attorney For Plaintiff); MICHAEL RATCHFORD (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -3700,7 +3717,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "ORAL ARGUMENT",
+      "event_type": "MOTION HEARING",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
@@ -3717,7 +3734,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "ORAL ARGUMENT",
+      "event_type": "MOTION HEARING",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
@@ -4492,6 +4509,40 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "260402343",
+      "caption": "CSMC 2021-NQM8 TRUST VS VICE VENTURES LLC ETAL",
+      "raw_date": "20-JAN-2027",
+      "iso_date": "2027-01-20",
+      "time": "10:30 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+      "attorneys": "VICTORIA E. RUBY (Attorney For Defendant); WILLIAM E. MILLER (Attorney For Plaintiff); HEATHER S. RILOFF (Attorney For Plaintiff); BRIAN GELBERT (Attorney For Plaintiff); JOSEPH LOCASTRO (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261102199",
+      "caption": "ARAUJO VS ALMONTE-TEJADA",
+      "raw_date": "20-JAN-2027",
+      "iso_date": "2027-01-20",
+      "time": "10:30 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "RENT, LEASE & EJECTMENT",
+      "case_type": "EJECTMENT",
+      "attorneys": "",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "261003273",
       "caption": "CAR PILOTS AUTOMOTIVE SOLUTION VS YENDO INC ETAL",
       "raw_date": "20-JAN-2027",
@@ -4554,7 +4605,7 @@
       "judge": "BRIAN KISIELEWSKI",
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
-      "attorneys": "BRANDON D. PACK (Attorney For Plaintiff); ADRIENNA HUNSBERGER (Attorney For Plaintiff); DANIELLE DREIER (Attorney For Plaintiff)",
+      "attorneys": "ANGELINA C. WILLIAMS (Attorney For Plaintiff); BRANDON D. PACK (Attorney For Plaintiff); ADRIENNA HUNSBERGER (Attorney For Plaintiff); DANIELLE DREIER (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -4810,6 +4861,23 @@
       "court_type": "PETITIONS",
       "case_type": "CONFIRM ARBITRATORS AWARD",
       "attorneys": "RICHARD W. KEIFER III (Attorney For Petitioner)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "261202573",
+      "caption": "ALLEGHENY APTS LLC V WASHINGTON",
+      "raw_date": "22-JAN-2027",
+      "iso_date": "2027-01-22",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MUNICIPAL COURT APPEAL",
+      "case_type": "MC - SUPPLEMENTAL ORDER",
+      "attorneys": "",
       "trial_days": ""
     },
     {
@@ -6311,23 +6379,6 @@
     {
       "program": "MJ",
       "program_label": "Trial Dates Certain",
-      "case_id": "251101382",
-      "caption": "BRUCE ETAL VS DREW",
-      "raw_date": "27-JAN-2027",
-      "iso_date": "2027-01-27",
-      "time": "09:30 AM",
-      "room": "Complex Litigation Ctr Rm 622",
-      "location": "City Hall",
-      "event_type": "",
-      "judge": "",
-      "court_type": "Rent, Lease & Ejectment",
-      "case_type": "EJECTMENT",
-      "attorneys": "MARK W. RICHARDSON (Attorney For Plaintiff)",
-      "trial_days": "1"
-    },
-    {
-      "program": "MJ",
-      "program_label": "Trial Dates Certain",
       "case_id": "260101253",
       "caption": "JORDAN SR VS BEDFORD JORDAN & ALL UNKNOWN OCCUPANT",
       "raw_date": "27-JAN-2027",
@@ -7025,6 +7076,23 @@
     {
       "program": "CM",
       "program_label": "Civil Motions",
+      "case_id": "261102577",
+      "caption": "201 LEVERINGTON AVENUE BSP LP VS KITT",
+      "raw_date": "03-FEB-2027",
+      "iso_date": "2027-02-03",
+      "time": "01:30 PM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "EMERGENCY MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MUNICIPAL COURT APPEAL",
+      "case_type": "MC - SUPPLEMENTAL ORDER",
+      "attorneys": "",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
       "case_id": "261102689",
       "caption": "CARUSO VS COMMONWEALTH OF PENNSYLVANIA, DEPARTMENT",
       "raw_date": "03-FEB-2027",
@@ -7055,6 +7123,23 @@
       "case_type": "MC - SMALL CLAIMS APPEALS",
       "attorneys": "",
       "trial_days": "2"
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "231101535",
+      "caption": "WILMINGTON SAVINGS FUND SOCIETY, FSB VS MT. PLEASA",
+      "raw_date": "03-FEB-2027",
+      "iso_date": "2027-02-03",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "MORTGAGE FORECLOSURE",
+      "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
+      "attorneys": "DANIEL S. SIEDMAN (Attorney For Defendant); CHRISTINE L. BARBA (Attorney For Plaintiff); PAUL K. ORT (Attorney For Plaintiff); BRIAN N. KEARNEY (Attorney For Plaintiff)",
+      "trial_days": ""
     },
     {
       "program": "CM",
