@@ -1586,7 +1586,7 @@
     "first_seen": "2026-08-06",
     "last_status": "LISTED FOR TRIAL DATE CERTAIN",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "251002945": {
@@ -2903,7 +2903,7 @@
     "first_seen": "2026-10-06",
     "last_status": "LISTED FOR TRIAL DATE CERTAIN",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "260101024": {
