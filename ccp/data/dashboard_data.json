@@ -1,19 +1,19 @@
 {
   "meta": {
-    "scraped_at": "2026-12-27T10:16:26 EDT",
+    "scraped_at": "2026-12-28T13:32:36 EDT",
     "source_url": "https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_04.zp_legalhearlist_menu_idx",
     "programs": {
       "CM": "Civil Motions (motion hearings, all judges)",
       "MJ": "Trial Dates Certain"
     },
     "date_range": {
-      "start": "2026-12-27",
-      "end": "2027-04-26"
+      "start": "2026-12-28",
+      "end": "2027-04-27"
     },
     "counts": {
-      "CM": 356,
+      "CM": 359,
       "MJ": 135,
-      "total": 491
+      "total": 494
     },
     "note": "Calendar listing only. Verify every detail against the official FJD docket before publishing."
   },
@@ -457,7 +457,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MAJOR NON JURY EXPEDITED",
       "case_type": "EQUITY - REAL ESTATE",
-      "attorneys": "OLEG SOKOLOV (Attorney For Plaintiff)",
+      "attorneys": "THOMAS F. GRADY (Attorney For Defendant); OLEG SOKOLOV (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -886,6 +886,23 @@
       "trial_days": ""
     },
     {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "250403830",
+      "caption": "SABLICH ETAL VS GRANT AVENUE DONUTS, LLC ETAL",
+      "raw_date": "04-JAN-2027",
+      "iso_date": "2027-01-04",
+      "time": "09:00 AM",
+      "room": "Courtroom 275",
+      "location": "City Hall",
+      "event_type": "TRIAL DATE CERTAIN",
+      "judge": "CHRISTOPHER HALL",
+      "court_type": "MAJOR JURY-STANDARD",
+      "case_type": "PERSONAL INJURY - OTHER",
+      "attorneys": "STEVEN A. RILEY (Attorney For Defendant); JOHN C. MCMEEKIN (Attorney For Defendant); KEN FULGINITI (Attorney For Plaintiff); SARAH F. DOOLEY (Attorney For Plaintiff); E DOUGLAS. DISANDRO (Judge Pro Tempore)",
+      "trial_days": ""
+    },
+    {
       "program": "MJ",
       "program_label": "Trial Dates Certain",
       "case_id": "250701131",
@@ -1229,7 +1246,7 @@
       "program": "CM",
       "program_label": "Civil Motions",
       "case_id": "250903029",
-      "caption": "JPMORGAN CHASE BANK, NATIONAL ASSOC VS HOLMES",
+      "caption": "JPMORGAN CHASE BANK N.A. VS HOLMES",
       "raw_date": "06-JAN-2027",
       "iso_date": "2027-01-06",
       "time": "01:30 PM",
@@ -2582,7 +2599,7 @@
       "judge": "DAMARIS GARCIA",
       "court_type": "MAJOR NON JURY EXPEDITED",
       "case_type": "EQUITY - REAL ESTATE",
-      "attorneys": "OLEG SOKOLOV (Attorney For Plaintiff)",
+      "attorneys": "THOMAS F. GRADY (Attorney For Defendant); OLEG SOKOLOV (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -3717,7 +3734,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "MOTION HEARING",
+      "event_type": "ORAL ARGUMENT",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
@@ -3734,7 +3751,7 @@
       "time": "09:30 AM",
       "room": "Courtroom 475",
       "location": "City Hall",
-      "event_type": "MOTION HEARING",
+      "event_type": "ORAL ARGUMENT",
       "judge": "DAMARIS GARCIA",
       "court_type": "AGENCY APPEAL",
       "case_type": "CIVIL SERVICE COMMISSION",
@@ -3977,6 +3994,23 @@
       "court_type": "REAL ESTATE TAX LIEN PETITION",
       "case_type": "REAL ESTATE TAX LIEN PETITION",
       "attorneys": "LAUREN BURGESS (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "2603T0156",
+      "caption": "CITY OF PHILADELPHIA VS TRM MANAGEMENT INC.",
+      "raw_date": "19-JAN-2027",
+      "iso_date": "2027-01-19",
+      "time": "09:30 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "REAL ESTATE TAX LIEN PETITION",
+      "case_type": "REAL ESTATE TAX LIEN PETITION",
+      "attorneys": "JAMES J. ZWOLAK (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
@@ -7139,6 +7173,23 @@
       "court_type": "MORTGAGE FORECLOSURE",
       "case_type": "NOT RESIDENTIAL OWNER OCCUP-MR",
       "attorneys": "DANIEL S. SIEDMAN (Attorney For Defendant); CHRISTINE L. BARBA (Attorney For Plaintiff); PAUL K. ORT (Attorney For Plaintiff); BRIAN N. KEARNEY (Attorney For Plaintiff)",
+      "trial_days": ""
+    },
+    {
+      "program": "CM",
+      "program_label": "Civil Motions",
+      "case_id": "260201943",
+      "caption": "KAMARIDDINOV ETAL VS LOGAN",
+      "raw_date": "03-FEB-2027",
+      "iso_date": "2027-02-03",
+      "time": "11:00 AM",
+      "room": "Courtroom 643",
+      "location": "City Hall",
+      "event_type": "MOTION HEARING",
+      "judge": "BRIAN KISIELEWSKI",
+      "court_type": "ARBITRATION",
+      "case_type": "MOTOR VEHICLE ACCIDENT",
+      "attorneys": "CHRISTOPHER EDWARDS (Attorney For Defendant); MATTHEW BRESLIN (Attorney For Plaintiff)",
       "trial_days": ""
     },
     {
