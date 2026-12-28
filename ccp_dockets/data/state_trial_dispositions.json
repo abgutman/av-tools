@@ -1406,7 +1406,7 @@
     "first_seen": "2026-08-06",
     "last_status": "LISTED FOR TRIAL",
     "reported": false,
-    "retired": false,
+    "retired": true,
     "_polled_before": true
   },
   "250600746": {
