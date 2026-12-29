@@ -84,7 +84,7 @@ if (sessionStorage.getItem('court_auth')==='1') {
 
 <div class="header">
     <h1>Abington and Cheltenham Civil Lawsuits</h1>
-    <div class="meta">Across Philadelphia, Montgomery, Bucks &amp; Delaware county courts &middot; Updated December 28, 2026 at 07:47 PM</div>
+    <div class="meta">Across Philadelphia, Montgomery, Bucks &amp; Delaware county courts &middot; Updated December 29, 2026 at 04:57 PM</div>
 </div>
 
 <div class="nav">
@@ -98,29 +98,58 @@ if (sessionStorage.getItem('court_auth')==='1') {
     <strong>any</strong> of the four regional Court of Common Pleas systems &mdash; Philadelphia,
     Montgomery, Bucks and Delaware &mdash; where at least one party (plaintiff or defendant, not
     their attorney) has an address in Abington, Cheltenham, Huntingdon Valley, Elkins Park, Glenside, Jenkintown, Willow Grove and Wyncote. Each case is tagged with the court where it
-    was filed. Tax and municipal liens are excluded. In this window: Bucks 3 · Delaware 1 · Philadelphia 35.
+    was filed. Tax and municipal liens are excluded. In this window: Bucks 1 · Delaware 1 · Philadelphia 34.
 </div>
 
 <div class="legend"><span class="lbl">Courts:</span><span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="court-badge" style="background:#009E73">Filed in: Montgomery County</span><span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><span class="court-badge" style="background:#D55E00">Filed in: Delaware County</span></div>
 
 <div class="tabs">
-    <div class="tab active" onclick="showTab('new', this)">New Lawsuits (0)</div>
+    <div class="tab active" onclick="showTab('new', this)">New Lawsuits (2)</div>
     <div class="tab" onclick="showTab('foreclosures', this)">Foreclosures (0)</div>
-    <div class="tab" onclick="showTab('older', this)">Older Cases (39)</div>
+    <div class="tab" onclick="showTab('older', this)">Older Cases (34)</div>
 </div>
 
 <div class="content">
     <div class="section" id="new">
-        <h2>&#x1f4c4; New Lawsuits (last 3 days) <span class="count">(0)</span></h2>
-        <div class="empty">No cases in this category.</div>
+        <h2>&#x1f4c4; New Lawsuits (last 3 days) <span class="count">(2)</span></h2>
+        <div class="case-card">
+        <div class="case-header">
+            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261203461</span>
+            <span class="case-type">MOTOR VEHICLE ACCIDENT</span>
+            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
+        </div>
+        <div class="caption">WILLIAMS VS ATHANASIADIS ETAL</div>
+        <div class="case-meta">Filed: 2026-12-28 &middot; WAITING TO LIST CASE MGMT CONF</div>
+        <div class="local-party"><strong>DEFENDANT:</strong> ATHANASIADIS, SPYRIDON <span class="locale">Huntingdon Valley (19006)</span></div><div class="local-party"><strong>DEFENDANT:</strong> ATHANASIADIS, EFTICHIA N. <span class="locale">Huntingdon Valley (19006)</span></div>
+    </div>
+<div class="case-card">
+        <div class="case-header">
+            <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6404351" target="_blank" rel="noopener" class="case-number">2026-09299</a>
+            <span class="case-type">COMPLAINT</span>
+            <a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6404351" target="_blank" rel="noopener" class="docket-link">View Docket &rarr;</a>
+        </div>
+        <div class="caption">AMERICAN EXPRESS NATIONAL BANK v. ESPINAL, FERNANDA</div>
+        <div class="case-meta">Filed: 2026-12-28</div>
+        <div class="local-party"><strong>Plaintiff:</strong> AMERICAN EXPRESS NATIONAL BANK <span class="locale">Jenkintown (19046)</span></div>
+    </div>
     </div>
     <div class="section" id="foreclosures">
         <h2>&#x1f3e0; Foreclosures <span class="count">(0)</span></h2>
         <div class="empty">No cases in this category.</div>
     </div>
     <div class="section" id="older">
-        <h2>&#x1f4cb; Older Cases (days 4&ndash;14) <span class="count">(39)</span></h2>
+        <h2>&#x1f4cb; Older Cases (days 4&ndash;14) <span class="count">(34)</span></h2>
         <div class="case-card">
+        <div class="case-header">
+            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261203440</span>
+            <span class="case-type">MOTOR VEHICLE ACCIDENT</span>
+            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
+        </div>
+        <div class="caption">EVERETT VS UBER ETAL</div>
+        <div class="case-meta">Filed: 2026-12-24 &middot; WAITING TO LIST CASE MGMT CONF</div>
+        <div class="local-party"><strong>DEFENDANT:</strong> MONK, JARRETT <span class="locale">Cheltenham (19012)</span></div>
+    </div>
+<div class="case-card">
         <div class="case-header">
             <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261203344</span>
             <span class="case-type">PREMISES LIABILITY, SLIP/FALL</span>
@@ -189,6 +218,16 @@ if (sessionStorage.getItem('court_auth')==='1') {
         <div class="caption">GARRISON VS SYAN INVESTMENT, LLC ETAL</div>
         <div class="case-meta">Filed: 2026-12-23 &middot; WAITING TO LIST CASE MGMT CONF</div>
         <div class="local-party"><strong>DEFENDANT:</strong> SYAN INVESTMENT, LLC <span class="locale">Abington (19001)</span></div>
+    </div>
+<div class="case-card">
+        <div class="case-header">
+            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261203428</span>
+            <span class="case-type">MOTOR VEHICLE ACCIDENT</span>
+            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
+        </div>
+        <div class="caption">RAINFORD VS CURTIS ETAL</div>
+        <div class="case-meta">Filed: 2026-12-23 &middot; WAITING TO LIST CASE MGMT CONF</div>
+        <div class="local-party"><strong>PLAINTIFF:</strong> RAINFORD, TREVOR <span class="locale">Elkins Park (19027)</span></div>
     </div>
 <div class="case-card">
         <div class="case-header">
@@ -439,76 +478,6 @@ if (sessionStorage.getItem('court_auth')==='1') {
         <div class="caption">MUSE VS COLE ETAL</div>
         <div class="case-meta">Filed: 2026-12-15 &middot; ARBITRATION HEARING SCHEDULED</div>
         <div class="local-party"><strong>DEFENDANT:</strong> COLE, KEITH <span class="locale">Cheltenham (19012)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6402744" target="_blank" rel="noopener" class="case-number">2026-52890</a>
-            <span class="case-type">ORDER FOR JUDGMENT ENTERED IN FAVOR OF BUCKS COUNTY CLERK OF COURTS PURSUANT TO 42 PA.C.S. SEC. 9728 IN THE AMOUNT OF $</span>
-            <a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6402744" target="_blank" rel="noopener" class="docket-link">View Docket &rarr;</a>
-        </div>
-        <div class="caption">Bucks County Clerk of Courts v. MARTIN, JOSEPH</div>
-        <div class="case-meta">Filed: 2026-12-14</div>
-        <div class="local-party"><strong>Defendant:</strong> MARTIN, JOSEPH <span class="locale">Glenside (19038)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6402707" target="_blank" rel="noopener" class="case-number">2026-08698</a>
-            <span class="case-type">COMPLAINT</span>
-            <a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6402707" target="_blank" rel="noopener" class="docket-link">View Docket &rarr;</a>
-        </div>
-        <div class="caption">YUAN, JIANHAO v. YANG, XUEHUA</div>
-        <div class="case-meta">Filed: 2026-12-14</div>
-        <div class="local-party"><strong>Plaintiff:</strong> YUAN, JIANHAO <span class="locale">Huntingdon Valley (19006)</span></div><div class="local-party"><strong>Plaintiff:</strong> YUAN, SHENGHONG <span class="locale">Huntingdon Valley (19006)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261201988</span>
-            <span class="case-type">PREMISES LIABILITY, SLIP/FALL</span>
-            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
-        </div>
-        <div class="caption">WRIGHT VS SAVE-A-LOT ETAL</div>
-        <div class="case-meta">Filed: 2026-12-14 &middot; ARBITRATION HEARING SCHEDULED</div>
-        <div class="local-party"><strong>DEFENDANT:</strong> GOODMAN MANAGEMENT LLC <span class="locale">Jenkintown (19046)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261201837</span>
-            <span class="case-type">MOTOR VEHICLE ACCIDENT</span>
-            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
-        </div>
-        <div class="caption">SMITH VS CARTER</div>
-        <div class="case-meta">Filed: 2026-12-14 &middot; ARBITRATION HEARING SCHEDULED</div>
-        <div class="local-party"><strong>PLAINTIFF:</strong> SMITH, KEBRINA <span class="locale">Elkins Park (19027)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#9467BD">Filed in: Bucks County</span><a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6402748" target="_blank" rel="noopener" class="case-number">2026-08711</a>
-            <span class="case-type">COMPLAINT</span>
-            <a href="https://propublic.buckscountyonline.org/psi/v/detail/Case/6402748" target="_blank" rel="noopener" class="docket-link">View Docket &rarr;</a>
-        </div>
-        <div class="caption">HANTMAN, KENNETH v. STRAKA, CHRISTOPHER</div>
-        <div class="case-meta">Filed: 2026-12-14</div>
-        <div class="local-party"><strong>Plaintiff:</strong> HANTMAN, KENNETH <span class="locale">Huntingdon Valley (19006)</span></div><div class="local-party"><strong>Plaintiff:</strong> HANTMAN, CHRISTINE <span class="locale">Huntingdon Valley (19006)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261202050</span>
-            <span class="case-type">PREMISES LIABILITY, SLIP/FALL</span>
-            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
-        </div>
-        <div class="caption">MUSTAFA VS RHYTHM AMBULANCE, INC. ETAL</div>
-        <div class="case-meta">Filed: 2026-12-14 &middot; WAITING TO LIST CASE MGMT CONF</div>
-        <div class="local-party"><strong>PLAINTIFF:</strong> MUSTAFA, OMAR <span class="locale">Huntingdon Valley (19006)</span></div><div class="local-party"><strong>DEFENDANT:</strong> KOZLOVA, OKSANA <span class="locale">Huntingdon Valley (19006)</span></div>
-    </div>
-<div class="case-card">
-        <div class="case-header">
-            <span class="court-badge" style="background:#0072B2">Filed in: Philadelphia County</span><span class="case-number">261202085</span>
-            <span class="case-type">MALPRACTICE - MEDICAL</span>
-            <a href="https://fjdefile.phila.gov/efsfjd/zk_fjd_public_qry_00.zp_disclaimer" target="_blank" rel="noopener" class="docket-link">Search case number &rarr;</a>
-        </div>
-        <div class="caption">ZAYNIEVA VS DOYLESTOWN HOSPITAL D/B/A PENN MEDICIN</div>
-        <div class="case-meta">Filed: 2026-12-14 &middot; WAITING TO LIST CASE MGMT CONF</div>
-        <div class="local-party"><strong>DEFENDANT:</strong> FREDERICK, M.D, JAMES <span class="locale">Jenkintown (19046)</span></div>
     </div>
     </div>
 </div>
