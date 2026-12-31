@@ -1,5 +1,23 @@
 [
   {
+    "case_id": "250600180",
+    "caption": "FEDERAL HOME LOAN MORTGAGE VS MICHAUD",
+    "case_type": "RESIDENTIAL OWNER OCCUPIED-MR",
+    "trial_date": "2026-12-18",
+    "category": "Finding / verdict",
+    "status": "FINDING FOR PLAINTIFF",
+    "known": true,
+    "disposition_date": "2026-12-30",
+    "award": "$412,579.74",
+    "plaintiffs": [
+      "FEDERAL HOME LOAN MORTGAGE CORPORATION AS TRUSTEE FOR FREDD"
+    ],
+    "defendants": [
+      "MICHAUD, ANTHONY W"
+    ],
+    "logged_at": "2026-12-31"
+  },
+  {
     "case_id": "240902805",
     "caption": "EDWARDS ETAL VS MAYFAIR IMPORTS AUTO SALES, INC. E",
     "case_type": "FRAUD",
